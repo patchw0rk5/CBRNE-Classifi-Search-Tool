@@ -33,6 +33,9 @@ jobs:
         run: node scripts/check-sources.mjs
         env:
           ONLY: ${{ inputs.only }}
+      - name: Show changed snapshots (dry run)
+        if: inputs.dry_run && steps.check.outputs.changed != ''
+        run: git diff --no-color -- sources/ ; git ls-files --others --exclude-standard sources/*.txt | xargs -r cat
       - name: Open review PR if a source changed
         if: steps.check.outputs.changed != '' && !inputs.dry_run
         uses: peter-evans/create-pull-request@v7
