@@ -23,6 +23,7 @@ jobs:
         with:
           node-version: 22
       - run: sudo apt-get install -y -q poppler-utils
+      - run: npm install --no-save playwright@1.49.1 && npx playwright install --with-deps chromium
       - run: node scripts/check-sources.mjs --self-test && node test.js
       - id: check
         run: node scripts/check-sources.mjs
