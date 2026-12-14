@@ -1,0 +1,38 @@
+name: Check official sources
+
+on:
+  schedule:
+    - cron: '17 23 * * 0'   # Mondays 07:17 Singapore time
+  workflow_dispatch:         # "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: sudo apt-get install -y -q poppler-utils
+      - run: node scripts/check-sources.mjs --self-test && node test.js
+      - id: check
+        run: node scripts/check-sources.mjs
+      - name: Open review PR if a source changed
+        if: steps.check.outputs.changed != ''
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: source-updates
+          add-paths: sources/*.txt
+          commit-message: "Official source changed: ${{ steps.check.outputs.changed }}"
+          title: "Official source changed: ${{ steps.check.outputs.changed }}"
+          body-path: sources/.report.md
+          labels: source-update
+      - name: Fail if any source could not be checked
+        if: steps.check.outputs.failed != '0'
+        run: |
+          cat sources/.report.md
+          exit 1

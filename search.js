@@ -7,12 +7,12 @@
 
   function parse(lists) {
     for (const l of lists) {
-      let cls = '';
+      let cls = '', code = '';
       l.entries = [];
       for (const raw of l.data.split('\n')) {
         const line = raw.trim();
         if (!line) continue;
-        if (line.startsWith('##')) { cls = line.slice(2).trim(); continue; }
+        if (line.startsWith('##')) { [cls, code] = line.slice(2).split(' | ').map(x => x.trim()); code = code || cls; continue; }
         let rest = line, note = '';
         const ni = rest.indexOf(' // ');
         if (ni >= 0) { note = rest.slice(ni + 4).trim(); rest = rest.slice(0, ni); }
@@ -20,7 +20,7 @@
         const syn = []; rest = rest.replace(/\[([^\]]*)\]/, (_, c) => { syn.push(...c.split(';').map(x => x.trim()).filter(Boolean)); return ''; });
         const name = rest.trim();
         const hay = norm([name, ...syn].join(' '));
-        l.entries.push({ cls, name, syn, cas, note, hay, hayc: hay.replace(/ /g, ''), namec: compact(name) });
+        l.entries.push({ cls, code, name, syn, cas, note, hay, hayc: hay.replace(/ /g, ''), namec: compact(name) });
       }
     }
     return lists;

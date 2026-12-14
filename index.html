@@ -4,106 +4,238 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CBRNE Regulatory List Lookup</title>
+<meta name="claude:search" content="A search tool that checks a chemical, biological agent, explosive or drug name or CAS number against Singapore and international control lists. Results show as a row of periodic-table-style tiles, one per list, that turn red where the item is listed, with the classification and official source underneath. Also known as a regulatory screening or controlled-substance lookup.">
+<meta name="description" content="Check a chemical, agent, explosive or drug against Singapore and international control lists.">
+<meta property="og:title" content="CBRNE Regulatory List Lookup">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-  :root { --bg:#f6f7f9; --card:#fff; --ink:#16202a; --muted:#5b6672; --line:#dde2e8;
-          --hit:#b42318; --hitbg:#fef3f2; --ok:#067647; --okbg:#ecfdf3; --warn:#93370d; --warnbg:#fffaeb; --accent:#1d4ed8; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#0f1419; --card:#171e26; --ink:#e6ebf0; --muted:#9aa6b2; --line:#2a3440;
-            --hit:#f97066; --hitbg:#2b1715; --ok:#47cd89; --okbg:#10261b; --warn:#fdb022; --warnbg:#2a2111; --accent:#7aa2ff; }
+  :root {
+    --bg:#eef1f0; --surface:#fbfcfc; --ink:#1b2421; --muted:#5e6b66; --line:#d3dbd8;
+    --listed:#c0362c; --listed-ink:#fff; --listed-soft:#fbe9e7;
+    --clear:#2f6b55; --clear-soft:#e3efe9;
+    --na:#9a6512; --na-soft:#f7eedd;
+    --focus:#2456c9;
+    --radius-tile:6px;
   }
-  * { box-sizing: border-box; }
-  body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); }
-  main { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }
-  h1 { font-size: 22px; margin: 0 0 4px; }
-  .sub { color: var(--muted); margin: 0 0 20px; }
-  label { display:block; font-weight:600; margin-bottom:6px; }
-  .searchrow { display:flex; gap:8px; }
-  input[type=search] { flex:1; font-size:17px; padding:12px 14px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); }
-  input[type=search]:focus { outline:2px solid var(--accent); outline-offset:1px; }
-  .hint { color:var(--muted); font-size:13px; margin:6px 0 24px; }
-  .summary { font-weight:600; margin: 0 0 12px; }
-  section.list { background:var(--card); border:1px solid var(--line); border-radius:10px; margin-bottom:12px; overflow:hidden; }
-  .lh { display:flex; justify-content:space-between; align-items:baseline; gap:12px; padding:12px 16px; }
-  .lh h2 { font-size:15px; margin:0; }
-  .lh .law { color:var(--muted); font-size:12.5px; }
-  .badge { font-size:12px; font-weight:700; padding:3px 9px; border-radius:999px; white-space:nowrap; }
-  .b-hit { color:var(--hit); background:var(--hitbg); }
-  .b-none { color:var(--ok); background:var(--okbg); }
-  .b-na { color:var(--warn); background:var(--warnbg); }
-  table { width:100%; border-collapse:collapse; font-size:14px; }
-  th, td { text-align:left; padding:8px 16px; border-top:1px solid var(--line); vertical-align:top; }
-  th { font-size:12px; color:var(--muted); font-weight:600; }
-  td.cls { font-weight:600; color:var(--hit); width:32%; }
-  .syn, .note { color:var(--muted); font-size:12.5px; }
-  .cas { white-space:nowrap; font-family:ui-monospace,Menlo,Consolas,monospace; font-size:12.5px; }
-  .meta { padding:8px 16px 12px; border-top:1px solid var(--line); color:var(--muted); font-size:12.5px; }
-  .meta a { color:var(--accent); }
-  .more { padding:6px 16px 10px; color:var(--muted); font-size:13px; }
-  .disclaimer { margin-top:28px; padding:12px 16px; border-left:3px solid var(--warn); background:var(--warnbg); font-size:13px; }
-  .lists { margin-top:20px; font-size:13px; color:var(--muted); }
-  .lists li { margin: 4px 0; }
-  @media (max-width:600px) { .lh { flex-direction:column; } td.cls { width:auto; } th:nth-child(3), td:nth-child(3) { display:none; } }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141a18; --surface:#1b2320; --ink:#e4ebe8; --muted:#97a5a0; --line:#2e3a36;
+            --listed:#e0574b; --listed-ink:#1b0d0b; --listed-soft:#3a1d1a;
+            --clear:#6fbf9c; --clear-soft:#1c2e27; --na:#e0a94a; --na-soft:#33291a; --focus:#7fa3ff; }
+  }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.5 "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:880px; margin:0 auto; padding:28px 18px 72px; }
+  a { color:var(--focus); }
+  :focus-visible { outline:3px solid var(--focus); outline-offset:2px; }
+
+  header h1 { font-size:1.6rem; line-height:1.15; margin:0; letter-spacing:-.01em; }
+  header p { margin:.35rem 0 0; color:var(--muted); max-width:60ch; }
+
+  .search { margin:22px 0 10px; position:relative; }
+  .search label { position:absolute; left:-9999px; }
+  .search input { width:100%; font:inherit; font-size:1.25rem; padding:14px 48px 14px 16px;
+                  border:2px solid var(--ink); border-radius:8px; background:var(--surface); color:var(--ink); }
+  .search input::placeholder { color:var(--muted); }
+  .search kbd { position:absolute; right:14px; top:50%; transform:translateY(-50%); font:inherit; font-size:.8rem;
+                color:var(--muted); border:1px solid var(--line); border-radius:4px; padding:0 6px; }
+  .search input:not(:placeholder-shown) + kbd { display:none; }
+  .examples { display:flex; flex-wrap:wrap; gap:6px 8px; align-items:baseline; color:var(--muted); font-size:.92rem; }
+  .examples button { font:inherit; color:var(--ink); background:none; border:0; border-bottom:1px dashed var(--muted);
+                     padding:0; cursor:pointer; }
+
+  /* The verdict: one tile per list, read like cells of a periodic table */
+  .board { display:grid; grid-template-columns:repeat(7, 1fr); gap:6px; margin:22px 0 8px; }
+  .tile { all:unset; box-sizing:border-box; cursor:pointer; min-height:104px; padding:8px 9px 9px;
+          border:1.5px solid var(--line); border-radius:var(--radius-tile); background:var(--surface);
+          display:flex; flex-direction:column; justify-content:space-between; transition:background .2s, border-color .2s; }
+  .tile:focus-visible { outline:3px solid var(--focus); outline-offset:2px; }
+  .tile .n { font-size:.72rem; line-height:1.2; color:var(--muted); min-height:2.4em; }
+  .tile .sym { font-weight:700; font-size:1.45rem; line-height:1; letter-spacing:-.02em; }
+  .tile .st { font-size:.78rem; line-height:1.2; }
+  .tile.listed { background:var(--listed); border-color:var(--listed); color:var(--listed-ink); }
+  .tile.listed .n { color:inherit; opacity:.8; }
+  .tile.clear .st { color:var(--clear); }
+  .tile.na { border-style:dashed; }
+  .tile.na .st { color:var(--na); }
+  .verdict { font-size:1.05rem; margin:14px 0 0; display:flex; justify-content:space-between; gap:12px; align-items:baseline; flex-wrap:wrap; }
+  .verdict strong { font-size:1.15rem; }
+  .copy { font:inherit; font-size:.9rem; background:none; border:1.5px solid var(--line); border-radius:6px;
+          padding:5px 12px; color:var(--ink); cursor:pointer; }
+  .copy:hover { border-color:var(--ink); }
+
+  .result { margin-top:26px; scroll-margin-top:12px; }
+  .result > h2 { font-size:1.1rem; margin:0 0 2px; display:flex; gap:10px; align-items:baseline; }
+  .result > h2 .sym { color:var(--listed); }
+  .result .law { color:var(--muted); font-size:.88rem; margin:0 0 10px; }
+  .row { display:grid; grid-template-columns:minmax(150px, 30%) 1fr auto; gap:4px 16px; padding:12px 14px;
+         background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--listed); margin-top:-1px; }
+  .row:first-of-type { border-top-left-radius:6px; border-top-right-radius:6px; }
+  .row:last-of-type { border-bottom-left-radius:6px; border-bottom-right-radius:6px; }
+  .row .cls { font-weight:700; color:var(--listed); }
+  .row .name { font-weight:700; }
+  .row .sub { color:var(--muted); font-size:.88rem; }
+  .row .cas { font-variant-numeric:tabular-nums; white-space:nowrap; color:var(--muted); font-size:.9rem; }
+  mark { background:var(--listed-soft); color:inherit; border-radius:2px; padding:0 1px; }
+  .note { margin:8px 0 0; color:var(--muted); font-size:.85rem; }
+  .more { margin:8px 0 0; font-size:.9rem; color:var(--muted); }
+
+  details.others { margin-top:26px; border-top:1px solid var(--line); padding-top:12px; }
+  details.others summary { cursor:pointer; font-weight:700; }
+  details.others ul { padding-left:1.1rem; margin:.5rem 0 0; }
+  details.others li { margin:.5rem 0; color:var(--muted); font-size:.92rem; }
+  details.others li b { color:var(--ink); }
+
+  .empty { margin-top:20px; color:var(--muted); }
+  footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--line); font-size:.88rem; color:var(--muted); }
+  footer h2 { font-size:.95rem; color:var(--ink); margin:0 0 6px; }
+  footer ul { padding-left:1.1rem; margin:0 0 14px; }
+  footer li { margin:.35rem 0; }
+  .caveat { border-left:3px solid var(--na); background:var(--na-soft); color:var(--ink); padding:10px 14px; border-radius:0 6px 6px 0; }
+
+  @media (max-width:700px) {
+    .board { grid-template-columns:repeat(4, 1fr); }
+    .row { grid-template-columns:1fr; }
+    .row .cas { white-space:normal; }
+  }
+  @media (max-width:380px) { .board { grid-template-columns:repeat(3, 1fr); } }
+  @media (prefers-reduced-motion: reduce) { .tile { transition:none; } }
 </style>
 </head>
 <body>
 <main>
-  <h1>CBRNE Regulatory List Lookup</h1>
-  <p class="sub">Check whether a chemical, material, agent or explosive appears on Singapore and international control lists.</p>
+  <header>
+    <h1>CBRNE regulatory list lookup</h1>
+    <p>Search a chemical, biological agent, explosive or drug to see which Singapore and international control lists it appears on, and how it is classified.</p>
+  </header>
 
-  <label for="q">Chemical, material or agent name, synonym or CAS number</label>
-  <div class="searchrow"><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. ammonium nitrate, sarin, 76-06-2, anthrax" autofocus></div>
-  <p class="hint">Matches names, common synonyms and exact CAS numbers. Results update as you type; the address bar keeps your search so you can share it.</p>
+  <div class="search">
+    <label for="q">Name, synonym or CAS number</label>
+    <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Name, synonym or CAS number">
+    <kbd aria-hidden="true">/</kbd>
+  </div>
+  <div class="examples" id="examples">Try
+    <button type="button">ammonium nitrate</button>
+    <button type="button">sarin</button>
+    <button type="button">76-06-2</button>
+    <button type="button">anthrax</button>
+    <button type="button">fentanyl</button>
+    <button type="button">TATP</button>
+  </div>
 
+  <div class="board" id="board" role="list" aria-label="Lists checked"></div>
   <div id="out" aria-live="polite"></div>
 
-  <div class="lists" id="lists"></div>
-
-  <div class="disclaimer"><strong>Screening aid only.</strong> "Not listed" means the name was not found in this site's copy of the list, not that the item is unregulated. Many entries are chemical families, mixtures or concentration thresholds, so confirm with the official source and the responsible authority before acting.</div>
+  <footer>
+    <h2>Lists in this library</h2>
+    <ul id="lists"></ul>
+    <p>The official sources are checked weekly. When one changes, the update comes in as a pull request for review before it goes live.</p>
+    <p class="caveat"><b>Screening aid only.</b> "Not found" means the name is not in this site's copy of that list, not that the item is unregulated. Many entries are chemical families, mixtures or concentration thresholds. Confirm with the official source before acting.</p>
+  </footer>
 </main>
 <script src="data.js"></script>
 <script src="search.js"></script>
 <script>
 const lists = Lookup.parse(window.LISTS);
-const $q = document.getElementById('q'), $out = document.getElementById('out');
-const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const MAX = 25;
+const $ = id => document.getElementById(id);
+const $q = $('q'), $out = $('out'), $board = $('board');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const MAX = 20;
+let last = [];
 
-document.getElementById('lists').innerHTML = '<strong>Lists in this library</strong><ul>' +
-  lists.map(l => `<li><a href="${esc(l.source)}" target="_blank" rel="noopener">${esc(l.name)}</a>: ${esc(l.law)}. Checked ${esc(l.checked)}. Coverage: ${esc(l.coverage)}</li>`).join('') + '</ul>';
+// Highlight each query word inside already-escaped text.
+function hl(text, q) {
+  let out = esc(text);
+  for (const t of q.split(/\s+/).filter(t => t.length > 1)) {
+    const re = new RegExp('(' + esc(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
+    out = out.replace(re, '<mark>$1</mark>');
+  }
+  return out;
+}
+
+function tiles(res) {
+  $board.innerHTML = lists.map((l, i) => {
+    const r = res[i], loaded = l.entries.length > 0;
+    let cls = '', st = loaded ? `${l.entries.length} entries` : 'Not loaded';
+    if (r) {
+      if (!loaded) cls = 'na';
+      else if (r.hits.length) { cls = 'listed'; st = 'Listed: ' + [...new Set(r.hits.map(h => h.entry.code))].slice(0, 3).join(', '); }
+      else { cls = 'clear'; st = 'Not found'; }
+    } else if (!loaded) cls = 'na';
+    return `<button class="tile ${cls}" role="listitem" data-id="${l.id}" title="${esc(l.name)}">
+      <span class="n">${esc(l.tag)}</span>
+      <span class="sym">${esc(l.short)}</span><span class="st">${esc(st)}</span></button>`;
+  }).join('');
+}
 
 function render() {
-  const q = $q.value;
-  history.replaceState(null, '', q.trim() ? '#q=' + encodeURIComponent(q.trim()) : location.pathname);
-  const res = Lookup.search(lists, q);
-  if (!res.length) { $out.innerHTML = ''; return; }
-  const n = res.filter(r => r.hits.length).length;
-  let html = `<p class="summary">${n ? `Found on ${n} list${n > 1 ? 's' : ''}` : 'Not found on any loaded list'} for “${esc(q.trim())}”</p>`;
-  for (const { list, hits } of res) {
-    const loaded = list.entries.length > 0;
-    const badge = !loaded ? '<span class="badge b-na">Not loaded</span>'
-      : hits.length ? `<span class="badge b-hit">Listed (${hits.length})</span>` : '<span class="badge b-none">Not found</span>';
-    html += `<section class="list"><div class="lh"><div><h2>${esc(list.name)}</h2><div class="law">${esc(list.law)} · ${esc(list.authority)}</div></div>${badge}</div>`;
-    if (hits.length) {
-      html += '<table><thead><tr><th>Classification</th><th>Listed entry</th><th>CAS</th></tr></thead><tbody>';
-      for (const { entry: e } of hits.slice(0, MAX)) {
-        html += `<tr><td class="cls">${esc(e.cls)}</td><td>${esc(e.name)}`
-          + (e.syn.length ? `<div class="syn">Also: ${esc(e.syn.join('; '))}</div>` : '')
-          + (e.note ? `<div class="note">Note: ${esc(e.note)}</div>` : '')
-          + `</td><td class="cas">${esc(e.cas.join(', '))}</td></tr>`;
-      }
-      html += '</tbody></table>';
-      if (hits.length > MAX) html += `<div class="more">${hits.length - MAX} more matches. Refine your search.</div>`;
+  const q = $q.value.trim();
+  history.replaceState(null, '', q ? '#q=' + encodeURIComponent(q) : location.pathname);
+  last = q ? Lookup.search(lists, q) : [];
+  tiles(last);
+  if (!q) { $out.innerHTML = ''; return; }
+
+  const found = last.filter(r => r.hits.length), rest = last.filter(r => !r.hits.length);
+  let html = `<div class="verdict"><span>${found.length
+      ? `<strong>Listed on ${found.length} of ${lists.length} lists</strong>`
+      : `<strong>Not found on any list</strong> <span>Check the spelling, or try a synonym or CAS number.</span>`}</span>
+    <button class="copy" id="copy" type="button">Copy summary</button></div>`;
+
+  for (const { list, hits } of found) {
+    html += `<section class="result" id="r-${list.id}"><h2><span class="sym">${esc(list.short)}</span>${esc(list.name)}</h2>
+      <p class="law">${esc(list.law)}. ${esc(list.authority)}.</p>`;
+    for (const { entry: e } of hits.slice(0, MAX)) {
+      html += `<div class="row"><div class="cls">${esc(e.cls)}</div><div><div class="name">${hl(e.name, q)}</div>`
+        + (e.syn.length ? `<div class="sub">Also known as ${hl(e.syn.join('; '), q)}</div>` : '')
+        + (e.note ? `<div class="sub">${esc(e.note)}</div>` : '')
+        + `</div><div class="cas">${e.cas.length ? 'CAS ' + hl(e.cas.join(', '), q) : ''}</div></div>`;
     }
-    if (!loaded || /partial/.test(list.coverage) || hits.length)
-      html += `<div class="meta">${esc(list.coverage)} <a href="${esc(list.source)}" target="_blank" rel="noopener">Official source</a></div>`;
-    html += '</section>';
+    if (hits.length > MAX) html += `<p class="more">${hits.length - MAX} more matches. Add another word to narrow the search.</p>`;
+    html += `<p class="note">${esc(list.coverage)} <a href="${esc(list.source)}" target="_blank" rel="noopener">Open official source</a></p></section>`;
+  }
+
+  if (rest.length) {
+    html += `<details class="others" id="others"><summary>Not found or not loaded on ${rest.length} list${rest.length > 1 ? 's' : ''}</summary><ul>`
+      + rest.map(({ list }) => `<li id="r-${list.id}"><b>${esc(list.short)}, ${esc(list.name)}${list.entries.length ? '' : ' (not loaded)'}.</b> ${esc(list.coverage)} <a href="${esc(list.source)}" target="_blank" rel="noopener">Official source</a></li>`).join('')
+      + '</ul></details>';
   }
   $out.innerHTML = html;
 }
 
+function summary() {
+  const q = $q.value.trim(), d = new Date().toLocaleDateString('en-SG', { day:'numeric', month:'short', year:'numeric' });
+  return [`CBRNE list check: "${q}" (${d})`, ...last.map(({ list, hits }) =>
+    !list.entries.length ? `${list.name}: not loaded, check official source`
+    : hits.length ? `${list.name}: LISTED. ` + hits.slice(0, 5).map(h => `${h.entry.cls}: ${h.entry.name}`).join('; ') + (hits.length > 5 ? ` (+${hits.length - 5} more)` : '')
+    : `${list.name}: not found`), 'Screening aid only; confirm against official sources.'].join('\n');
+}
+
 $q.addEventListener('input', render);
+$('examples').addEventListener('click', e => { if (e.target.tagName === 'BUTTON') { $q.value = e.target.textContent; render(); $q.focus(); } });
+$board.addEventListener('click', e => {
+  const t = e.target.closest('.tile'); if (!t || !last.length) { $q.focus(); return; }
+  const el = $('r-' + t.dataset.id); if (!el) return;
+  if (el.tagName === 'LI') $('others').open = true;
+  el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+});
+$out.addEventListener('click', async e => {
+  if (e.target.id !== 'copy') return;
+  try { await navigator.clipboard.writeText(summary()); e.target.textContent = 'Copied'; }
+  catch { e.target.textContent = 'Copy failed: select and copy manually'; }
+  setTimeout(() => { e.target.textContent = 'Copy summary'; }, 2000);
+});
+document.addEventListener('keydown', e => {
+  if (e.key === '/' && document.activeElement !== $q) { e.preventDefault(); $q.focus(); }
+  if (e.key === 'Escape' && document.activeElement === $q) { $q.value = ''; render(); }
+});
+
+$('lists').innerHTML = lists.map(l => `<li><a href="${esc(l.source)}" target="_blank" rel="noopener">${esc(l.name)}</a> (${esc(l.short)}): ${esc(l.law)}. ${l.checked ? 'Checked ' + esc(l.checked) : 'Not loaded yet'}.</li>`).join('');
 const m = location.hash.match(/^#q=(.*)$/);
-if (m) { $q.value = decodeURIComponent(m[1]); render(); }
+if (m) $q.value = decodeURIComponent(m[1]);
+render();
 </script>
 </body>
 </html>
