@@ -19,7 +19,7 @@ export const SOURCES = {
           'https://opcw.org/chemical-weapons-convention/annexes/annex-chemicals/schedule-2',
           'https://opcw.org/chemical-weapons-convention/annexes/annex-chemicals/schedule-3'],
   // NEA keeps the list itself in PDFs linked from this page: follow the Table 1 and Annex I links.
-  'nea-hs': [{ url: 'https://www.nea.gov.sg/our-services/pollution-control/chemical-safety/hazardous-substances', followPdf: /table-1|annex-i/i }],
+  'nea-hs': [{ url: 'https://www.nea.gov.sg/our-services/pollution-control/chemical-safety/hazardous-substances/management-of-hazardous-substances', followPdf: /table-1|annex-i/i }],
   'mda': ['https://sso.agc.gov.sg/Act/MDA1973?WholeDoc=1',
           'https://www.cnb.gov.sg/singapore-drug-situation/precursor-control/scheduled-substances/'],
   'poisons': ['https://sso.agc.gov.sg/Act/PA1938?WholeDoc=1'],
@@ -45,8 +45,12 @@ export function htmlToText(html) {
   return text + (pdfs.length ? '\n\n[PDF links]\n' + pdfs.join('\n') : '');
 }
 
-async function get(url) {
+async function get(url, tries = 3) {
   const res = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0 (CBRNE-list-check; GitHub Actions)' }, redirect: 'follow' });
+  if (res.status === 429 && tries > 1) {  // rate limited: wait and retry
+    await new Promise(r => setTimeout(r, 60000));
+    return get(url, tries - 1);
+  }
   if (!res.ok) throw new Error(`${res.status} ${res.statusText} for ${url}`);
   return res;
 }
