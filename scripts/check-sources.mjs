@@ -19,7 +19,7 @@ export const SOURCES = {
           'https://opcw.org/chemical-weapons-convention/annexes/annex-chemicals/schedule-2',
           'https://opcw.org/chemical-weapons-convention/annexes/annex-chemicals/schedule-3'],
   // NEA keeps the list itself in PDFs linked from this page: follow the Table 1 and Annex I links.
-  'nea-hs': [{ url: 'https://www.nea.gov.sg/our-services/pollution-control/chemical-safety/hazardous-substances/management-of-hazardous-substances', followPdf: /table-1|annex-i/i }],
+  'nea-hs': [{ url: 'https://www.nea.gov.sg/our-services/pollution-control/chemical-safety/hazardous-substances', followPdf: /table 1|table-1|annex i\b|annex-i|controlled hazardous substances|list of (hazardous|controlled)/i }],
   'mda': ['https://sso.agc.gov.sg/Act/MDA1973?WholeDoc=1',
           'https://www.cnb.gov.sg/singapore-drug-situation/precursor-control/scheduled-substances/'],
   'poisons': ['https://sso.agc.gov.sg/Act/PA1938?WholeDoc=1'],
@@ -75,8 +75,10 @@ async function pdfText(url) {
 async function snapshot(src) {
   if (src.url) {  // page whose linked PDFs hold the list
     const html = await rendered(src.url);
-    const links = [...new Set([...html.matchAll(/href="([^"]+\.pdf[^"]*)"/gi)].map(m => new URL(m[1].replace(/&amp;/g, '&'), src.url).href))]
-      .filter(h => src.followPdf.test(h)).sort();
+    // Match on link text too: NEA's file names are random ids.
+    const links = [...new Set([...html.matchAll(/<a\b[^>]*href="([^"]+\.pdf[^"]*)"[^>]*>([\s\S]*?)<\/a>/gi)]
+      .filter(m => src.followPdf.test(m[1] + ' ' + m[2].replace(/<[^>]+>/g, ' ')))
+      .map(m => new URL(m[1].replace(/&amp;/g, '&'), src.url).href))].sort();
     if (!links.length) {
       const all = [...html.matchAll(/href="([^"]*)"[^>]*>([^<]*)/gi)].filter(m => /pdf|table|annex|list/i.test(m[1] + m[2])).map(m => `${m[2].trim()} <${m[1]}>`);
       throw new Error(`no matching PDF links on ${src.url}. Candidate links: ${all.slice(0, 40).join(' ; ') || 'none'}`);
