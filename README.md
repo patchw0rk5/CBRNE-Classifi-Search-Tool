@@ -10,7 +10,7 @@ Static search site: type a chemical, material, biological agent or explosive (na
 | Annual List of Explosive Materials (Federal Register) | US ATF | Complete (2025 list; 2026 unchanged) |
 | BATA First to Fifth Schedules | HSA / MOH | Complete except Fourth Schedule, which is non-exhaustive by law |
 | CWC Schedules 1-3 | Singapore Customs (NA-CWC) / OPCW | Complete at group level |
-| EPMA Hazardous Substances | NEA | Partial: built from Table 1 (Oct 2014) plus Annex I (Jul 2026) |
+| EPMA Hazardous Substances (HS licence list) | NEA | Complete: NEA Table 1 updated 31 Dec 2025 |
 | Misuse of Drugs Act First, Third, Fourth Schedules | CNB | Partial: some Class A entries named only by chemical description missing |
 | Poisons Act Poisons List | HSA | Not loaded |
 
@@ -30,7 +30,7 @@ All data lives in `data.js`, one block per list. Each line is one entry:
 Name [synonym; synonym] {CAS; CAS} // note
 ```
 
-A line starting with `## ` sets the classification for the lines below it. After editing, update that list's `checked` date and run `node test.js` to check nothing broke.
+A line starting with `## ` sets the classification for the lines below it. After editing, update that list's `checked` date and `LIBRARY_UPDATED` at the top of the file (it shows on the page as "Library last updated") and run `node test.js` to check nothing broke.
 
 ## Automatic source checks
 

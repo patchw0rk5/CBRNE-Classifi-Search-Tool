@@ -4,6 +4,15 @@ on:
   schedule:
     - cron: '17 23 * * 0'   # Mondays 07:17 Singapore time
   workflow_dispatch:         # "Run workflow" button on the Actions tab
+    inputs:
+      dry_run:
+        description: Check sources but don't open a PR
+        type: boolean
+        default: false
+      only:
+        description: Only check these list ids, comma-separated (blank = all)
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -18,11 +27,17 @@ jobs:
         with:
           node-version: 22
       - run: sudo apt-get install -y -q poppler-utils
+      - run: npm install --no-save playwright@1.49.1 && npx playwright install --with-deps chromium
       - run: node scripts/check-sources.mjs --self-test && node test.js
       - id: check
         run: node scripts/check-sources.mjs
+        env:
+          ONLY: ${{ inputs.only }}
+      - name: Show changed snapshots (dry run)
+        if: inputs.dry_run && steps.check.outputs.changed != ''
+        run: git diff --no-color -- sources/ ; git ls-files --others --exclude-standard sources/*.txt | xargs -r cat
       - name: Open review PR if a source changed
-        if: steps.check.outputs.changed != ''
+        if: steps.check.outputs.changed != '' && !inputs.dry_run
         uses: peter-evans/create-pull-request@v7
         with:
           branch: source-updates

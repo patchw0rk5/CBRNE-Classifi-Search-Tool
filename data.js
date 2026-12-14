@@ -2,6 +2,9 @@
 // Entry line format:  Name [synonym; synonym] {CAS; CAS} // note
 // "## Heading" sets the classification for the lines below it.
 // To update a list: edit its lines, then update `checked` and `source`.
+// Date the library data was last changed. Update it whenever any list in this file is edited.
+window.LIBRARY_UPDATED = "2026-12-14";
+
 window.LISTS = [
 {
   id: "spf-ep",
@@ -811,145 +814,404 @@ Triethanolamine [TEA] {102-71-6}
   id: "nea-hs",
   short: "NEA",
   tag: "Hazardous substances",
-  name: "NEA Hazardous Substances",
-  law: "Environmental Protection and Management Act (EPMA) Second Schedule / EPM (Hazardous Substances) Regulations",
+  name: "NEA Hazardous Substances (HS licence list)",
+  law: "Environmental Protection and Management Act (EPMA) Second Schedule: substances needing an NEA Hazardous Substances licence",
   authority: "National Environment Agency",
   source: "https://www.nea.gov.sg/our-services/pollution-control/chemical-safety/hazardous-substances",
-  checked: "2026-12-14 (built from NEA Table 1 as at Oct 2014 plus NEA Annex I dated 17 Jul 2026)",
-  coverage: "Partial: NEA's current Table 1 could not be downloaded. NEA also controls the CWC Schedule 1-3 chemicals. Many entries have concentration exclusions: check NEA Table 1.",
+  checked: "2026-12-14 (NEA Table 1 updated 31 Dec 2025, amendments in force to 27 Feb 2026)",
+  coverage: "Complete: every entry in NEA Table 1 (EPMA Second Schedule). Members of grouped entries (e.g. arsenical substances, CFCs) are listed individually. CAS numbers from NEA Annex I or added for convenience. Exclusions are as printed by NEA.",
   data: `
-## Controlled hazardous substance (EPMA) | HS
-1,2-Dibromoethane [EDB; ethylene dibromide] {106-93-4}
-Acetic acid {64-19-7} // excl. <=80% w/w
+## Controlled hazardous substance (EPMA Second Schedule) | HS
+1,2-Dibromoethane (EDB) {106-93-4}
+2,2-Diphenyl-2-hydroxyacetic acid {76-93-7} // controlled from 21 Aug 2023 ; Exclusions: Substances containing not more than 30%, weight in weight, of 2,2-Diphenyl-2- hydroxyacetic acid.
+Acetic acid {64-19-7} // Exclusions: Substances containing not more than 80%, weight in weight, of acetic acid; Preparations and solutions for photographic use.
 Acetic anhydride {108-24-7}
+Acetochlor
 Acetyl bromide {506-96-7}
 Alachlor {15972-60-8}
+Alkali metal bifluorides; Ammonium bifluoride; Potassium fluoride; Sodium fluoride; Potassium silicofluoride; Sodium silicofluoride; Silicofluoric acid // Exclusions: Preparations containing not more than 0.3%, weight in weight, of potassium fluoride in radiator protectors; Preparations containing not more than 0.96%, weight in weight, of potassium fluoride in photographic chemicals; Substances containing not more than 3%, weight in weight, of sodium fluoride or sodium silicofluoride as a preservative; Substances containing sodium fluoride intended for the treatment of human ailments.
+Alkyl (Me, Et, n-Pr or i-Pr) phosphonyldifluorides // includes DF: Methylphosphonyldifluoride ; controlled from 21 Aug 2023
 Allyl isothiocyanate {57-06-7}
-Alkali metal bifluorides; ammonium bifluoride; potassium fluoride; sodium fluoride; potassium silicofluoride; sodium silicofluoride; silicofluoric acid
-Amitrole {61-82-5}
-Ammonia {7664-41-7}
+Amiton: O,O-Diethyl S-(2-(diethylamino)ethyl) phosphorothiolate and corresponding alkylated or protonated salts
+Amitraz
+Amitrole {61-82-5} // controlled from 1 Mar 2023
+Ammonia {7664-41-7} // Exclusions: Preparations and solutions of ammonia containing not more than 10%, weight in weight, of ammonia; Refrigeration equipment; Photographic and plan developers; Hair colour dyes; Perm lotions; Smelling bottles.
 Ammonium chlorate {10192-29-7}
-Anionic surface active agents
-Antimony pentachloride {7647-18-9}
-Antimony trihydride [stibine] {7803-52-3}
-Arsenical substances [arsenic]
-Arsine {7784-42-1}
-Asbestos
-Boric acid; sodium borate [borax] {10043-35-3}
+Anionic surface active agents // Exclusions: Preparations containing less than 5% by weight of anionic surface active agents; Preparations containing anionic surface active agents which are not less than 90% biodegradable under a test carried out in accordance with that part of the OECD method which is referred to as “Confirmatory Test Procedure” in European Communities Council Directive No. 73/405/EEC (C) or other equivalent test methods acceptable to the Director-General.
+Antimony pentachloride {7647-18-9} // Exclusions: Polishes
+Antimony trihydride {7803-52-3}
+Arsenical substances // Exclusions: Pyrites ores or sulphuric acid containing arsenical poisons as natural impurities; Animal feeding stuffs containing not more than 0.005%, weight in weight, of 4-hydroxy-3- nitrophenyl-arsonic acid and not containing any other arsenical poison; Animal feeding stuffs containing not more than 0.01%, weight in weight, of arsanilic acid and not containing any other arsenical poison; Animal feeding stuffs containing not more than 0.0375%, weight in weight, of carbarsone and not containing any other arsenical poison.
+Arsenic acid // listed under Arsenical substances; that group's exclusions apply
+Arsenic sulphide // listed under Arsenical substances; that group's exclusions apply
+Arsenic trichloride {7784-34-1} // listed under Arsenical substances; that group's exclusions apply
+Arsine {7784-42-1} // listed under Arsenical substances; that group's exclusions apply
+Calcium arsenite // listed under Arsenical substances; that group's exclusions apply
+Copper arsenate // listed under Arsenical substances; that group's exclusions apply
+Copper arsenite // listed under Arsenical substances; that group's exclusions apply
+Lead arsenate // listed under Arsenical substances; that group's exclusions apply
+Organic compounds of arsenic // listed under Arsenical substances; that group's exclusions apply
+Oxides of arsenic // listed under Arsenical substances; that group's exclusions apply
+Potassium arsenite // listed under Arsenical substances; that group's exclusions apply
+Sodium arsenate // listed under Arsenical substances; that group's exclusions apply
+Sodium arsenite // listed under Arsenical substances; that group's exclusions apply
+Sodium thioarsenate // listed under Arsenical substances; that group's exclusions apply
+Asbestos in the form of crocidolite, actinolite,  Asbestos in the form of chrysotile in any vehicle anthophyllite, amosite, tremolite, chrysotile and brake or clutch lining installed in any vehicle amphiboles and products containing these forms registered before 1st April 1995. of asbestos
+Atrazine
+Benzidine; its salts
+Bis(chloromethyl)ether
+Boric acid; Sodium borate {10043-35-3} // Exclusions: Boric acid or sodium borate in medicinal preparations, cosmetics, toilet preparations and substances being preparations intended for human consumption; Preparations containing boric acid or sodium borate or a combination of both where water or solvent is not the only other part of the composition.
 Boron tribromide {10294-33-4}
 Boron trichloride {10294-34-5}
 Boron trifluoride {7637-07-2; 13319-75-0}
-Bromine; bromine solutions {7726-95-6}
+Bromine; Bromine solutions {7726-95-6}
+BZ: 3-Quinuclidinyl benzilate {6581-06-2} // controlled from 21 Aug 2023
+Cadmium and its compounds in controlled EEE // Exclusions: Controlled EEE containing cadmium not exceeding 0.01% maximum concentration value by weight of homogeneous material in controlled EEE; Cadmium and its compounds in electrical contact; Cadmium in filter glass or glass used for reflectance standards; Cadmium in printing ink for the application of enamel on glass; Cadmium alloy as electrical or mechanical solder joint to electrical conductor located directly on voice coil in transducer used in high‑powered loudspeaker with sound pressure level of 100 dB (A) or more; Cadmium and cadmium oxide in thick film paste used on aluminium bonded beryllium oxide.
 Cadmium-containing silver brazing alloy
 Captafol {2425-06-1}
-Carbamates
-Carbon monoxide [CO] {630-08-0}
+Carbamates // Exclusions: Benomyl; Carbendazim; Chlorpropham; Propham; Thiophanate-methyl; Preparations containing not more than 1%, weight in weight, of propoxur and not containing any other carbamate; Preparations containing not more than 1%, weight in weight, of methomyl and not containing any other carbamate.
+Carbamates (quaternaries and bisquaternaries of dimethylcarbamoyloxypyridines) // controlled from 21 Aug 2023 ; Quaternaries of dimethylcarbamoyloxypyridines: ; 1-(N,N-dialkyl(≤C10)-N-(n-(hydroxyl, cyano, acetoxy)alkyl(≤C10)) ammonio)-n-(N-(3- dimethylcarbamoxy-α-picolinyl)-N,N-dialkyl(≤C10) ammonio)decane dibromide (n=1-8), which include but are not limited to — ; includes 1-(N,N-dimethyl-N-(2-; hydroxy)ethylammonio)-10-(N-(3-; dimethylcarbamoxy-α-picolinyl)-N,N-; dimethylammonio)decane dibromide ; Bisquaternaries of dimethylcarbamoyloxypyridines: 1,n-Bis(N-(3- dimethylcarbamoxy-α-picolyl)-N,N-dialkyl(≤C10) ammonio)-alkane-(2,(n-1)-dione) dibromide ; (n=2-12), which include but are not limited to — ; includes 1,10-Bis(N-(3-dimethylcarbamoxy-α-; picolyl)-N-ethyl-N-; methylammonio)decane-2,9-dione; dibromide
+Carbon monoxide {630-08-0} // Exclusions: Gas mixtures containing carbon monoxide weighing less than 1 metric tonne; Gas mixtures containing carbon monoxide as by- products from combustion activities.
 Carbon tetrafluoride {75-73-0}
-Chlorinated hydrocarbons (used as pesticides)
-Chlorine {7782-50-5}
+Chemicals, except for those listed in Schedule 1 of the Annex on Chemicals of the Chemical Weapons Convention, containing a phosphorus atom to which is bonded one methyl, ethyl or propyl (normal or iso) group but not further carbon atoms // includes Methylphosphonyl dichloride; Dimethyl methylphosphonate ; controlled from 21 Aug 2023 ; Exclusions: Fonofos: O-Ethyl S-phenyl ethylphosphonothiolothionate; Substances containing not more than 30%, weight in weight, of any of these chemicals, excluding methylphosphonyl dichloride and ethylphosphonic dichloride.
+Chlorinated hydrocarbons // Exclusions: Paper impregnated with not more than 0.3%, weight in weight, of benzene hexachloride or gamma - BHC provided it is labelled with directions that no food, wrapped or unwrapped, or food utensils are to be placed on the treated paper, and that it is not to be used where food is prepared or served.
+Aldrin // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Benzene hexachloride (BHC) // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Bromocyclen // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Camphechlor (Toxaphene) [Toxaphene] // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Chlorbenside // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Chlorbicyclen // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Chlordane // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Chlordecone // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Chlordimeform // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Chlorfenethol // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Chlorfenson // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Chlorfensulphide // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Chlorobenzilate // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Chloropropylate // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Dicophane (DDT) pp'-DDT [DDT] // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Dicofol {115-32-2} // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Dieldrin // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Endosulfan // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Endrin // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Fenazaflor // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Fenson // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Fluorbenzide // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Gamma benzene hexachloride (Gamma - BHC), also known as Lindane [Lindane] // listed under Chlorinated hydrocarbons; that group's exclusions apply
+HCH (mixed isomers) // listed under Chlorinated hydrocarbons; that group's exclusions apply
+HEOD (1,2,3,4,10,10-hexachloro-6,7-epoxy- 1,4,4a,5,6,7,8,8a- octahydro-1, 4 (exo): 5,8 (endo)-dimethano naphthalene) // listed under Chlorinated hydrocarbons; that group's exclusions apply
+HHDN (1,2,3,4,10,10-hexachloro-1,4,4a,5,8,8a- hexahydro-1,4 (exo):5,8 (endo)-dimethano naphthalene) // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Heptachlor // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Hexachloroethane // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Isobenzan // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Isodrin // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Kelevan // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Methoxychlor (1,1,1-trichloro-2,2-di-(p- methoxyphenyl) ethane) // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Mirex // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Polychlorinated butadienes // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Tetrachlorodiphenylethane (TDE; 1,1-dichloro-2,2-bis (p-chlorophenyl) ethane) [TDE] // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Tetradifon // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Tetrasul // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Allied chlorinated hydrocarbon compounds used as pesticides (insecticides, acaricides, etc.) // listed under Chlorinated hydrocarbons; that group's exclusions apply
+Chlorine {7782-50-5} // Exclusions: Chlorine used for chlorination of water in swimming pools.
 Chlorine trifluoride {7790-91-2}
 Chlorobenzenes
-Chlorophenols
-Chlorophenoxyacids
+Monochlorobenzene // listed under Chlorobenzenes; that group's exclusions apply
+Meta-dichlorobenzene // listed under Chlorobenzenes; that group's exclusions apply
+Ortho-dichlorobenzene // listed under Chlorobenzenes; that group's exclusions apply
+Trichlorobenzene // listed under Chlorobenzenes; that group's exclusions apply
+Tetrachlorobenzene // listed under Chlorobenzenes; that group's exclusions apply
+Pentachlorobenzene // listed under Chlorobenzenes; that group's exclusions apply
+Hexachlorobenzene // listed under Chlorobenzenes; that group's exclusions apply
+Chlorophenols // Exclusions: Substances containing not more than 1%, weight in weight, of chlorophenols.
+Monochlorophenol // listed under Chlorophenols; that group's exclusions apply
+Dichlorophenol // listed under Chlorophenols; that group's exclusions apply
+Trichlorophenol // listed under Chlorophenols; that group's exclusions apply
+Tetrachlorophenol // listed under Chlorophenols; that group's exclusions apply
+Pentachlorophenol and its salts and esters // listed under Chlorophenols; that group's exclusions apply
+Chlorophenoxyacids; their salts, esters, amines [2,4,5-T]
 Chloropicrin {76-06-2}
+Chlorosarin: O-Isopropyl methylphosphonochloridate {1445-76-7} // controlled from 21 Aug 2023
 Chlorosilanes
+Hexachlorodisilane // listed under Chlorosilanes; that group's exclusions apply
+Phenyltrichlorosilane // listed under Chlorosilanes; that group's exclusions apply
+Tetrachlorosilane // listed under Chlorosilanes; that group's exclusions apply
+Chlorosoman: O-Pinacolyl methylphosphonochloridate {7040-57-5} // controlled from 21 Aug 2023
 Chlorosulphonic acid [chlorosulfonic acid] {7790-94-5}
-Chlorpyrifos {2921-88-2}
-Chromic acid {7738-94-5}
-Cyanides [sodium cyanide; potassium cyanide]
-Dechlorane Plus {13560-89-9}
+Chromic acid {7738-94-5} // Exclusions: Substances containing not more than 9%, weight in weight, of chromic acid; Photographic solutions containing chromic acid in individual containers containing not more than 15 kilograms each of such solutions and of aggregate weight of not more than 500 kilograms of such solutions.
+Cyanides, not including cyanogen chloride // Exclusions: Ferrocyanides; Ferricyanides; Acetonitrile; Acrylonitrile; Butyronitrile; 2-Dimethylaminoacetonitrile; Isobutyronitrile; Methacrylonitrile; Propionitrile.
+Cyanogen chloride {506-77-4}
+Dechlorane plus {13560-89-9} // controlled from 1 Mar 2023
+Dialkyl (Me, Et, n-Pr or i-Pr) N,N-dialkyl (Me, Et, n-Pr or i-Pr)-phosphoramidates // controlled from 21 Aug 2023 ; Exclusions: Substances containing not more than 30%, weight in weight, of dialkyl (Me, Et, n-Pr or i-Pr) N,N-dialkyl (Me, Et, n-Pr or i-Pr)-phosphoramidates.
 Diborane {19287-45-7}
-Dibromochloropropane [DBCP] {96-12-8}
-Dicofol {115-32-2}
-Diethyl sulphate [diethyl sulfate] {64-67-5}
-Dinitro-ortho-cresol and its salts [DNOC]
-Dinosam {4097-36-3}
-Dinoseb {88-85-7}
-Diquat
-Drazoxolon {5707-69-7}
-Dustable powder formulations
-Endothal {145-73-3; 28874-46-6; 129-67-9}
+Dibromochloropropane {96-12-8}
+Diethyl phosphite {762-04-9} // controlled from 21 Aug 2023 ; Exclusions: Substances containing not more than 30%, weight in weight, of diethyl phosphite.
+Diethyl sulphate {64-67-5}
+Dinitro-ortho-cresol (DNOC) and its salts (such as ammonium salt, potassium salt and sodium salt)
+Dinosam; its compounds with a metal or a base {4097-36-3}
+Dinoseb and its salts and esters [Binapacryl] {88-85-7}
+Diquat; its salts
+Drazoxolon; its salts {5707-69-7} // Exclusions: Dressings on seeds.
+Dustable powder formulations containing a combination of - Benomyl at or above 7 percent, carbofuran at above 10 percent, thiram at or above 15 percent.
+Endothal; its salts {145-73-3; 28874-46-6; 129-67-9}
 Epichlorohydrin {106-89-8}
-Ethyl mercaptan [ethanethiol] {75-08-1}
-Ethylene dichloride [1,2-dichloroethane] {107-06-2}
-Ethylene imine [aziridine] {151-56-4}
-Ethylene oxide {75-21-8}
+Ethyl mercaptan {75-08-1} // Exclusions: Substances containing less than 1%, weight in weight, of ethyl mercaptan
+Ethylene dichloride {107-06-2}
+Ethylene imine {151-56-4}
+Ethylene oxide {75-21-8} // Exclusions: Mixtures of inert gases and ethylene oxide comprising not more than 12%, weight in weight, of ethylene oxide contained in cylinders of water capacity less than 47 litres and for aggregate of not more than 3 numbers of such cylinders.
 Ferric chloride {7705-08-0}
-Fipronil {120068-37-3}
+Fipronil {120068-37-3} // Exclusions: Formulated products containing Fipronil approved for household use and belonging to Table 5 of the WHO Recommended Classification of Pesticides by hazard.
 Fluorine {7782-41-4}
 Fluoroacetamide {640-19-7}
-Formaldehyde [formalin] {50-00-0}
-Formetanate {22259-30-9}
-Formic acid {64-18-6}
+Formaldehyde {50-00-0} // Exclusions: Photographic glazing or hardening solutions; Any substance (except paint) containing not more than 5%, weight in weight, of formaldehyde
+Formaldehyde in paint {50-00-0} // Exclusions: Paint containing less than 0.01%, weight in weight, of formaldehyde; Paint containing formaldehyde for application on outdoor areas or for industrial use, if — (a)     the paint is sold or supplied in a container with a label affixed on the exterior of the container; and (b)     the label complies with Part IV of this Schedule.
+Formic acid {64-18-6} // Exclusions: Substances containing not more than 5%, weight in weight, of formic acid.
 Germane {7782-65-2}
-Hexabromocyclododecane [HBCD; HBCDD] {3194-55-6; 25637-99-4; 134237-50-6; 134237-51-7; 134237-52-8}
-Hydrazine {302-01-2}
-Hydrochloric acid; hydrogen chloride {7647-01-0}
-Hydrofluoric acid; hydrogen fluoride [HF] {7664-39-3}
-Hydrogen cyanide; hydrocyanic acid [HCN] {74-90-8}
+Hexabromocyclododecane (HBCD) {3194-55-6; 25637-99-4; 134237-50-6; 134237-51-7; 134237-52-8}
+Hexavalent chromium in controlled EEE // Exclusions: Controlled EEE containing hexavalent chromium not exceeding 0.1% maximum concentration value by weight of homogeneous material in controlled EEE ; Hexavalent chromium as anticorrosion agent, not exceeding 0.75% by weight, in the cooling solution of carbon steel cooling system in absorption refrigerator.
+Hexazinone
+Hydrazine anhydrous; Hydrazine aqueous solutions {302-01-2}
+Hydrochloric acid {7647-01-0} // Exclusions: Substances containing not more than 9%, weight in weight, of hydrochloric acid.
+Hydrofluoric acid // Exclusions: Preparations or solutions containing not more than 2%, weight in weight, of hydrofluoric acid.
+Hydrofluorocarbons, including mixtures // Exclusions: Any manufactured product containing any substance mentioned in the opposite column, not being a container containing such a substance.
+1,1,2,2-tetrafluoroethane // listed under Hydrofluorocarbons, including mixtures; that group's exclusions apply
+1,1,1,2-tetrafluoroethane // listed under Hydrofluorocarbons, including mixtures; that group's exclusions apply
+1,1,2-Trifluoroethane // listed under Hydrofluorocarbons, including mixtures; that group's exclusions apply
+1,1,1,3,3-Pentafluoropropane // listed under Hydrofluorocarbons, including mixtures; that group's exclusions apply
+1,1,1,3,3-Pentafluorobutane // listed under Hydrofluorocarbons, including mixtures; that group's exclusions apply
+1,1,1,2,3,3,3-Heptafluoropropane // listed under Hydrofluorocarbons, including mixtures; that group's exclusions apply
+1,1,1,2,2,3-Hexafluoropropane // listed under Hydrofluorocarbons, including mixtures; that group's exclusions apply
+1,1,1,2,3,3-Hexafluoropropane // listed under Hydrofluorocarbons, including mixtures; that group's exclusions apply
+1,1,1,3,3,3-Hexafluoropropane // listed under Hydrofluorocarbons, including mixtures; that group's exclusions apply
+1,1,2,2,3-pentafluoropropane // listed under Hydrofluorocarbons, including mixtures; that group's exclusions apply
+1,1,1,2,2,3,4,5,5,5 decafluoropentane // listed under Hydrofluorocarbons, including mixtures; that group's exclusions apply
+Difluoromethane // listed under Hydrofluorocarbons, including mixtures; that group's exclusions apply
+Pentafluoroethane // listed under Hydrofluorocarbons, including mixtures; that group's exclusions apply
+1,1,1-Trifluoroethane // listed under Hydrofluorocarbons, including mixtures; that group's exclusions apply
+Fluoromethane (Methyl Fluoride) // listed under Hydrofluorocarbons, including mixtures; that group's exclusions apply
+1,2-Difluoroethane // listed under Hydrofluorocarbons, including mixtures; that group's exclusions apply
+1,1-Difluoroethane // listed under Hydrofluorocarbons, including mixtures; that group's exclusions apply
+Trifluoromethane // listed under Hydrofluorocarbons, including mixtures; that group's exclusions apply
+Hydrogen chloride
+Hydrogen cyanide; Hydrocyanic acid {74-90-8} // Exclusions: Preparations of wild cherry; In reagent kits supplied for medical or veterinary purposes, substances containing less than the equivalent of 0.1%, weight in weight, of hydrocyanic acid.
+Hydrogen fluoride {7664-39-3}
 Hydrogen selenide {7783-07-5}
-Iprodione {36734-19-7}
-Isocyanates [MIC; methyl isocyanate; TDI; MDI]
-Lead compounds in paint
-Long-chain perfluorocarboxylic acids, salts and related compounds [LC-PFCA; PFNA; PFDA; PFUnDA; PFDoDA; PFTrDA; PFTDA] {375-95-1; 335-76-2; 2058-94-8; 307-55-1; 72629-94-8; 376-06-7}
-Medium-chain chlorinated paraffins [MCCP] {85535-85-9}
-Mercury and its compounds [mercury in batteries, lamps, thermometers] {7439-97-6}
-Metanil yellow
-Methyl bromide [bromomethane] {74-83-9}
-Methyl chloride [chloromethane] {74-87-3}
-Methyl mercaptan [methanethiol] {74-93-1}
-Monomethyl-tetrachloro-diphenyl methane
+Iprodione {36734-19-7} // controlled from 1 Mar 2023
+Isocyanates // Exclusions: Polyisocyanates containing less than 0.7%, weight in weight, of free monomeric diisocyanates; Pre-polymerised isocyanates in polyurethane paints and lacquers; Hardeners and bonding agents for immediate use in adhesives.
+Lead and its compounds in controlled EEE // Exclusions: Controlled EEE containing lead not exceeding 0.1% maximum concentration value by weight of homogeneous material in controlled EEE; Lead in glass of cathode ray tube; Lead, not exceeding 0.2% by weight, in glass of fluorescent tube; Lead, not exceeding 0.35% by weight, as an alloying element in steel for machining purposes or galvanised steel; Lead, not exceeding 0.4% by weight, as an alloying element in aluminium; Lead, not exceeding 4% by weight, in copper alloy; Lead in high melting temperature type solder (that is, lead-based alloy containing 85% by weight or more lead); Electrical and electronic component containing lead in –– (a) glass or ceramic (other than dielectric ceramic in capacitor); or (b) glass or ceramic matrix compound; Lead in dielectric ceramic in capacitor for rated voltage of 125 V AC, 250 V DC or higher; Lead in bearing shell or bush for refrigerant- containing compressor for heating, ventilation, air conditioning or refrigeration application; Lead in white glass for optical application; Lead in filter glass or glass used for reflectance standards; Lead in printing ink for the application of enamel on glass; Lead in solder for –– (a) completing viable electrical connection between semiconductor die and carrier within integrated circuit flip chip package; (b) soldering to machined-through hole discoidal or planar array ceramic multilayer capacitor; or (c) soldering thin copper wire (with diameter not exceeding 100 μm) in power transformer; Lead compounds in paint Lead in soldering materials in mercury-free flat fluorescent lamp; Lead oxide in surface conduction electron emitter display used in structural element; Lead bound in crystal glass; Lead in cermet-based trimmer potentiometer element; Lead in plating layer of high-voltage diode on base of zinc borate glass body. Paint in which the total lead does not exceed 0.009% by weight of the paint; Paint in which the total lead exceeds 0.009% by weight of the paint, and which is — (a) copper-based anti-fouling paint or zinc- based anti-corrosion paint; (b) imported into or manufactured in Singapore, other than solely for export; and (c) in a container that is labelled in accordance with Part III of this Schedule.
+Lewisites [Lewisite 1; Lewisite 2; Lewisite 3] // includes Lewisite 1: 2-Chlorovinyldichloroarsine; Lewisite 2: Bis(2-chlorovinyl)chloroarsine; Lewisite 3: Tris(2-chlorovinyl)arsine ; controlled from 21 Aug 2023
+Long-chain perfluorocarboxylic acids (LC-PFCAs) (chain lengths at least C9 but not exceeding C21); their salts and related compounds [PFNA; PFDA; PFUnDA; PFDoDA] // controlled from 1 Aug 2025
+Medium-chain chlorinated paraffins (chain lengths at least C14 but not exceeding C17) {85535-85-9} // controlled from 1 Aug 2025
+Lead tetra-ethyl and similar lead containing compounds in petrol intended for use in Singapore as fuel for motor vehicles
+Mercury compounds including inorganic mercury compounds, alkyl mercury compounds, alkyloxyalkyl and aryl mercury compounds, and other organic compounds of mercury
+Mercury
+Mercury or any mercury compound in controlled EEE // controlled from 1 Aug 2025 ; Exclusions: Controlled EEE containing mercury of not more than 0.1% maximum concentration value by weight of homogeneous material in controlled EEE.
+Mercury or any mercury compound in batteries // Exclusions: Batteries (including batteries in button form) containing not more than 0.0005% by weight of mercury per cell.
+Mercury or any mercury compound in cold cathode fluorescent lamps, and external electrode fluorescent lamps, used for electronic displays // controlled from 1 Aug 2025
+Mercury or any mercury compound in the following electrical and electronic measuring devices // includes Melt pressure transducers; Melt pressure transmitters; Melt pressure sensors ; controlled from 1 Aug 2025 ; Exclusions: The following electrical and electronic measuring devices, if they are installed in large‑scale equipment or used for high precision measurement, where no suitable mercury free alternative is available: Melt pressure transducers Melt pressure transmitters Melt pressure sensors.
+Mercury or any mercury compound in fluorescent lamps used primarily for general lighting purposes // controlled from 1 Aug 2025 ; Exclusions: Circular fluorescent lamps or other linear fluorescent lamps, if each lamp contains not more than 10 mg of mercury per lamp; Compact fluorescent lamps, if each lamp — (a) has a non‑integrated ballast and contains not more than 5 mg of mercury per lamp burner; or (b) has an integrated ballast, uses more than 30 W, and contains not more than 5 mg of mercury per lamp burner; Triband phosphor linear fluorescent lamps, if each lamp uses less than 60 W and contains not more than 5 mg of mercury per lamp.
+Mercury or any mercury compound in high pressure mercury vapour lamps used primarily for general lighting purposes
+Mercury or any mercury compound in strain gauges to be used in plethysmographs // controlled from 1 Aug 2025
+Mercury or any mercury compound in switches and relays // controlled from 1 Aug 2025 ; Exclusions: Very high accuracy capacitance and loss measurement bridges and high frequency radio frequency switches and relays in monitoring and control instruments with a maximum mercury content of 20 mg per bridge, switch or relay, if they are used for research and development purposes.
+Mercury or any mercury compound in the following non-electronic measuring devices:  large-scale equipment or those used for high // includes Barometers; Hygrometers; Manometers; Thermometers; Sphygmomanometers ; Exclusions: Non‑electronic measuring devices installed in precision measurement, where no suitable mercury‑free alternative is available.
+Mercury or any mercury compound in mercury vacuum pumps // controlled from 1 Aug 2025
+Mercury or any mercury compound in photographic film and paper // controlled from 1 Aug 2025
+Mercury or any mercury compound in propellant for satellites and spacecraft // controlled from 1 Aug 2025
+Mercury or any mercury compound in tyre balancers and wheel weights // controlled from 1 Aug 2025
+Metanil yellow (sodium salt of metanilylazo-diphenylamine) // Exclusions: Dye-indicators used in laboratories
+Methyl- (bis(diethylamino)methylene)phosphonamidoflu oridate [Novichok; A-242] // controlled from 21 Aug 2023
+Methyl chloride {74-87-3}
+Methyl mercaptan {74-93-1} // Exclusions: Substances containing less than 1%, weight in weight, of methyl mercaptan
+Monomethyl-dibromodiphenyl methane
 Monomethyl-dichloro-diphenyl methane
-Monomethyl-dibromo-diphenyl methane
-Neonicotinoid compounds
+Monomethyltetrachloro diphenyl methane
+N,N-Dialkyl (Me, Et, n-Pr or i-Pr) aminoethane-2-thiols and corresponding protonated salts // controlled from 21 Aug 2023 ; Exclusions: Substances containing not more than 30%, weight in weight, of N,N-Dialkyl (Me, Et, n-Pr or i-Pr) aminoethane-2-thiols and corresponding protonated salts.
+N,N-Dialkyl (Me, Et, n-Pr or i-Pr) aminoethyl-2-chlorides and corresponding protonated salts // controlled from 21 Aug 2023 ; Exclusions: Substances containing not more than 30%, weight in weight, of N,N-Dialkyl (Me, Et, n-Pr or i-Pr) aminoethyl-2-chlorides and corresponding protonated salts, excluding 2-(N,N- Diisopropylamino)ethylchloride hydrochloride, and 2-(N,N-Diethylamino)ethylchloride hydrochloride.
+Neonicotinoid compounds used as pesticides // Exclusions: Formulated products containing Imidacloprid approved for household use and belonging to Table 5 of the WHO Recommended Classification of Pesticides by Hazard.
+Imidacloprid // listed under Neonicotinoid compounds used as pesticides; that group's exclusions apply
 Niclofolan {10331-57-4}
 Nicotine sulphate {65-30-5}
-Nitric acid {7697-37-2}
+Nitric acid {7697-37-2} // Exclusions: Substances containing not more than 9%, weight in weight, of nitric acid.
 Nitric oxide {10102-43-9}
-Nitrobenzene {98-95-3}
+Nitrobenzene {98-95-3} // Exclusions: Substances containing less than 0.1%, weight in weight, of nitrobenzene; Soaps containing less than 1%, weight in weight, of nitrobenzene; Polishes and cleansing agents.
+Nitrogen mustards [HN1; HN2; HN3] // includes HN1: Bis(2-chloroethyl)ethylamine; HN2: Bis(2-chloroethyl)methylamine; HN3: Tris(2-chloroethyl)amine ; controlled from 21 Aug 2023
 Nitrogen trifluoride {7783-54-2}
-Nonylphenol and nonylphenol ethoxylates
-Oleum; sulphuric acid [fuming sulfuric acid] {8014-95-7; 7664-93-9}
-Orange II
-Organic peroxides
-Organo-tin compounds [tributyltin]
-Ozone depleting substances [CFC; HCFC; halon]
-Paraquat {4685-14-7}
-Perchloromethyl mercaptan {594-42-3}
-Perfluorohexane sulfonic acid, salts and related compounds [PFHxS] {355-46-4}
-Perfluorooctane sulfonate [PFOS] {1763-23-1}
-Perfluorooctanoic acid, salts and related compounds [PFOA] {335-67-1}
-Phenols
+Nonylphenol and nonylphenol ethoxylates // controlled from 1 Mar 2023
+O-Alkyl (≤C10, incl. cycloalkyl) alkyl (Me, Et, n-Pr or i-Pr)-phosphonofluoridates [Sarin; Soman; GB; GD] // includes Sarin: O-Isopropyl; methylphosphonofluoridate; Soman: O-Pinacolyl ; controlled from 21 Aug 2023
+O-alkyl (H or ≤C10, incl. cycloalkyl) N-(1-(dialkyl(≤C10, incl. cycloalkyl)amino))alkylidene(H or ≤C10, incl. cycloalkyl) phosphoramidofluoridates and corresponding alkylated or protonated salts [Novichok; A-232; A-234] // controlled from 21 Aug 2023 ; includes O-n-Decyl N-(1-(di-n-decylamino)-n-; decylidene)phosphoramidofluoridate; Methyl (1-(diethylamino)ethylidene); phosphoramidofluoridate; Ethyl (1-(diethylamino)ethylidene); phosphoramidofluoridate
+O-Alkyl (H or ≤C10, incl. cycloalkyl) O-2-dialkyl (Me, Et, n-Pr or i-Pr)-aminoethyl alkyl (Me, Et, n-Pr or i-Pr) phosphonites and corresponding alkylated or protonated salts [QL] // controlled from 21 Aug 2023 ; includes QL: O-Ethyl O-2-diisopropylaminoethyl; methylphosphonite
+O-Alkyl (H or ≤C10, incl. cycloalkyl) S-2-dialkyl (Me, Et, n-Pr or i-Pr)-aminoethyl alkyl (Me, Et, n-Pr or i-Pr) phosphonothiolates and corresponding alkylated or protonated salts [VX] // controlled from 21 Aug 2023 ; includes VX: O-Ethyl S-2-diisopropylaminoethyl; methyl phosphonothiolate
+Oleum
+Orange II (sodium salt of p-(2-hydroxy-1- naphthylazo) benzenesulphonic acid) // Exclusions: Dye-indicators used in laboratories
+Organic peroxides // Exclusions: Car puttys; Substances and preparations containing not more than 3%, weight in weight, of organic peroxides; Solutions of not more than 60%, weight in weight, of methyl ethyl ketone peroxides and total aggregate weight of less than 50 kilograms of such solutions.
+Organo-tin compounds
+Compounds of fentin // listed under Organo-tin compounds; that group's exclusions apply
+Cyhexatin // listed under Organo-tin compounds; that group's exclusions apply
+Tributyl tin compounds // listed under Organo-tin compounds; that group's exclusions apply
+Ozone depleting substances // Exclusions: Products containing any ozone depleting substance other than the following products: (a) in the case of chlorofluorocarbons - (i) air-conditioners in vehicles registered on or after 1st January 1995 or intended for such vehicles; (ii) equipment for domestic or commercial refrigeration or air-conditioning installed on or after 1st January 1993, or heat pump equipment, which contains any chlorofluorocarbon substance as a refrigerant or in any insulating material of such equipment; (iii) refrigerators that have a compressor rating which exceeds one horsepower; (iv) non-pharmaceutical aerosol products; (v) insulation boards, panels or pipe covers; (vi) polystyrene sheets or finished products; (b) in the case of Halons, portable fire extinguishers; and (c) in the case of bromotrifluoromethane, fire protection systems with building plans approved after 17th June 1991 and installed after 31st December 1991.
+Chlorofluorocarbons // listed under Ozone depleting substances; that group's exclusions apply
+Chloroheptafluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Chloropentafluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Chlorotrifluoromethane // listed under Ozone depleting substances; that group's exclusions apply
+Dichlorodifluoromethane // listed under Ozone depleting substances; that group's exclusions apply
+Dichlorohexafluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Dichlorotetrafluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Heptachlorofluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Hexachlorodifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Pentachlorofluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Pentachlorotrifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Tetrachlorodifluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Tetrachlorotetrafluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Trichlorofluoromethane // listed under Ozone depleting substances; that group's exclusions apply
+Trichloropentafluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Trichlorotrifluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Halons // listed under Ozone depleting substances; that group's exclusions apply
+Bromochlorodifluoromethane // listed under Ozone depleting substances; that group's exclusions apply
+Bromochloromethane // listed under Ozone depleting substances; that group's exclusions apply
+Bromotrifluoromethane // listed under Ozone depleting substances; that group's exclusions apply
+Dibromotetrafluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Hydrochlorofluorocarbons // listed under Ozone depleting substances; that group's exclusions apply
+1,1-dichloro-1-fluoro-ethane // listed under Ozone depleting substances; that group's exclusions apply
+1,1-dichloro-2,2,3,3,3-pentafluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+1,3-dichloro-1,2,2,3,3-pentafluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+1-chloro-1,1-difluoro-ethane // listed under Ozone depleting substances; that group's exclusions apply
+Chlorodifluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Chlorodifluoromethane // listed under Ozone depleting substances; that group's exclusions apply
+Chlorodifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Chlorofluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Chlorofluoromethane // listed under Ozone depleting substances; that group's exclusions apply
+Chlorofluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Chlorohexafluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Chloropentafluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Chlorotetrafluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Chlorotetrafluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Chlorotrifluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Chlorotrifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Dichlorodifluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Dichlorodifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Dichlorofluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Dichlorofluoromethane // listed under Ozone depleting substances; that group's exclusions apply
+Dichlorofluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Dichloropentafluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Dichlorotetrafluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Dichlorotrifluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Dichlorotrifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Hexachlorofluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Pentachlorodifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Pentachlorofluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Tetrachlorodifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Tetrachlorofluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Tetrachlorofluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Tetrachlorotrifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Trichlorodifluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Trichlorodifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Trichlorofluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Trichlorofluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Trichlorotetrafluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Trichlorotrifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Hydrobromofluorocarbons // listed under Ozone depleting substances; that group's exclusions apply
+Bromodifluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Bromodifluoromethane // listed under Ozone depleting substances; that group's exclusions apply
+Bromodifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Bromofluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Bromofluoromethane // listed under Ozone depleting substances; that group's exclusions apply
+Bromofluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Bromohexafluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Bromopentafluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Bromotetrafluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Bromotetrafluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Bromotrifluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Bromotrifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Dibromodifluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Dibromodifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Dibromofluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Dibromofluoromethane // listed under Ozone depleting substances; that group's exclusions apply
+Dibromofluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Dibromopentafluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Dibromotetrafluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Dibromotrifluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Dibromotrifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Hexabromofluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Pentabromodifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Pentabromofluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Tetrabromodifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Tetrabromofluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Tetrabromofluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Tetrabromotrifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Tribromodifluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Tribromodifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Tribromofluoroethane // listed under Ozone depleting substances; that group's exclusions apply
+Tribromofluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Tribromotetrafluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Tribromotrifluoropropane // listed under Ozone depleting substances; that group's exclusions apply
+Carbon tetrachloride [CCl4] // listed under Ozone depleting substances; that group's exclusions apply
+1,1,1-trichloroethane (methyl chloroform) [methyl chloroform] // listed under Ozone depleting substances; that group's exclusions apply
+Methyl bromide {74-83-9} // listed under Ozone depleting substances; that group's exclusions apply
+Р-alkyl (H or ≤C10, incl. cycloalkyl) N-(1-(dialkyl(≤C10, incl. cycloalkyl)amino))alkylidene(H or ≤C10, incl. cycloalkyl) phosphonamidic fluorides and corresponding alkylated or protonated salts [Novichok; A-230] // controlled from 21 Aug 2023 ; includes N-(1-(di-n-decylamino)-n-decylidene)-P-; decylphosphonamidic fluoride; Methyl-(1-(diethylamino)ethylidene); phosphonamidofluoridate
+Paraquat; its salts {4685-14-7} // controlled from 27 Feb 2026
+Pentadecafluorooctanoic acid (PFOA), its salts and related compounds [PFOA]
+Perchloromethyl mercaptan {594-42-3} // Exclusions: Substances containing less than 1%, weight in weight, of perchloromethyl mercaptan
+Perfluorohexane sulfonic acid (PFHxS); its salts and related compounds [PFHxS]
+Perfluorooctane sulfonic acid (PFOS) [PFOS]
+PFIB: 1,1,3,3,3-Pentafluoro-2- (trifluoromethyl)-1-propene // controlled from 21 Aug 2023
+Phenols // Exclusions: Preparations containing less than 1%, weight in weight, of phenols; Phenols which are intended for the treatment of human ailments and other medical purposes; Soaps for washing; Tar (coal or wood), crude or refined; Photographic solutions containing hydroquinone in individual containers containing not more than 15 kilograms each of such solutions and of aggregate weight of not more than 500 kilograms of such solutions.
+Catechol // listed under Phenols; that group's exclusions apply
+Cresol // listed under Phenols; that group's exclusions apply
+Hydroquinone // listed under Phenols; that group's exclusions apply
+Octyl phenol // listed under Phenols; that group's exclusions apply
+Phenol // listed under Phenols; that group's exclusions apply
+Resorcinol // listed under Phenols; that group's exclusions apply
 Phosgene {75-44-5}
-Phosphides [aluminium phosphide; zinc phosphide]
+Phosphides
 Phosphine {7803-51-2}
-Phosphoric acid {7664-38-2}
-Phosphorus compounds used as pesticides [organophosphates]
+Phosphoric acid {7664-38-2} // Exclusions: Substances containing not more than 50%, weight in weight, of phosphoric acid.
+Phosphorus compounds used as pesticides (insecticides, acaricides, etc.) // Exclusions: Acephate; Bromophos; Iodofenphos; Malathion; Pirimiphos-methyl; Temephos; Tetrachlorvinphos; Preparations containing not more than 0.5%, weight in weight, of dichlorvos and not containing any other phosphorus compound; Materials impregnated with dichlorvos and not containing any other phosphorus compound for slow release; Preparations containing not more than 1%, weight in weight, of azamethiphos and not containing any other phosphorus compound.
+Chlorpyrifos {2921-88-2} // listed under Phosphorus compounds used as pesticides (insecticides, acaricides, etc.), which includes but is not limited to; that group's exclusions apply ; controlled from 27 Feb 2026
+Methamidophos // listed under Phosphorus compounds used as pesticides (insecticides, acaricides, etc.), which includes but is not limited to; that group's exclusions apply
+Methyl-parathion // listed under Phosphorus compounds used as pesticides (insecticides, acaricides, etc.), which includes but is not limited to; that group's exclusions apply
+Monocrotophos // listed under Phosphorus compounds used as pesticides (insecticides, acaricides, etc.), which includes but is not limited to; that group's exclusions apply
+Parathion // listed under Phosphorus compounds used as pesticides (insecticides, acaricides, etc.), which includes but is not limited to; that group's exclusions apply
+Phosphamidon // listed under Phosphorus compounds used as pesticides (insecticides, acaricides, etc.), which includes but is not limited to; that group's exclusions apply
+Trichlorfon // listed under Phosphorus compounds used as pesticides (insecticides, acaricides, etc.), which includes but is not limited to; that group's exclusions apply
 Phosphorus oxybromide {7789-59-5}
 Phosphorus oxychloride {10025-87-3}
 Phosphorus pentabromide {7789-69-7}
 Phosphorus pentachloride {10026-13-8}
 Phosphorus pentafluoride {7647-19-0}
 Phosphorus trichloride {7719-12-2}
-Polybrominated biphenyls [PBB]
-Polybrominated diphenyl ethers [PBDE]
-Polychlorinated biphenyls [PCB]
-Polychlorinated terphenyls [PCT]
-Potassium hydroxide [caustic potash] {1310-58-3}
+Polybrominated biphenyls
+Polybrominated biphenyls in controlled EEE // Exclusions: Controlled EEE containing polybrominated biphenyls not exceeding 0.1% maximum concentration value by weight of homogeneous material in controlled EEE.
+Polybrominated diphenyl ethers (PBDEs)
+Polybrominated diphenyl ethers in controlled EEE // Exclusions: Controlled EEE containing polybrominated diphenyl ethers not exceeding 0.1% maximum concentration value by weight of homogeneous material in controlled EEE.
+Polychlorinated biphenyls
+Polychlorinated terphenyls
+Polychlorinated naphthalenes
+Potassium hydroxide {1310-58-3} // Exclusions: Substances containing not more than 17%, weight in weight, of potassium hydroxide; Accumulators; Batteries.
 Prochloraz {67747-09-5}
-Pyrethroid compounds
-Sodium azide {26628-22-8}
-Sodium hydroxide [caustic soda] {1310-73-2}
-Sulphur tetrafluoride [sulfur tetrafluoride] {7783-60-0}
-Sulphur trioxide [sulfur trioxide] {7446-11-9}
-Sulphuryl chloride [sulfuryl chloride] {7791-25-5}
-Sulphuryl fluoride [sulfuryl fluoride] {2699-79-8}
-Tetraethyl lead, tetramethyl lead and similar lead compounds {78-00-2; 75-74-1}
-Thallium {7440-28-0}
+Pyrethroid compounds used as pesticides // Exclusions: Formulated products containing Fenvalerate approved for household use and belonging to Table 5 of the WHO Recommended Classification of Pesticides by Hazard.
+Fenvalerate // listed under Pyrethroid compounds used as pesticides; that group's exclusions apply
+Lambda-cyhalothrin // listed under Pyrethroid compounds used as pesticides; that group's exclusions apply
+Quinuclidin-3-ol {1619-34-7} // controlled from 21 Aug 2023 ; Exclusions: Substances containing not more than 30%, weight in weight, of quinuclidin-3-ol.
+Ricin {9009-86-3} // controlled from 21 Aug 2023
+Saxitoxin {35523-89-8} // controlled from 21 Aug 2023
+Short-chain chlorinated paraffins
+Sodium azide {26628-22-8} // Exclusions: Air bag devices in motor vehicles
+Sodium hydroxide {1310-73-2} // Exclusions: Substances containing not more than 17%, weight in weight, of sodium hydroxide; Made-up formulated preparations either liquid or solid for biochemical tests.
+Sulphur in diesel (fuel for use in Singapore) // Exclusions: Diesel with sulphur content 0.001% or less by weight
+Sulphur in petrol (fuel for use in Singapore) // Exclusions: Petrol with sulphur content 0.005% or less by weight
+Sulphur tetrafluoride {7783-60-0}
+Sulphur trioxide {7446-11-9}
+Sulphuric acid // Exclusions: Substances containing not more than 9%, weight in weight, of sulphuric acid; Accumulators; Batteries; Fire extinguishers; Photographic developers containing not more than 20%, weight in weight, of sulphuric acid.
+Sulphuryl chloride {7791-25-5}
+Sulphuryl fluoride {2699-79-8}
+Tetraethyl lead, tetramethyl lead and similar lead containing compounds
+Thallium; its salts {7440-28-0}
+Thiodiglycol: Bis(2-hydroxyethyl)sulfide {111-48-8} // controlled from 21 Aug 2023 ; Exclusions: Substances containing not more than 30%, weight in weight, of thiodiglycol: Bis(2-hydroxyethyl)sulfide.
+Thionyl chloride {7719-09-7} // controlled from 21 Aug 2023 ; Exclusions: Substances containing not more than 30%, weight in weight, of thionyl chloride.
 Titanium tetrachloride {7550-45-0}
+Triethanolamine {102-71-6} // controlled from 21 Aug 2023 ; Exclusions: Substances containing not more than 30%, weight in weight, of triethanolamine.
 Tris(2,3-dibromo-1-propyl)phosphate
 Tungsten hexafluoride {7783-82-6}
-UV-328 {25973-55-1}
+UV-328 {25973-55-1} // controlled from 1 Mar 2023
 `},
 {
   id: "mda",
