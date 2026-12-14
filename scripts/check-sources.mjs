@@ -73,7 +73,7 @@ async function snapshot(src) {
     const html = await rendered(src.url);
     const links = [...new Set([...html.matchAll(/href="([^"]+\.pdf[^"]*)"/gi)].map(m => new URL(m[1].replace(/&amp;/g, '&'), src.url).href))]
       .filter(h => src.followPdf.test(h)).sort();
-    if (!links.length) throw new Error(`no matching PDF links on ${src.url}`);
+    if (!links.length) throw new Error(`no matching PDF links on ${src.url}. Page starts: ${htmlToText(html).slice(0, 300).replace(/\n/g, ' | ')}`);
     const pdfs = [];
     for (const h of links) pdfs.push(`----- ${h} -----\n${await pdfText(h)}`);
     return htmlToText(html) + '\n\n' + pdfs.join('\n\n');
@@ -103,7 +103,7 @@ async function main() {
     const prev = await readFile(file, 'utf8').catch(() => null);
     console.log(`${id}: ${next.length} chars`);
       // A near-empty snapshot means the page loaded without its content (blocked, or built by script): treat as a failure.
-    if (next.replace(/=====.*=====|\s/g, '').length < 500 * urls.length) { failed.push(`${id}: page returned almost no text`); continue; }
+    if (next.replace(/=====.*=====|\s/g, '').length < 500 * urls.length) { failed.push(`${id}: page returned almost no text. Got: ${next.replace(/\n/g, ' | ').slice(0, 400)}`); continue; }
     if (prev !== next) { await writeFile(file, next); changed.push(id); }
   }
   const report = [
