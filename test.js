@@ -32,6 +32,13 @@ hit('acetone', 'mda', 'Part 2');
 hit('sulphuric acid', 'mda');            // sulph/sulf normalised
 hit('sulfur dichloride', 'cwc');
 miss('water', 'cwc');
+hit('arsine', 'nea-hs');                 // member of a grouped NEA entry
+hit('sodium azide', 'nea-hs');
+hit('chlorpyrifos', 'nea-hs');
+hit('PFOA', 'nea-hs');
+hit('ammonia', 'nea-hs');
+assert.ok(lists.find(l => l.id === 'nea-hs').entries.length > 350, 'full NEA Table 1 loaded');
+assert.match(window.LIBRARY_UPDATED, /^\d{4}-\d{2}-\d{2}$/);
 assert.strictEqual(lists.find(l => l.id === 'poisons').entries.length, 0);
 for (const l of lists) for (const e of l.entries) assert.ok(e.cls && e.name, `bad entry in ${l.id}: ${JSON.stringify(e)}`);
 console.log('ok', lists.map(l => `${l.id}:${l.entries.length}`).join(' '));

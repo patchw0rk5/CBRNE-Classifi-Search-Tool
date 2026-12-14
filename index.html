@@ -34,6 +34,7 @@
 
   header h1 { font-size:1.6rem; line-height:1.15; margin:0; letter-spacing:-.01em; }
   header p { margin:.35rem 0 0; color:var(--muted); max-width:60ch; }
+  header .updated { font-size:.88rem; margin-top:.6rem; }
 
   .search { margin:22px 0 10px; position:relative; }
   .search label { position:absolute; left:-9999px; }
@@ -110,6 +111,7 @@
   <header>
     <h1>CBRNE regulatory list lookup</h1>
     <p>Search a chemical, biological agent, explosive or drug to see which Singapore and international control lists it appears on, and how it is classified.</p>
+    <p class="updated" id="updated"></p>
   </header>
 
   <div class="search">
@@ -233,6 +235,7 @@ document.addEventListener('keydown', e => {
 });
 
 $('lists').innerHTML = lists.map(l => `<li><a href="${esc(l.source)}" target="_blank" rel="noopener">${esc(l.name)}</a> (${esc(l.short)}): ${esc(l.law)}. ${l.checked ? 'Checked ' + esc(l.checked) : 'Not loaded yet'}.</li>`).join('');
+$('updated').textContent = 'Library last updated ' + new Date(window.LIBRARY_UPDATED + 'T00:00:00').toLocaleDateString('en-SG', { day:'numeric', month:'long', year:'numeric' });
 const m = location.hash.match(/^#q=(.*)$/);
 if (m) $q.value = decodeURIComponent(m[1]);
 render();
