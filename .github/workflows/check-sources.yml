@@ -9,6 +9,10 @@ on:
         description: Check sources but don't open a PR
         type: boolean
         default: false
+      only:
+        description: Only check these list ids, comma-separated (blank = all)
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -27,6 +31,8 @@ jobs:
       - run: node scripts/check-sources.mjs --self-test && node test.js
       - id: check
         run: node scripts/check-sources.mjs
+        env:
+          ONLY: ${{ inputs.only }}
       - name: Open review PR if a source changed
         if: steps.check.outputs.changed != '' && !inputs.dry_run
         uses: peter-evans/create-pull-request@v7

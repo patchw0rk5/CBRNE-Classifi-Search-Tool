@@ -7,7 +7,7 @@ import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
-const FR_API = 'https://www.federalregister.gov/api/v1/documents.json?per_page=5&order=newest&fields[]=title&fields[]=publication_date&fields[]=html_url&fields[]=raw_text_url&conditions[term]=%22Annual%20List%20of%20Explosive%20Materials%22';
+const FR_API = 'https://www.federalregister.gov/api/v1/documents.json?per_page=5&order=newest&fields[]=title&fields[]=publication_date&fields[]=html_url&fields[]=document_number&conditions[term]=%22Annual%20List%20of%20Explosive%20Materials%22';
 
 // One entry per list in data.js. Pages that link to PDFs keep the PDF links in the snapshot,
 // so a new edition (new file name) shows up as a change.
@@ -77,7 +77,10 @@ async function snapshot(src) {
     const html = await rendered(src.url);
     const links = [...new Set([...html.matchAll(/href="([^"]+\.pdf[^"]*)"/gi)].map(m => new URL(m[1].replace(/&amp;/g, '&'), src.url).href))]
       .filter(h => src.followPdf.test(h)).sort();
-    if (!links.length) throw new Error(`no matching PDF links on ${src.url}. Page starts: ${htmlToText(html).slice(0, 300).replace(/\n/g, ' | ')}`);
+    if (!links.length) {
+      const all = [...html.matchAll(/href="([^"]*)"[^>]*>([^<]*)/gi)].filter(m => /pdf|table|annex|list/i.test(m[1] + m[2])).map(m => `${m[2].trim()} <${m[1]}>`);
+      throw new Error(`no matching PDF links on ${src.url}. Candidate links: ${all.slice(0, 40).join(' ; ') || 'none'}`);
+    }
     const pdfs = [];
     for (const h of links) pdfs.push(`----- ${h} -----\n${await pdfText(h)}`);
     return htmlToText(html) + '\n\n' + pdfs.join('\n\n');
@@ -86,8 +89,9 @@ async function snapshot(src) {
     const { results = [] } = await (await get(FR_API)).json();
     const doc = results.find(r => /Annual List of Explosive Materials/i.test(r.title));
     if (!doc) throw new Error('No Annual List of Explosive Materials found in the Federal Register API');
-    const raw = await (await get(doc.raw_text_url)).text();
-    return `${doc.title}\nPublished ${doc.publication_date}\n${doc.html_url}\n\n${raw.replace(/[ \t]+\n/g, '\n').trim()}`;
+    // Text from govinfo.gov: federalregister.gov rate-limits shared GitHub runners.
+    const gi = `https://www.govinfo.gov/content/pkg/FR-${doc.publication_date}/html/${doc.document_number}.htm`;
+    return `${doc.title}\nPublished ${doc.publication_date}\n${doc.html_url}\n${gi}\n\n${htmlToText(await (await get(gi)).text())}`;
   }
   if (/\.pdf($|\?)/i.test(src)) return pdfText(src);
   const text = htmlToText(await (await get(src)).text());
@@ -98,7 +102,9 @@ async function snapshot(src) {
 async function main() {
   await mkdir('sources', { recursive: true });
   const changed = [], failed = [];
+  const only = (process.env.ONLY || '').split(',').map(x => x.trim()).filter(Boolean);
   for (const [id, urls] of Object.entries(SOURCES)) {
+    if (only.length && !only.includes(id)) continue;
     const parts = [];
     try {
       for (const u of urls) parts.push(`===== ${u.federalRegister ? 'Federal Register API' : u.url || u} =====\n${await snapshot(u)}`);
