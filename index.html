@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CBRNE Regulatory List Lookup</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#16202a; --muted:#5b6672; --line:#dde2e8;
+          --hit:#b42318; --hitbg:#fef3f2; --ok:#067647; --okbg:#ecfdf3; --warn:#93370d; --warnbg:#fffaeb; --accent:#1d4ed8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1419; --card:#171e26; --ink:#e6ebf0; --muted:#9aa6b2; --line:#2a3440;
+            --hit:#f97066; --hitbg:#2b1715; --ok:#47cd89; --okbg:#10261b; --warn:#fdb022; --warnbg:#2a2111; --accent:#7aa2ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 20px; }
+  label { display:block; font-weight:600; margin-bottom:6px; }
+  .searchrow { display:flex; gap:8px; }
+  input[type=search] { flex:1; font-size:17px; padding:12px 14px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); }
+  input[type=search]:focus { outline:2px solid var(--accent); outline-offset:1px; }
+  .hint { color:var(--muted); font-size:13px; margin:6px 0 24px; }
+  .summary { font-weight:600; margin: 0 0 12px; }
+  section.list { background:var(--card); border:1px solid var(--line); border-radius:10px; margin-bottom:12px; overflow:hidden; }
+  .lh { display:flex; justify-content:space-between; align-items:baseline; gap:12px; padding:12px 16px; }
+  .lh h2 { font-size:15px; margin:0; }
+  .lh .law { color:var(--muted); font-size:12.5px; }
+  .badge { font-size:12px; font-weight:700; padding:3px 9px; border-radius:999px; white-space:nowrap; }
+  .b-hit { color:var(--hit); background:var(--hitbg); }
+  .b-none { color:var(--ok); background:var(--okbg); }
+  .b-na { color:var(--warn); background:var(--warnbg); }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:8px 16px; border-top:1px solid var(--line); vertical-align:top; }
+  th { font-size:12px; color:var(--muted); font-weight:600; }
+  td.cls { font-weight:600; color:var(--hit); width:32%; }
+  .syn, .note { color:var(--muted); font-size:12.5px; }
+  .cas { white-space:nowrap; font-family:ui-monospace,Menlo,Consolas,monospace; font-size:12.5px; }
+  .meta { padding:8px 16px 12px; border-top:1px solid var(--line); color:var(--muted); font-size:12.5px; }
+  .meta a { color:var(--accent); }
+  .more { padding:6px 16px 10px; color:var(--muted); font-size:13px; }
+  .disclaimer { margin-top:28px; padding:12px 16px; border-left:3px solid var(--warn); background:var(--warnbg); font-size:13px; }
+  .lists { margin-top:20px; font-size:13px; color:var(--muted); }
+  .lists li { margin: 4px 0; }
+  @media (max-width:600px) { .lh { flex-direction:column; } td.cls { width:auto; } th:nth-child(3), td:nth-child(3) { display:none; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>CBRNE Regulatory List Lookup</h1>
+  <p class="sub">Check whether a chemical, material, agent or explosive appears on Singapore and international control lists.</p>
+
+  <label for="q">Chemical, material or agent name, synonym or CAS number</label>
+  <div class="searchrow"><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. ammonium nitrate, sarin, 76-06-2, anthrax" autofocus></div>
+  <p class="hint">Matches names, common synonyms and exact CAS numbers. Results update as you type; the address bar keeps your search so you can share it.</p>
+
+  <div id="out" aria-live="polite"></div>
+
+  <div class="lists" id="lists"></div>
+
+  <div class="disclaimer"><strong>Screening aid only.</strong> "Not listed" means the name was not found in this site's copy of the list, not that the item is unregulated. Many entries are chemical families, mixtures or concentration thresholds, so confirm with the official source and the responsible authority before acting.</div>
+</main>
+<script src="data.js"></script>
+<script src="search.js"></script>
+<script>
+const lists = Lookup.parse(window.LISTS);
+const $q = document.getElementById('q'), $out = document.getElementById('out');
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const MAX = 25;
+
+document.getElementById('lists').innerHTML = '<strong>Lists in this library</strong><ul>' +
+  lists.map(l => `<li><a href="${esc(l.source)}" target="_blank" rel="noopener">${esc(l.name)}</a>: ${esc(l.law)}. Checked ${esc(l.checked)}. Coverage: ${esc(l.coverage)}</li>`).join('') + '</ul>';
+
+function render() {
+  const q = $q.value;
+  history.replaceState(null, '', q.trim() ? '#q=' + encodeURIComponent(q.trim()) : location.pathname);
+  const res = Lookup.search(lists, q);
+  if (!res.length) { $out.innerHTML = ''; return; }
+  const n = res.filter(r => r.hits.length).length;
+  let html = `<p class="summary">${n ? `Found on ${n} list${n > 1 ? 's' : ''}` : 'Not found on any loaded list'} for “${esc(q.trim())}”</p>`;
+  for (const { list, hits } of res) {
+    const loaded = list.entries.length > 0;
+    const badge = !loaded ? '<span class="badge b-na">Not loaded</span>'
+      : hits.length ? `<span class="badge b-hit">Listed (${hits.length})</span>` : '<span class="badge b-none">Not found</span>';
+    html += `<section class="list"><div class="lh"><div><h2>${esc(list.name)}</h2><div class="law">${esc(list.law)} · ${esc(list.authority)}</div></div>${badge}</div>`;
+    if (hits.length) {
+      html += '<table><thead><tr><th>Classification</th><th>Listed entry</th><th>CAS</th></tr></thead><tbody>';
+      for (const { entry: e } of hits.slice(0, MAX)) {
+        html += `<tr><td class="cls">${esc(e.cls)}</td><td>${esc(e.name)}`
+          + (e.syn.length ? `<div class="syn">Also: ${esc(e.syn.join('; '))}</div>` : '')
+          + (e.note ? `<div class="note">Note: ${esc(e.note)}</div>` : '')
+          + `</td><td class="cas">${esc(e.cas.join(', '))}</td></tr>`;
+      }
+      html += '</tbody></table>';
+      if (hits.length > MAX) html += `<div class="more">${hits.length - MAX} more matches. Refine your search.</div>`;
+    }
+    if (!loaded || /partial/.test(list.coverage) || hits.length)
+      html += `<div class="meta">${esc(list.coverage)} <a href="${esc(list.source)}" target="_blank" rel="noopener">Official source</a></div>`;
+    html += '</section>';
+  }
+  $out.innerHTML = html;
+}
+
+$q.addEventListener('input', render);
+const m = location.hash.match(/^#q=(.*)$/);
+if (m) { $q.value = decodeURIComponent(m[1]); render(); }
+</script>
+</body>
+</html>
