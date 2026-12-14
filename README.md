@@ -32,9 +32,19 @@ Name [synonym; synonym] {CAS; CAS} // note
 
 A line starting with `## ` sets the classification for the lines below it. After editing, update that list's `checked` date and run `node test.js` to check nothing broke.
 
+## Automatic source checks
+
+`.github/workflows/check-sources.yml` runs every Monday morning (Singapore time) and on demand from the Actions tab ("Check official sources" → "Run workflow"). It saves a plain-text snapshot of each official source in `sources/`. When a snapshot changes, it opens a pull request labelled `source-update`. The "Files changed" tab shows exactly which lines of the official text changed; update `data.js` to match on that branch, then merge.
+
+If a source can't be reached, the run fails and GitHub emails you. The old snapshot is kept, so a failed fetch never shows up as a change.
+
+One-time setup: Settings → Actions → General → Workflow permissions → tick "Allow GitHub Actions to create and approve pull requests". The first run records a baseline of every source; merge that PR as is.
+
 ## Files
 
 - `index.html`: page and rendering
 - `search.js`: parser and search (shared with the test)
 - `data.js`: the list library
 - `test.js`: self-check, run with `node test.js`
+- `scripts/check-sources.mjs`: weekly source checker (`--self-test` to test it)
+- `sources/`: snapshots of the official sources, written by the checker

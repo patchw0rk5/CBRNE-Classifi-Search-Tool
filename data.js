@@ -5,14 +5,16 @@
 window.LISTS = [
 {
   id: "spf-ep",
+  short: "SPF",
+  tag: "Explosive precursors",
   name: "SPF Explosive Precursors",
   law: "Guns, Explosives and Weapons Control Act 2021 (GEWCA), explosive precursors",
   authority: "Singapore Police Force (PLRD)",
   source: "https://www.police.gov.sg/business-e-services/apply-for-explosive-precursor-licence",
   checked: "2026-12-14",
-  coverage: "complete",
+  coverage: "Complete",
   data: `
-## Explosive precursor (GEWCA)
+## Explosive precursor (GEWCA) | EP
 Ammonium nitrate [AN] {6484-52-2} // incl. mixtures; excl. aqueous solutions <60% w/w and solid mixtures with AN-derived nitrogen <28% w/w
 Ammonium perchlorate {7790-98-9}
 Barium nitrate {10022-31-8} // excl. preparations/solutions <10% w/w
@@ -31,14 +33,16 @@ Tetranitromethane [TNM] {509-14-8}
 `},
 {
   id: "atf",
+  short: "ATF",
+  tag: "US explosives",
   name: "US ATF List of Explosive Materials",
   law: "18 U.S.C. 841(d) / 27 CFR 555.23, Annual List of Explosive Materials (Federal Register)",
   authority: "US Bureau of Alcohol, Tobacco, Firearms and Explosives",
   source: "https://www.govinfo.gov/content/pkg/FR-2025-06-13/html/2025-10659.htm",
   checked: "2026-12-14",
-  coverage: "complete (2025 list; ATF states the 2026 list is unchanged). ATF says the list is not all-inclusive.",
+  coverage: "Complete (2025 list; ATF states the 2026 list is unchanged). ATF says the list is not all-inclusive.",
   data: `
-## Explosive material
+## Explosive material | EM
 Acetylides of heavy metals
 Aluminum containing polymeric propellant
 Aluminum ophorite explosive
@@ -279,13 +283,15 @@ Urea nitrate
 Water-bearing explosives having salts of oxidizing acids and nitrogen bases, sulfates, or sulfamates (cap sensitive)
 Water-in-oil emulsion explosive compositions
 Xanthomonas hydrophilic colloid explosive mixture
-## Blasting agent (marked * on ATF list)
+## Blasting agent (marked * on ATF list) | BA
 Ammonium nitrate explosive mixtures (non-cap sensitive)
 ANFO [ammonium nitrate-fuel oil]
 Blasting agents, nitro-carbo-nitrates, including non-cap sensitive slurry and water gel explosives
 `},
 {
   id: "bata",
+  short: "BATA",
+  tag: "Biological agents",
   name: "MOH/HSA BATA Schedules",
   law: "Biological Agents and Toxins Act 2005 (BATA), First to Fifth Schedules",
   authority: "Health Sciences Authority (formerly MOH Biosafety)",
@@ -293,7 +299,7 @@ Blasting agents, nitro-carbo-nitrates, including non-cap sensitive slurry and wa
   checked: "2026-12-14 (HSA list dated 6 Feb 2026)",
   coverage: "First, Second, Third, Fifth complete. Fourth Schedule covers ALL risk group 2 human pathogens; the named list is non-exhaustive.",
   data: `
-## First Schedule Part I (RG3)
+## First Schedule Part I (RG3) | 1-I
 Brucella canis [brucellosis]
 Chlamydia psittaci (avian strains) [psittacosis]
 Mycobacterium canettii
@@ -360,7 +366,7 @@ Creutzfeldt-Jakob disease prion [CJD]
 Variant Creutzfeldt-Jakob disease prion [vCJD]
 Fatal familial insomnia prion
 Constructed or reconstructed replication-competent form of any virus in First Schedule Part I
-## First Schedule Part II (RG3, weaponisable)
+## First Schedule Part II (RG3, weaponisable) | 1-II
 Bacillus anthracis [anthrax] // except attenuated strains devoid of pX02, or of pX01 and pX02 (Fourth Schedule)
 Bacillus cereus biovar anthracis
 Brucella abortus [brucellosis] // except attenuated strains 19 and RB51 (Fourth Schedule)
@@ -383,7 +389,7 @@ Monkeypox virus [mpox; MPXV]
 Eastern equine encephalitis virus [EEEV]
 Venezuelan equine encephalitis virus [VEEV]
 Constructed or reconstructed replication-competent form of any virus in First Schedule Part II
-## Second Schedule (RG4)
+## Second Schedule (RG4) | 2nd
 Chapare virus
 Guanarito virus [Venezuelan haemorrhagic fever]
 Junin virus [Argentine haemorrhagic fever]
@@ -403,11 +409,11 @@ Nipah virus
 Variola major virus [smallpox]
 Variola minor virus [alastrim; smallpox]
 Constructed or reconstructed replication-competent form of any biological agent in Second Schedule
-## Third Schedule (RG2, large-scale production)
+## Third Schedule (RG2, large-scale production) | 3rd
 Bordetella pertussis [whooping cough]
 Legionella (all species and all Legionella-like organisms) [Legionnaires disease]
 Hepatitis B virus [HBV]
-## Fifth Schedule (toxins)
+## Fifth Schedule (toxins) | 5th
 Botulinum toxins (types A to G) [botulinum neurotoxin; BoNT; botox]
 Clostridium perfringens toxins [epsilon toxin]
 HT-2 toxin
@@ -416,7 +422,7 @@ Shigatoxins [Shiga toxin]
 T-2 toxin [trichothecene mycotoxin]
 Tetanus toxin [tetanospasmin]
 Verotoxins
-## Fourth Schedule (RG2, named examples; non-exhaustive)
+## Fourth Schedule (RG2, named examples; non-exhaustive) | 4th
 Acinetobacter baumannii
 Acinetobacter calcoaceticus
 Acinetobacter lwoffii
@@ -737,14 +743,16 @@ Sindbis virus
 `},
 {
   id: "cwc",
+  short: "CWC",
+  tag: "Chemical weapons",
   name: "CWC Scheduled Chemicals",
   law: "Chemical Weapons (Prohibition) Act 2000 / Chemical Weapons Convention Annex on Chemicals",
   authority: "Singapore Customs (National Authority CWC)",
   source: "https://www.customs.gov.sg/files/businesses/guidetonacwclicencewithschchemlist.pdf",
   checked: "2026-12-14 (Schedule 1 items 13-16 from OPCW, in force 7 Jun 2020)",
-  coverage: "complete at group level. Families (e.g. 'O-Alkyl phosphonofluoridates') cover many compounds not named here: check structure, not just name.",
+  coverage: "Complete at group level. Families (e.g. 'O-Alkyl phosphonofluoridates') cover many compounds not named here: check structure, not just name.",
   data: `
-## Schedule 1A (toxic chemical)
+## Schedule 1A (toxic chemical) | 1A
 O-Alkyl (<=C10, incl. cycloalkyl) alkyl (Me, Et, n-Pr or i-Pr) phosphonofluoridates [Sarin; GB; Soman; GD; Cyclosarin; GF] {107-44-8; 96-64-0; 329-99-7}
 O-Alkyl (<=C10) N,N-dialkyl phosphoramidocyanidates [Tabun; GA] {77-81-6}
 O-Alkyl S-2-dialkylaminoethyl alkyl phosphonothiolates [VX; V-agents] {50782-69-9}
@@ -757,17 +765,17 @@ P-Alkyl N-(1-(dialkylamino)alkylidene)phosphonamidic fluorides [Novichok; A-230]
 O-Alkyl N-(1-(dialkylamino)alkylidene)phosphoramidofluoridates [Novichok; A-232; A-234] {2387496-04-8; 2387496-06-0} // Schedule 1A item 14 (added 2020)
 Methyl-(bis(diethylamino)methylene)phosphonamidofluoridate [Novichok; A-242] {2387496-14-0} // Schedule 1A item 15 (added 2020)
 Carbamates (quaternaries and bisquaternaries of dimethylcarbamoyloxypyridines) // Schedule 1A item 16 (added 2020)
-## Schedule 1B (precursor)
+## Schedule 1B (precursor) | 1B
 Alkyl (Me, Et, n-Pr or i-Pr) phosphonyldifluorides [DF; methylphosphonyl difluoride] {676-99-3}
 O-Alkyl O-2-dialkylaminoethyl alkyl phosphonites [QL] {57856-11-8}
 Chlorosarin [O-isopropyl methylphosphonochloridate] {1445-76-7}
 Chlorosoman [O-pinacolyl methylphosphonochloridate] {7040-57-5}
-## Schedule 2A (toxic chemical)
+## Schedule 2A (toxic chemical) | 2A
 Amiton [O,O-diethyl S-[2-(diethylamino)ethyl] phosphorothiolate; VG] {78-53-5}
 PFIB [1,1,3,3,3-pentafluoro-2-(trifluoromethyl)-1-propene; perfluoroisobutylene] {382-21-8}
-## Schedule 2A* (toxic chemical, lower thresholds)
+## Schedule 2A* (toxic chemical, lower thresholds) | 2A*
 BZ [3-quinuclidinyl benzilate; QNB] {6581-06-2}
-## Schedule 2B (precursor)
+## Schedule 2B (precursor) | 2B
 Chemicals containing a phosphorus atom bonded to one methyl, ethyl or propyl group (not further carbon) [methylphosphonyl dichloride; dimethyl methylphosphonate; DMMP; DC] {676-97-1; 756-79-6} // Fonofos (944-22-9) exempt
 N,N-Dialkyl (Me, Et, n-Pr or i-Pr) phosphoramidic dihalides
 Dialkyl N,N-dialkyl phosphoramidates
@@ -779,12 +787,12 @@ N,N-Dialkyl aminoethane-2-ols and corresponding protonated salts // N,N-dimethyl
 N,N-Dialkyl aminoethane-2-thiols and corresponding protonated salts
 Thiodiglycol [bis(2-hydroxyethyl)sulfide; TDG] {111-48-8}
 Pinacolyl alcohol [3,3-dimethylbutan-2-ol] {464-07-3}
-## Schedule 3A (toxic chemical)
+## Schedule 3A (toxic chemical) | 3A
 Phosgene [carbonyl dichloride; CG] {75-44-5}
 Cyanogen chloride [CK] {506-77-4}
 Hydrogen cyanide [HCN; AC; hydrocyanic acid; prussic acid] {74-90-8}
 Chloropicrin [trichloronitromethane; PS] {76-06-2}
-## Schedule 3B (precursor)
+## Schedule 3B (precursor) | 3B
 Phosphorus oxychloride [POCl3; phosphoryl chloride] {10025-87-3}
 Phosphorus trichloride [PCl3] {7719-12-2}
 Phosphorus pentachloride [PCl5] {10026-13-8}
@@ -801,14 +809,16 @@ Triethanolamine [TEA] {102-71-6}
 `},
 {
   id: "nea-hs",
+  short: "NEA",
+  tag: "Hazardous substances",
   name: "NEA Hazardous Substances",
   law: "Environmental Protection and Management Act (EPMA) Second Schedule / EPM (Hazardous Substances) Regulations",
   authority: "National Environment Agency",
   source: "https://www.nea.gov.sg/our-services/pollution-control/chemical-safety/hazardous-substances",
   checked: "2026-12-14 (built from NEA Table 1 as at Oct 2014 plus NEA Annex I dated 17 Jul 2026)",
-  coverage: "partial: NEA's current Table 1 could not be downloaded. NEA also controls the CWC Schedule 1-3 chemicals. Many entries have concentration exclusions: check NEA Table 1.",
+  coverage: "Partial: NEA's current Table 1 could not be downloaded. NEA also controls the CWC Schedule 1-3 chemicals. Many entries have concentration exclusions: check NEA Table 1.",
   data: `
-## Controlled hazardous substance (EPMA)
+## Controlled hazardous substance (EPMA) | HS
 1,2-Dibromoethane [EDB; ethylene dibromide] {106-93-4}
 Acetic acid {64-19-7} // excl. <=80% w/w
 Acetic anhydride {108-24-7}
@@ -943,14 +953,16 @@ UV-328 {25973-55-1}
 `},
 {
   id: "mda",
+  short: "MDA",
+  tag: "Controlled drugs",
   name: "Misuse of Drugs Act",
   law: "Misuse of Drugs Act 1973: First Schedule (controlled drugs), Third Schedule (controlled substances/precursors), Fourth Schedule (specified drugs)",
   authority: "Central Narcotics Bureau",
   source: "https://sso.agc.gov.sg/Act/MDA1973",
   checked: "2026-12-14 (First Schedule from 2020 Rev. Ed. with later amendments; Third Schedule from CNB Circular 9, 29 Nov 2024)",
-  coverage: "partial: some Class A entries named only by chemical description are missing. Class A also covers listed drugs' salts, esters, isomers and many structural families. Check SSO for anything not found.",
+  coverage: "Partial: some Class A entries named only by chemical description are missing. Class A also covers listed drugs' salts, esters, isomers and many structural families. Check SSO for anything not found.",
   data: `
-## Class A controlled drug (First Schedule Part 1)
+## Class A controlled drug (First Schedule Part 1) | A
 Acetorphine
 Acetylmethadol
 Allylprodine
@@ -1425,7 +1437,7 @@ QUCHIC
 5F-PB-22
 PB-22
 QUPIC
-## Class B controlled drug (First Schedule Part 2)
+## Class B controlled drug (First Schedule Part 2) | B
 Acetyldihydrocodeine
 Codeine
 Dextropropoxyphene
@@ -1441,7 +1453,7 @@ Phenmetrazine
 Pholcodine
 Propiram
 Zipeprol
-## Class C controlled drug (First Schedule Part 3)
+## Class C controlled drug (First Schedule Part 3) | C
 Benzphetamine
 Chlorphentermine
 Flunitrazepam [Rohypnol]
@@ -1462,7 +1474,7 @@ Isopropoxate
 Metomidate
 Propoxate
 Trifluoro-etomidate
-## Specified drug (Fourth Schedule)
+## Specified drug (Fourth Schedule) | Sp
 Amphetamine
 MDMA
 Buprenorphine
@@ -1482,7 +1494,7 @@ Nimetazepam
 Norbuprenorphine
 Norketamine
 Opium
-## Controlled substance, precursor (Third Schedule Part 1)
+## Controlled substance, precursor (Third Schedule Part 1) | 3-1
 Acetic anhydride {108-24-7}
 Alpha-phenylacetoacetamide [APAA]
 Alpha-phenylacetoacetonitrile [APAAN]
@@ -1512,7 +1524,7 @@ Safrole {94-59-7}
 Sassafras oil
 tert-Butyl 4-oxo-1-piperidinecarboxylate [1-Boc-4-piperidone]
 tert-Butyl 4-(phenylamino)piperidine-1-carboxylate [1-Boc-4-AP]
-## Controlled substance, solvent/reagent (Third Schedule Part 2)
+## Controlled substance, solvent/reagent (Third Schedule Part 2) | 3-2
 Acetone {67-64-1}
 Anthranilic acid and its salts {118-92-3}
 Diethyl ether [ethyl ether; ether] {60-29-7}
@@ -1524,12 +1536,14 @@ Toluene [toluol] {108-88-3}
 `},
 {
   id: "poisons",
+  short: "PA",
+  tag: "Poisons",
   name: "Poisons Act Poisons List",
   law: "Poisons Act 1938, Schedule (Poisons List)",
   authority: "Health Sciences Authority",
   source: "https://sso.agc.gov.sg/Act/PA1938",
-  checked: "not loaded",
-  coverage: "not loaded: the Poisons List (well over 1,000 mainly pharmaceutical entries) has not been imported yet. Check the Schedule on SSO directly.",
+  checked: "",
+  coverage: "Not loaded: the Poisons List (well over 1,000 mainly pharmaceutical entries) has not been imported yet. Check the Schedule on SSO directly.",
   data: ``
 }
 ];

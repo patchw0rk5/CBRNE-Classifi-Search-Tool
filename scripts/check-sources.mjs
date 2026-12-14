@@ -1,0 +1,102 @@
+// Weekly check of the official sources behind data.js.
+// Saves a plain-text snapshot of each source to sources/<id>.txt. When a snapshot
+// changes, the workflow opens a pull request so the change can be reviewed and
+// data.js updated. Run locally: node scripts/check-sources.mjs   Self-test: --self-test
+import { writeFile, mkdir, readFile } from 'node:fs/promises';
+import { execFileSync } from 'node:child_process';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+
+const FR_API = 'https://www.federalregister.gov/api/v1/documents.json?per_page=5&order=newest&conditions[term]=%22Annual%20List%20of%20Explosive%20Materials%22';
+
+// One entry per list in data.js. Pages that link to PDFs keep the PDF links in the snapshot,
+// so a new edition (new file name) shows up as a change.
+export const SOURCES = {
+  'spf-ep': ['https://www.police.gov.sg/business-e-services/apply-for-explosive-precursor-licence'],
+  'atf': [{ federalRegister: true }],
+  'bata': ['https://sso.agc.gov.sg/Act/BATA2005?WholeDoc=1', 'https://www.hsa.gov.sg/biological-agents-and-toxins/about-bata/'],
+  'cwc': ['https://opcw.org/chemical-weapons-convention/annexes/annex-chemicals/schedule-1',
+          'https://opcw.org/chemical-weapons-convention/annexes/annex-chemicals/schedule-2',
+          'https://opcw.org/chemical-weapons-convention/annexes/annex-chemicals/schedule-3'],
+  'nea-hs': ['https://www.nea.gov.sg/our-services/pollution-control/chemical-safety/hazardous-substances'],
+  'mda': ['https://sso.agc.gov.sg/Act/MDA1973?WholeDoc=1',
+          'https://www.cnb.gov.sg/singapore-drug-situation/precursor-control/scheduled-substances/'],
+  'poisons': ['https://sso.agc.gov.sg/Act/PA1938?WholeDoc=1'],
+};
+
+const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', '#39': "'" };
+
+// Main text plus PDF links. Drops scripts, styles, nav chrome and anything that looks like a timestamp or token.
+export function htmlToText(html) {
+  const body = (html.match(/<main[\s\S]*?<\/main>/i) || html.match(/<body[\s\S]*<\/body>/i) || [html])[0];
+  const pdfs = [...new Set([...html.matchAll(/href="([^"]+\.pdf[^"]*)"/gi)].map(m => m[1].replace(/&amp;/g, '&')))].sort();
+  const text = body
+    .replace(/<(script|style|noscript|svg|nav|header|footer|form)[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<(br|\/p|\/div|\/li|\/tr|\/h\d|\/td)[^>]*>/gi, '\n')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&(#?\w+);/g, (m, e) => ENT[e] ?? (e[0] === '#' ? String.fromCodePoint(+e.slice(1).replace(/^x/, '0x')) : m))
+    .split('\n').map(l => l.replace(/\s+/g, ' ').trim())
+    .filter(l => l && !/^(last updated|page last|printed on|generated on)/i.test(l))
+    .join('\n');
+  return text + (pdfs.length ? '\n\n[PDF links]\n' + pdfs.join('\n') : '');
+}
+
+async function get(url) {
+  const res = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0 (CBRNE-list-check; GitHub Actions)' }, redirect: 'follow' });
+  if (!res.ok) throw new Error(`${res.status} ${res.statusText} for ${url}`);
+  return res;
+}
+
+async function snapshot(src) {
+  if (src.federalRegister) {
+    const { results = [] } = await (await get(FR_API)).json();
+    const doc = results.find(r => /Annual List of Explosive Materials/i.test(r.title));
+    if (!doc) throw new Error('No Annual List of Explosive Materials found in the Federal Register API');
+    const raw = await (await get(doc.raw_text_url)).text();
+    return `${doc.title}\nPublished ${doc.publication_date}\n${doc.html_url}\n\n${raw.replace(/[ \t]+\n/g, '\n').trim()}`;
+  }
+  const res = await get(src);
+  if (/pdf/i.test(res.headers.get('content-type') || '') || /\.pdf($|\?)/i.test(src)) {
+    const f = join(tmpdir(), 'src.pdf');
+    await writeFile(f, Buffer.from(await res.arrayBuffer()));
+    return execFileSync('pdftotext', ['-layout', f, '-'], { encoding: 'utf8' });
+  }
+  return htmlToText(await res.text());
+}
+
+async function main() {
+  await mkdir('sources', { recursive: true });
+  const changed = [], failed = [];
+  for (const [id, urls] of Object.entries(SOURCES)) {
+    const parts = [];
+    try {
+      for (const u of urls) parts.push(`===== ${u.federalRegister ? 'Federal Register API' : u} =====\n${await snapshot(u)}`);
+    } catch (e) { failed.push(`${id}: ${e.message}`); continue; }  // keep the old snapshot; a failed fetch is not a change
+    const file = `sources/${id}.txt`, next = parts.join('\n\n') + '\n';
+    const prev = await readFile(file, 'utf8').catch(() => null);
+    if (prev !== next) { await writeFile(file, next); changed.push(id); }
+  }
+  const report = [
+    changed.length ? `Changed sources: ${changed.join(', ')}` : 'No source changes.',
+    ...(failed.length ? ['', 'Could not check:', ...failed.map(f => `- ${f}`)] : []),
+    '', 'Next: open "Files changed" to see exactly what changed in the official text, then update the matching',
+    'entries in data.js on this branch (or ask Claude to). Merge once data.js matches. The first run only',
+    'records a baseline of every source, so that PR can be merged as is.',
+  ].join('\n');
+  console.log(report);
+  await writeFile('sources/.report.md', report + '\n');
+  if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `changed=${changed.join(',')}\nfailed=${failed.length}\n`, { flag: 'a' });
+}
+
+if (process.argv.includes('--self-test')) {
+  const assert = (await import('node:assert')).default;
+  const t = htmlToText('<html><body><nav>Menu</nav><main><h1>List</h1><p>Ammonium&nbsp;nitrate &amp; more</p><script>x=1</script>' +
+    '<p>Last updated 3 Mar 2026</p><a href="/files/list_06Feb2026.pdf">PDF</a></main></body></html>');
+  assert.ok(t.includes('Ammonium nitrate & more'), t);
+  assert.ok(!t.includes('Menu') && !t.includes('x=1') && !/last updated/i.test(t), t);
+  assert.ok(t.includes('[PDF links]\n/files/list_06Feb2026.pdf'), t);
+  assert.deepStrictEqual(Object.keys(SOURCES).sort(), ['atf', 'bata', 'cwc', 'mda', 'nea-hs', 'poisons', 'spf-ep']);
+  console.log('self-test ok');
+} else {
+  await main();
+}
