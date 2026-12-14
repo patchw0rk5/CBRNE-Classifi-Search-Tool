@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '17 23 * * 0'   # Mondays 07:17 Singapore time
   workflow_dispatch:         # "Run workflow" button on the Actions tab
+    inputs:
+      dry_run:
+        description: Check sources but don't open a PR
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -22,7 +27,7 @@ jobs:
       - id: check
         run: node scripts/check-sources.mjs
       - name: Open review PR if a source changed
-        if: steps.check.outputs.changed != ''
+        if: steps.check.outputs.changed != '' && !inputs.dry_run
         uses: peter-evans/create-pull-request@v7
         with:
           branch: source-updates

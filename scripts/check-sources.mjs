@@ -7,7 +7,7 @@ import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
-const FR_API = 'https://www.federalregister.gov/api/v1/documents.json?per_page=5&order=newest&conditions[term]=%22Annual%20List%20of%20Explosive%20Materials%22';
+const FR_API = 'https://www.federalregister.gov/api/v1/documents.json?per_page=5&order=newest&fields[]=title&fields[]=publication_date&fields[]=html_url&fields[]=raw_text_url&conditions[term]=%22Annual%20List%20of%20Explosive%20Materials%22';
 
 // One entry per list in data.js. Pages that link to PDFs keep the PDF links in the snapshot,
 // so a new edition (new file name) shows up as a change.
@@ -28,7 +28,10 @@ const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', '#39'
 
 // Main text plus PDF links. Drops scripts, styles, nav chrome and anything that looks like a timestamp or token.
 export function htmlToText(html) {
-  const body = (html.match(/<main[\s\S]*?<\/main>/i) || html.match(/<body[\s\S]*<\/body>/i) || [html])[0];
+  // Use <main> only when it holds the page's real content; some sites (SSO, NEA) keep it elsewhere.
+  const main = (html.match(/<main[\s\S]*?<\/main>/i) || [''])[0];
+  const whole = (html.match(/<body[\s\S]*<\/body>/i) || [html])[0];
+  const body = main.replace(/<[^>]+>/g, '').trim().length > 2000 ? main : whole;
   const pdfs = [...new Set([...html.matchAll(/href="([^"]+\.pdf[^"]*)"/gi)].map(m => m[1].replace(/&amp;/g, '&')))].sort();
   const text = body
     .replace(/<(script|style|noscript|svg|nav|header|footer|form)[\s\S]*?<\/\1>/gi, ' ')
@@ -74,6 +77,9 @@ async function main() {
     } catch (e) { failed.push(`${id}: ${e.message}`); continue; }  // keep the old snapshot; a failed fetch is not a change
     const file = `sources/${id}.txt`, next = parts.join('\n\n') + '\n';
     const prev = await readFile(file, 'utf8').catch(() => null);
+    console.log(`${id}: ${next.length} chars`);
+      // A near-empty snapshot means the page loaded without its content (blocked, or built by script): treat as a failure.
+    if (next.replace(/=====.*=====|\s/g, '').length < 500 * urls.length) { failed.push(`${id}: page returned almost no text`); continue; }
     if (prev !== next) { await writeFile(file, next); changed.push(id); }
   }
   const report = [
@@ -94,6 +100,8 @@ if (process.argv.includes('--self-test')) {
     '<p>Last updated 3 Mar 2026</p><a href="/files/list_06Feb2026.pdf">PDF</a></main></body></html>');
   assert.ok(t.includes('Ammonium nitrate & more'), t);
   assert.ok(!t.includes('Menu') && !t.includes('x=1') && !/last updated/i.test(t), t);
+  const t2 = htmlToText('<body><main>tiny</main><div id="legis">' + 'Schedule text '.repeat(200) + '</div></body>');
+  assert.ok(t2.includes('Schedule text'), 'falls back to body when <main> is thin');
   assert.ok(t.includes('[PDF links]\n/files/list_06Feb2026.pdf'), t);
   assert.deepStrictEqual(Object.keys(SOURCES).sort(), ['atf', 'bata', 'cwc', 'mda', 'nea-hs', 'poisons', 'spf-ep']);
   console.log('self-test ok');
