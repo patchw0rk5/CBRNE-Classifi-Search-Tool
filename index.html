@@ -27,7 +27,7 @@
   * { box-sizing:border-box; }
   html { -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--bg); color:var(--ink);
-         font:16px/1.5 "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif; }
+         font:1rem/1.5 "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif; }
   main { max-width:880px; margin:0 auto; padding:28px 18px 72px; }
   a { color:var(--focus); }
   :focus-visible { outline:3px solid var(--focus); outline-offset:2px; }
@@ -98,7 +98,15 @@
   .caveat { border-left:3px solid var(--na); background:var(--na-soft); color:var(--ink); padding:10px 14px; border-radius:0 6px 6px 0; }
 
   @media (max-width:700px) {
-    .board { grid-template-columns:repeat(4, 1fr); }
+    html { font-size:14px; }  /* every rem size scales down on phones; search box stays above 16px so iOS doesn't zoom */
+    main { padding:18px 14px 56px; }
+    header h1 { font-size:1.35rem; }
+    .search { margin-top:16px; }
+    .search input { padding:11px 14px; }
+    .board { grid-template-columns:repeat(4, 1fr); gap:5px; }
+    .tile { min-height:82px; padding:6px 7px 7px; }
+    .tile .sym { font-size:1.2rem; }
+    .row { padding:10px 12px; }
     .row { grid-template-columns:1fr; }
     .row .cas { white-space:normal; }
   }
