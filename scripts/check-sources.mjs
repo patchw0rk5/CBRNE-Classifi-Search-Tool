@@ -14,15 +14,13 @@ const FR_API = 'https://www.federalregister.gov/api/v1/documents.json?per_page=5
 export const SOURCES = {
   'spf-ep': ['https://www.police.gov.sg/business-e-services/apply-for-explosive-precursor-licence'],
   'atf': [{ federalRegister: true }],
-  'bata': ['https://sso.agc.gov.sg/Act/BATA2005?WholeDoc=1', 'https://www.hsa.gov.sg/biological-agents-and-toxins/about-bata/'],
   'cwc': ['https://opcw.org/chemical-weapons-convention/annexes/annex-chemicals/schedule-1',
           'https://opcw.org/chemical-weapons-convention/annexes/annex-chemicals/schedule-2',
           'https://opcw.org/chemical-weapons-convention/annexes/annex-chemicals/schedule-3'],
   // NEA keeps the list itself in PDFs linked from this page: follow the Table 1 and Annex I links.
   'nea-hs': [{ url: 'https://www.nea.gov.sg/our-services/pollution-control/chemical-safety/hazardous-substances', followPdf: /table 1|table-1|annex i\b|annex-i|controlled hazardous substances|list of (hazardous|controlled)/i }],
-  'mda': ['https://sso.agc.gov.sg/Act/MDA1973?WholeDoc=1',
-          'https://www.cnb.gov.sg/singapore-drug-situation/precursor-control/scheduled-substances/'],
-  'poisons': ['https://sso.agc.gov.sg/Act/PA1938?WholeDoc=1'],
+  // Singapore government sites behind CloudFront (SSO, HSA, CNB) block GitHub's servers. BATA, MDA and the
+  // Poisons Act are covered by a weekly Claude scheduled task that searches for amendments instead.
 };
 
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', '#39': "'" };
@@ -109,7 +107,13 @@ async function main() {
     if (only.length && !only.includes(id)) continue;
     const parts = [];
     try {
-      for (const u of urls) parts.push(`===== ${u.federalRegister ? 'Federal Register API' : u.url || u} =====\n${await snapshot(u)}`);
+      for (const u of urls) {
+        const label = u.federalRegister ? 'Federal Register API' : u.url || u, t = await snapshot(u);
+        // A block page or an empty shell must never be saved as if it were the list.
+        if (/request blocked|403 error|access denied|attention required/i.test(t.slice(0, 800)) || t.replace(/\s/g, '').length < 500)
+          throw new Error(`${label} returned a blocked or empty page: ${t.replace(/\n/g, ' | ').slice(0, 200)}`);
+        parts.push(`===== ${label} =====\n${t}`);
+      }
     } catch (e) { failed.push(`${id}: ${e.message}`); continue; }  // keep the old snapshot; a failed fetch is not a change
     const file = `sources/${id}.txt`, next = parts.join('\n\n') + '\n';
     const prev = await readFile(file, 'utf8').catch(() => null);
@@ -140,7 +144,8 @@ if (process.argv.includes('--self-test')) {
   const t2 = htmlToText('<body><main>tiny</main><div id="legis">' + 'Schedule text '.repeat(200) + '</div></body>');
   assert.ok(t2.includes('Schedule text'), 'falls back to body when <main> is thin');
   assert.ok(t.includes('[PDF links]\n/files/list_06Feb2026.pdf'), t);
-  assert.deepStrictEqual(Object.keys(SOURCES).sort(), ['atf', 'bata', 'cwc', 'mda', 'nea-hs', 'poisons', 'spf-ep']);
+  assert.deepStrictEqual(Object.keys(SOURCES).sort(), ['atf', 'cwc', 'nea-hs', 'spf-ep']);
+  assert.ok(!/sso\.agc|hsa\.gov|cnb\.gov/.test(JSON.stringify(SOURCES)), 'these sites block GitHub runners; checked by the Claude task instead');
   console.log('self-test ok');
 } else {
   await main();
