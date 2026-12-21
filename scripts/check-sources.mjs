@@ -14,16 +14,13 @@ const FR_API = 'https://www.federalregister.gov/api/v1/documents.json?per_page=5
 export const SOURCES = {
   'spf-ep': ['https://www.police.gov.sg/business-e-services/apply-for-explosive-precursor-licence'],
   'atf': [{ federalRegister: true }],
-  // HSA's own list PDF, linked from its Approval to Possess page.
-  'bata': [{ url: 'https://www.hsa.gov.sg/biological-agents-and-toxins/infohub/approval---permit/approval-to-possess/', followPdf: /list of biological agents/i }],
   'cwc': ['https://opcw.org/chemical-weapons-convention/annexes/annex-chemicals/schedule-1',
           'https://opcw.org/chemical-weapons-convention/annexes/annex-chemicals/schedule-2',
           'https://opcw.org/chemical-weapons-convention/annexes/annex-chemicals/schedule-3'],
   // NEA keeps the list itself in PDFs linked from this page: follow the Table 1 and Annex I links.
   'nea-hs': [{ url: 'https://www.nea.gov.sg/our-services/pollution-control/chemical-safety/hazardous-substances', followPdf: /table 1|table-1|annex i\b|annex-i|controlled hazardous substances|list of (hazardous|controlled)/i }],
-  // SSO (sso.agc.gov.sg) blocks GitHub's servers, so the MDA and Poisons Act legislation is checked
-  // by a weekly Claude scheduled task instead. CNB's precursor page still covers the MDA Third Schedule here.
-  'mda': ['https://www.cnb.gov.sg/singapore-drug-situation/precursor-control/scheduled-substances/'],
+  // Singapore government sites behind CloudFront (SSO, HSA, CNB) block GitHub's servers. BATA, MDA and the
+  // Poisons Act are covered by a weekly Claude scheduled task that searches for amendments instead.
 };
 
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', '#39': "'" };
@@ -147,8 +144,8 @@ if (process.argv.includes('--self-test')) {
   const t2 = htmlToText('<body><main>tiny</main><div id="legis">' + 'Schedule text '.repeat(200) + '</div></body>');
   assert.ok(t2.includes('Schedule text'), 'falls back to body when <main> is thin');
   assert.ok(t.includes('[PDF links]\n/files/list_06Feb2026.pdf'), t);
-  assert.deepStrictEqual(Object.keys(SOURCES).sort(), ['atf', 'bata', 'cwc', 'mda', 'nea-hs', 'spf-ep']);
-  assert.ok(!JSON.stringify(SOURCES).includes('sso.agc.gov.sg/Act'), 'SSO blocks GitHub runners; checked by the Claude task instead');
+  assert.deepStrictEqual(Object.keys(SOURCES).sort(), ['atf', 'cwc', 'nea-hs', 'spf-ep']);
+  assert.ok(!/sso\.agc|hsa\.gov|cnb\.gov/.test(JSON.stringify(SOURCES)), 'these sites block GitHub runners; checked by the Claude task instead');
   console.log('self-test ok');
 } else {
   await main();

@@ -36,6 +36,8 @@ A line starting with `## ` sets the classification for the lines below it. After
 
 `.github/workflows/check-sources.yml` runs every Monday morning (Singapore time) and on demand from the Actions tab ("Check official sources" → "Run workflow"). It saves a plain-text snapshot of each official source in `sources/`. When a snapshot changes, it opens a pull request labelled `source-update`. The "Files changed" tab shows exactly which lines of the official text changed; update `data.js` to match on that branch, then merge.
 
+It covers SPF, ATF, CWC and NEA. SSO, HSA and CNB block GitHub's servers, so BATA, the Misuse of Drugs Act and the Poisons Act are covered by a weekly Claude scheduled task that searches for amendments and notifies the owner.
+
 If a source can't be reached, the run fails and GitHub emails you. The old snapshot is kept, so a failed fetch never shows up as a change.
 
 One-time setup: Settings → Actions → General → Workflow permissions → tick "Allow GitHub Actions to create and approve pull requests". The first run records a baseline of every source; merge that PR as is.
