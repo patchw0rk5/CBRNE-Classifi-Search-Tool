@@ -1,0 +1,1561 @@
+===== https://www.nea.gov.sg/our-services/pollution-control/chemical-safety/hazardous-substances =====
+Home
+Services & information
+Pollution control
+Hazardous Substances safety
+Controls for Hazardous Substances
+Controls for Hazardous Substances
+Controls for Hazardous Substances, including laboratory reagents, electrical and electronic equipment, mercury-added products and batteries, and lead in paints.
+Part of: Hazardous Substances safety
+On this page
+Controlled Hazardous Substances
+Hazardous Substances Licence, Permit, and Transport Approval
+Laboratory reagents
+Restriction of Hazardous Substances (RoHS) in EEE
+Control of mercury-added products
+Enhanced control of batteries
+Enhanced control of lead in paints
+Additional information
+Controlled Hazardous Substances
+Hazardous Substances controlled by NEA have mass-disaster potential, are highly toxic and pollutive, or generate toxic wastes that are difficult to dispose of.
+NEA controls these substances under the Environmental Protection and Management Act (EPMA) and its subsidiary legislation, including:
+Environmental Protection and Management (Hazardous Substances) Regulations
+Environmental Protection and Management (Ozone Depleting Substances) Regulations
+The list of controlled Hazardous Substances, including applicable exclusions, is available in the list of controlled Hazardous Substances [PDF, 0.30 MB] .
+The list of Harmonised System (HS) codes and product codes for controlled Hazardous Substances is sorted alphabetically by chemical name. It is available in the HS and product codes list [PDF, 2.83 MB] .
+Hazardous Substances Licence, Permit, and Transport Approval
+Depending on how you handle Hazardous Substances, you need a licence, a permit or a transport approval.
+Hazardous Substances Licence
+Any person who wishes to manufacture, import, export or sell any Hazardous Substance controlled under the EPMA must get a licence.
+A licence will be issued if the applicant:
+Can show proof that the Hazardous Substances will be stored safely in an approved location and in compliance with all storage requirements
+Has approval for the use of the Hazardous Substances at their factory
+Has sat and passed the Management of Hazardous Substances course, and has at least a technical diploma as their academic qualification
+For licence eligibility, application guidance, fees and application submission, refer to Hazardous Substances (HS) Licence on GoBusiness and Applying for a Hazardous Substances Licence or Permit .
+Hazardous Substances Permit
+Any person who wishes to purchase, store or use any Hazardous Substance controlled under the Environmental Protection and Management (Hazardous Substances) Regulations must get a permit.
+A permit will be issued if the applicant:
+Can show proof that the Hazardous Substances will be stored safely in an approved location and in compliance with all storage requirements
+Has approval for the use of the Hazardous Substances at their factory
+Has declared that they have read and understood the EPMA and its Regulations
+For permit eligibility, application guidance, fees and application submission, refer to Hazardous Substances (HS) Permit on GoBusiness and Applying for a Hazardous Substances Licence or Permit .
+Hazardous Substances Transport Approval
+Any person who wishes to transport any Hazardous Substance in quantities exceeding the limits specified in the Environmental Protection and Management (Hazardous Substances) Regulations must get a transport approval. The scheduled quantities are listed in Table 2: Hazardous Substances Regulations schedule [PDF, 0.22 MB] .
+A transport approval will be issued if the applicant:
+Holds a licence to handle Hazardous Substances
+Can show proof that the Hazardous Substances will be transported safely in compliance with all transportation requirements
+For transport approval eligibility, application guidance, fees and application submission, refer to Hazardous Substances (HS) Transport Approval on GoBusiness and Transporting Hazardous Substances .
+Laboratory reagents
+Companies dealing with a wide spectrum of Hazardous Substances for laboratory use, such as research and development companies and laboratory reagent suppliers, are allowed to apply under "laboratory reagents". Hazardous Substances listed in Annex I [PDF, 0.37 MB] must be applied for individually, even when used as laboratory reagents.
+Restriction of Hazardous Substances (RoHS) in EEE
+Six Hazardous Substances are restricted in controlled electrical and electronic equipment (EEE). These controls are implemented at the import stage.
+Allowable concentration limits for restricted Hazardous Substances in controlled EEE Restricted Hazardous Substances Allowable concentration limit
+Lead (Pb)
+Mercury (Hg)
+Hexavalent chromium (Cr VI)
+Polybrominated biphenyls (PBBs)
+Polybrominated diphenyl ethers (PBDEs)
+Maximum 1,000 ppm (0.1 per cent by weight)
+6. Cadmium (Cd)
+Maximum 100 ppm (0.01 per cent by weight)
+The limits in the table above apply to these controlled EEE:
+Mobile phones
+Portable computers
+Refrigerators
+Air conditioners
+Panel TVs
+Washing machines
+Controlled EEE that exceeds the allowable concentration limits is not allowed to be imported for local use and distribution after 1 June 2017. Existing stock imported before 1 June 2017 may be sold until depleted. Compliance is assessed against the manufacture date for EEE manufactured locally and sold in Singapore, and the importation date for imported EEE to be sold in Singapore.
+The following are excluded from these controls:
+Spare parts and components sold separately
+Batteries and accumulators used in EEE, whether or not incorporated into appliances
+Used or second-hand EEE
+Packaging used by the EEE
+Demonstrating compliance with RoHS requirements for controlled EEE at import
+All parts and components integrated into a controlled finished EEE must comply with the stipulated maximum concentration limits for the six restricted substances. Manufacturers and importers of controlled EEE meeting the limits for the six restricted substances are required to submit a Declaration of Conformity to nea_pcd_hs@nea.gov.sg at the import stage. You do not need to resubmit the declaration unless there is a change in the scope of controlled EEE previously declared.
+A template of the declaration letter to be submitted can be found in the RoHS declaration letter template [DOCX, 0.03 MB] .
+Non-compliant controlled EEE
+Controlled EEE imported into or manufactured in Singapore after 1 June 2017 and found to be non-compliant with RoHS requirements cannot be sold locally. The company must apply for a Hazardous Substances Licence to re-export it.
+For enquiries on RoHS in EEE, contact NEA at nea_pcd_hs@nea.gov.sg .
+Control of mercury-added products
+The manufacture, import and export of certain mercury-added products is not allowed. More information about the control of mercury-added products can be found in the following circulars:
+Phase-out of certain mercury-added products with effect from 1 January 2020 [PDF, 0.65 MB]
+Phase-out of additional mercury-added products with effect from 1 August 2025 [PDF, 0.30 MB]
+Phase-out of additional mercury-added products with effect from 1 January 2027 and 1 January 2028 [PDF, 0.19 MB]
+Enhanced control of batteries
+Batteries (including button cells) containing mercury that exceed the stipulated limit of 0.0005 per cent (5 ppm) by weight per cell are not allowed to be manufactured, imported or exported. This control took effect on 31 March 2018. Existing stock manufactured or imported before 31 March 2018 may be sold until depleted.
+Manufacturers and importers of batteries containing mercury below the allowable limit are required to submit a declaration. A template of the declaration letter to be submitted can be found in the batteries declaration letter template [DOCX, 0.03 MB] .
+Enhanced control of lead in paints
+The enhanced control of lead in paints took effect on 3 January 2022. NEA implements the following control measures under the EPMA:
+The manufacture, import and sale of paints exceeding 90 ppm total lead concentration is not allowed for local use, except for zinc-based anti-corrosion paints and copper-based anti-fouling paints
+The export and re-export of paints exceeding 90 ppm total lead concentration requires a Hazardous Substances Licence, except for zinc-based anti-corrosion paints and copper-based anti-fouling paints
+Labelling will be required for zinc-based anti-corrosion paints and copper-based anti-fouling paints with total lead concentration exceeding 90 ppm for local sale, and these paints are restricted to industrial uses only
+Companies with existing stock of paints exceeding 90 ppm total lead concentration, manufactured or imported before 3 January 2022, may sell it locally until depleted.
+More information about the enhanced control of lead in paints can be found in the circular on lead in paints [PDF, 0.22 MB] .
+Additional information
+Note: NEA does not control genetically modified organisms (GMOs). Anyone who wishes to import and handle GMOs should consult the Genetic Modification Advisory Committee (GMAC) .
+Companies can strengthen their workplace safety and health practices through bizSAFE , a nationally recognised capability building programme offered by the Workplace Safety and Health Council.
+Frequently asked questions (FAQs)
+What is the intention behind Singapore RoHS (SG-RoHS) in electrical and electronic equipment (EEE)? Where are SG-RoHS controls listed in the regulations? What is excluded from the control of SG-RoHS? My company uses the six listed Hazardous Substances (HS) for the manufacture of electronic components. Do I have to declare and comply with SG-RoHS? If controlled electrical and electronic equipment (EEE) is used for a non-household application not currently in the scope of SG-RoHS, does it have to comply with SG-RoHS controls? I am a trader importing one of the six types of controlled electrical and electronic equipment (EEE). How do I demonstrate compliance upon import? What documentation do companies need to prepare for importing, distributing and manufacturing the controlled electrical and electronic equipment (EEE)? What are the acceptable test methods for SG-RoHS compliance? My company's branded electrical and electronic equipment (EEE) is imported by another company. Can that trader import and declare on my behalf? If electrical and electronic equipment (EEE) is made in multiple plants, can the importer declare it under its own name instead of gathering each plant's declaration? I import mobile phones and portable computers, which IMDA also controls. How do I meet both IMDA and NEA requirements? Do I have to inform NEA if I import controlled electrical and electronic equipment (EEE) for personal use? What is the difference between EU-RoHS and SG-RoHS?
+View all
+Back to
+Hazardous Substances safety
+Related pages
+Control strategies for Hazardous Substances
+Importing & exporting Hazardous Substances
+Storing & managing Hazardous Substances
+Transporting Hazardous Substances
+Safety audit requirements for Hazardous Substances
+See all pages
+Back to top
+
+[PDF links]
+https://assets.app.optical.gov.sg/nea/production/published/collections/pages/192c1aad-4240-4382-af1a-715642f44dd2/06c5ea56-65b0-4f91-af20-6e191790d575.pdf
+https://assets.app.optical.gov.sg/nea/production/published/collections/pages/192c1aad-4240-4382-af1a-715642f44dd2/2c98b496-933b-49f4-9b81-f42c8da64d64.pdf
+https://assets.app.optical.gov.sg/nea/production/published/collections/pages/192c1aad-4240-4382-af1a-715642f44dd2/88368e88-e4ca-4117-be29-ed489eaa8376.pdf
+https://assets.app.optical.gov.sg/nea/production/published/collections/pages/192c1aad-4240-4382-af1a-715642f44dd2/b8917d9f-ad1b-42cc-8435-a009f0b8edcf.pdf
+https://assets.app.optical.gov.sg/nea/production/published/collections/pages/192c1aad-4240-4382-af1a-715642f44dd2/cbe01e9b-b6d1-4e31-adef-cebe19131a59.pdf
+https://assets.app.optical.gov.sg/nea/production/published/collections/pages/192c1aad-4240-4382-af1a-715642f44dd2/da5b7259-a30b-4d27-929c-309fbf31cd09.pdf
+https://assets.app.optical.gov.sg/nea/production/published/collections/pages/192c1aad-4240-4382-af1a-715642f44dd2/e9feeb02-8277-4736-b886-4f9b5315a123.pdf
+https://assets.app.optical.gov.sg/nea/production/published/collections/pages/192c1aad-4240-4382-af1a-715642f44dd2/f089798c-a0bd-4630-98b7-d2e0583d18d9.pdf
+
+----- https://assets.app.optical.gov.sg/nea/production/published/collections/pages/192c1aad-4240-4382-af1a-715642f44dd2/2c98b496-933b-49f4-9b81-f42c8da64d64.pdf -----
+                                                                                              TABLE 1
+                      LIST OF CONTROLLED HAZARDOUS SUBSTANCES
+           (HAZARDOUS SUBSTANCES LISTED IN THE 2ND SCHEDULE OF THE EPMA)
+
+                    Substance                                             Exclusion
+1,2-Dibromoethane (EDB)
+**2,2-Diphenyl-2-hydroxyacetic acid                    Substances containing not more than 30%,
+                                                       weight in weight, of 2,2-Diphenyl-2-
+                                                       hydroxyacetic acid.
+Acetic acid                                            Substances containing not more than 80%,
+                                                       weight in weight, of acetic acid;
+
+                                                       Preparations and solutions for photographic use.
+Acetic anhydride
+Acetochlor
+Acetyl bromide
+Alachlor
+Alkali metal bifluorides; Ammonium bifluoride;         Preparations containing not more than 0.3%,
+Potassium fluoride; Sodium fluoride; Potassium         weight in weight, of potassium fluoride in
+silicofluoride; Sodium silicofluoride; Silicofluoric   radiator protectors;
+acid
+                                                       Preparations containing not more than 0.96%,
+                                                       weight in weight, of potassium fluoride in
+                                                       photographic chemicals;
+
+                                                       Substances containing not more than 3%, weight
+                                                       in weight, of sodium fluoride or sodium
+                                                       silicofluoride as a preservative;
+
+                                                       Substances containing sodium fluoride intended
+                                                       for the treatment of human ailments.
+**Alkyl (Me, Et, n-Pr or i-Pr)
+phosphonyldifluorides, which include but are not
+limited to —
+         DF: Methylphosphonyldifluoride
+Allyl isothiocyanate
+Amiton: O,O-Diethyl S-[2-(diethylamino)ethyl]
+phosphorothiolate and corresponding alkylated
+or protonated salts
+Amitraz
+*Amitrole
+Ammonia                                                Preparations and solutions of ammonia
+                                                       containing not more than 10%, weight in weight,
+                                                       of ammonia;
+
+                                                       Refrigeration equipment;
+
+                                                       Photographic and plan developers;
+                                       Hair colour dyes;
+
+                                       Perm lotions;
+
+                                       Smelling bottles.
+Ammonium chlorate
+Anionic surface active agents          Preparations containing less than 5% by weight
+                                       of anionic surface active agents;
+
+                                       Preparations containing anionic surface active
+                                       agents which are not less than 90%
+                                       biodegradable under a test carried out in
+                                       accordance with that part of the OECD method
+                                       which is referred to as “Confirmatory Test
+                                       Procedure” in European Communities Council
+                                       Directive No. 73/405/EEC (C) or other equivalent
+                                       test methods acceptable to the Director-General.
+Antimony pentachloride                 Polishes
+Antimony trihydride
+Arsenical substances, the following:   Pyrites ores or sulphuric acid containing arsenical
+                                       poisons as natural impurities;
+Arsenic acid
+                                       Animal feeding stuffs containing not more than
+Arsenic sulphide                       0.005%, weight in weight, of 4-hydroxy-3-
+                                       nitrophenyl-arsonic acid and not containing any
+Arsenic trichloride                    other arsenical poison;
+
+Arsine                                 Animal feeding stuffs containing not more than
+                                       0.01%, weight in weight, of arsanilic acid and not
+Calcium arsenite                       containing any other arsenical poison;
+
+Copper arsenate                        Animal feeding stuffs containing not more than
+                                       0.0375%, weight in weight, of carbarsone and
+Copper arsenite                        not containing any other arsenical poison.
+
+Lead arsenate
+
+Organic compounds of arsenic
+
+Oxides of arsenic
+
+Potassium arsenite
+
+Sodium arsenate
+
+Sodium arsenite
+
+Sodium thioarsenate
+Asbestos in the form of crocidolite, actinolite,  Asbestos in the form of chrysotile in any vehicle
+anthophyllite, amosite, tremolite, chrysotile and brake or clutch lining installed in any vehicle
+amphiboles and products containing these forms registered before 1st April 1995.
+of asbestos
+Atrazine
+Benzidine; its salts
+Bis(chloromethyl)ether
+Boric acid; Sodium borate                         Boric acid or sodium borate in medicinal
+                                                  preparations, cosmetics, toilet preparations and
+                                                  substances being preparations intended for
+                                                  human consumption;
+
+                                                  Preparations containing boric acid or sodium
+                                                  borate or a combination of both where water or
+                                                  solvent is not the only other part of the
+                                                  composition.
+Boron tribromide
+Boron trichloride
+Boron trifluoride
+Bromine; Bromine solutions
+**BZ: 3-Quinuclidinyl benzilate
+Cadmium and its compounds in controlled EEE       Controlled EEE containing cadmium not
+                                                  exceeding 0.01% maximum concentration value
+                                                  by weight of
+                                                  homogeneous material in controlled EEE;
+
+                                                  Cadmium and its compounds in electrical contact;
+
+                                                  Cadmium in filter glass or glass used for
+                                                  reflectance standards;
+
+                                                  Cadmium in printing ink for the application of
+                                                  enamel on glass;
+
+                                                  Cadmium alloy as electrical or mechanical solder
+                                                  joint to electrical conductor located directly on
+                                                  voice
+                                                  coil in transducer used in high‑powered
+                                                  loudspeaker with sound pressure level of 100 dB
+                                                  (A) or more;
+
+                                                  Cadmium and cadmium oxide in thick film paste
+                                                  used on aluminium bonded beryllium oxide.
+Cadmium-containing silver brazing alloy
+Captafol
+Carbamates                                        Benomyl;
+
+                                                  Carbendazim;
+                                                    Chlorpropham;
+
+                                                    Propham;
+
+                                                    Thiophanate-methyl;
+
+                                                    Preparations containing not more than 1%,
+                                                    weight in weight, of propoxur and not containing
+                                                    any other carbamate;
+
+                                                    Preparations containing not more than 1%,
+                                                    weight in weight, of methomyl and not
+                                                    containing any other carbamate.
+**Carbamates (quaternaries and bisquaternaries
+of dimethylcarbamoyloxypyridines)
+Quaternaries of dimethylcarbamoyloxypyridines:
+1-[N,N-dialkyl(≤C10)-N-(n-(hydroxyl, cyano,
+acetoxy)alkyl(≤C10)) ammonio]-n-[N-(3-
+dimethylcarbamoxy-α-picolinyl)-N,N-dialkyl(≤C10)
+ammonio]decane dibromide (n=1-8), which
+include but are not limited to —
+        1-[N,N-dimethyl-N-(2-
+        hydroxy)ethylammonio]-10-[N-(3-
+        dimethylcarbamoxy-α-picolinyl)-N,N-
+        dimethylammonio]decane dibromide
+
+Bisquaternaries of
+dimethylcarbamoyloxypyridines: 1,n-Bis[N-(3-
+dimethylcarbamoxy-α-picolyl)-N,N-dialkyl(≤C10)
+ammonio]-alkane-(2,(n-1)-dione) dibromide
+(n=2-12), which include but are not limited to —
+        1,10-Bis[N-(3-dimethylcarbamoxy-α-
+        picolyl)-N-ethyl-N-
+        methylammonio]decane-2,9-dione
+        dibromide
+Carbon monoxide                                  Gas mixtures containing carbon monoxide
+                                                 weighing less than 1 metric tonne;
+
+                                                    Gas mixtures containing carbon monoxide as by-
+                                                    products from combustion activities.
+Carbon tetrafluoride
+**Chemicals, except for those listed in             Fonofos: O-Ethyl S-phenyl
+Schedule 1 of the Annex on Chemicals of the         ethylphosphonothiolothionate;
+Chemical Weapons Convention, containing a
+phosphorus atom to which is bonded one              Substances containing not more than 30%,
+methyl, ethyl or propyl (normal or iso) group but   weight in weight, of any of these chemicals,
+not further carbon atoms, which include but are     excluding methylphosphonyl dichloride and
+not limited to —                                    ethylphosphonic dichloride.
+       Methylphosphonyl dichloride
+       Dimethyl methylphosphonate
+Chlorinated hydrocarbons, the following:    Paper impregnated with not more than 0.3%,
+                                            weight in weight, of benzene hexachloride or
+Aldrin                                      gamma - BHC provided it is labelled with
+                                            directions that no food, wrapped or unwrapped,
+Benzene hexachloride (BHC)                  or food utensils are to be placed on the treated
+                                            paper, and that it is not to be used where food is
+Bromocyclen                                 prepared or served.
+
+Camphechlor (Toxaphene) Y
+
+Chlorbenside
+
+Chlorbicyclen
+
+Chlordane
+
+Chlordecone
+
+Chlordimeform
+
+Chlorfenethol
+
+Chlorfenson
+
+Chlorfensulphide
+
+Chlorobenzilate
+
+Chloropropylate
+
+Dicophane (DDT)
+
+pp'-DDT
+
+Dicofol
+
+Dieldrin
+
+Endosulfan
+
+Endrin
+
+Fenazaflor
+
+Fenson
+
+Fluorbenzide
+
+Gamma benzene hexachloride (Gamma - BHC),
+also known as Lindane Y
+
+HCH (mixed isomers)
+HEOD [1,2,3,4,10,10-hexachloro-6,7-epoxy-
+1,4,4a,5,6,7,8,8a- octahydro-1, 4 (exo): 5,8
+(endo)-dimethano naphthalene]
+
+HHDN [1,2,3,4,10,10-hexachloro-1,4,4a,5,8,8a-
+hexahydro-1,4 (exo):5,8 (endo)-dimethano
+naphthalene]
+
+Heptachlor
+
+Hexachloroethane
+
+Isobenzan
+
+Isodrin
+
+Kelevan
+
+Methoxychlor [1,1,1-trichloro-2,2-di-(p-
+methoxyphenyl) ethane]
+
+Mirex
+
+Polychlorinated butadienes
+
+Tetrachlorodiphenylethane
+[TDE; 1,1-dichloro-2,2-bis (p-chlorophenyl)
+ethane]
+
+Tetradifon
+
+Tetrasul
+
+Allied chlorinated hydrocarbon compounds used
+as pesticides (insecticides, acaricides, etc.)
+Chlorine                                       Chlorine used for chlorination of water in
+                                               swimming pools.
+Chlorine trifluoride
+Chlorobenzenes, the following:
+
+Monochlorobenzene
+
+Meta-dichlorobenzene
+
+Ortho-dichlorobenzene
+
+Trichlorobenzene
+
+Tetrachlorobenzene
+
+Pentachlorobenzene
+Hexachlorobenzene
+Chlorophenols, the following:                      Substances containing not more than 1%, weight
+                                                   in weight, of chlorophenols.
+Monochlorophenol
+
+Dichlorophenol
+
+Trichlorophenol
+
+Tetrachlorophenol
+
+Pentachlorophenol and its salts and esters Y
+Chlorophenoxyacids; their salts, esters, amines,
+which include but are not limited to -
+
+2,4,5-T and its salts and esters
+Chloropicrin
+**Chlorosarin: O-Isopropyl
+methylphosphonochloridate
+Chlorosilanes, the following:
+
+Hexachlorodisilane
+
+Phenyltrichlorosilane
+
+Tetrachlorosilane
+
+**Chlorosoman: O-Pinacolyl
+methylphosphonochloridate
+Chlorosulphonic acid
+Chromic acid                                       Substances containing not more than 9%, weight
+                                                   in weight, of chromic acid;
+
+                                                   Photographic solutions containing chromic acid
+                                                   in individual containers containing not more
+                                                   than 15 kilograms each of such solutions and of
+                                                   aggregate weight of not more than 500
+                                                   kilograms of such solutions.
+Cyanides, not including cyanogen chloride          Ferrocyanides;
+
+                                                   Ferricyanides;
+
+                                                   Acetonitrile;
+
+                                                   Acrylonitrile;
+
+                                                   Butyronitrile;
+
+                                                   2-Dimethylaminoacetonitrile;
+                                                     Isobutyronitrile;
+
+                                                     Methacrylonitrile;
+
+                                                     Propionitrile.
+Cyanogen chloride
+*Dechlorane plus
+**Dialkyl (Me, Et, n-Pr or i-Pr) N,N-dialkyl (Me,    Substances containing not more than 30%,
+Et, n-Pr or i-Pr)-phosphoramidates                   weight in weight, of dialkyl (Me, Et, n-Pr or i-Pr)
+                                                     N,N-dialkyl (Me, Et, n-Pr or
+                                                     i-Pr)-phosphoramidates.
+Diborane
+Dibromochloropropane
+**Diethyl phosphite                                  Substances containing not more than 30%,
+                                                     weight in weight, of diethyl phosphite.
+Diethyl sulphate
+Dinitro-ortho-cresol (DNOC) and its salts (such as
+ammonium salt, potassium salt and sodium salt)
+Dinosam; its compounds with a metal or a base
+Dinoseb and its salts and esters, which includes
+but is not limited to -
+Binapacryl
+Diquat; its salts
+Drazoxolon; its salts                                Dressings on seeds.
+Dustable powder formulations containing a
+combination of -
+Benomyl at or above 7 percent, carbofuran at
+above 10 percent,
+thiram at or above 15 percent.
+Endothal; its salts
+Epichlorohydrin
+Ethyl mercaptan                                      Substances containing less than 1%, weight in
+                                                     weight, of ethyl mercaptan
+Ethylene dichloride
+Ethylene imine
+Ethylene oxide                                       Mixtures of inert gases and ethylene oxide
+                                                     comprising not more than 12%, weight in weight,
+                                                     of ethylene oxide contained in cylinders of water
+                                                     capacity less than 47 litres and for aggregate of
+                                                     not more than 3 numbers of such cylinders.
+Ferric chloride
+Fipronil                                             Formulated products containing Fipronil
+                                                     approved for household use and belonging to
+                                                     Table 5 of the WHO Recommended Classification
+                                                     of Pesticides by hazard.
+Fluorine
+Fluoroacetamide
+Formaldehyde                                  Photographic glazing or hardening solutions;
+
+                                              Any substance (except paint) containing not
+                                              more than 5%, weight in weight, of
+                                              formaldehyde
+Formaldehyde in paint                         Paint containing less than 0.01%, weight in
+                                              weight, of formaldehyde;
+
+                                              Paint containing formaldehyde for application on
+                                              outdoor areas or for industrial use, if —
+                                              (a)     the paint is sold or supplied in a container
+                                              with a label affixed on the exterior of the
+                                              container; and
+                                              (b)     the label complies with Part IV of this
+                                              Schedule.
+Formic acid                                   Substances containing not more than 5%, weight
+                                              in weight, of formic acid.
+Germane
+Hexabromocyclododecane (HBCD)
+Hexavalent chromium in controlled EEE         Controlled EEE containing hexavalent chromium
+                                              not
+                                              exceeding 0.1% maximum concentration value by
+                                              weight of homogeneous material in controlled
+                                              EEE ;
+
+                                              Hexavalent chromium as anticorrosion agent, not
+                                              exceeding 0.75% by weight, in the cooling
+                                              solution of carbon steel cooling system in
+                                              absorption refrigerator.
+Hexazinone
+Hydrazine anhydrous; Hydrazine aqueous
+solutions
+Hydrochloric acid                             Substances containing not more than 9%, weight
+                                              in weight, of hydrochloric acid.
+Hydrofluoric acid                             Preparations or solutions containing not more
+                                              than 2%, weight in weight, of hydrofluoric acid.
+Hydrofluorocarbons, including mixtures, the   Any manufactured product containing any
+following:                                    substance mentioned in the opposite column, not
+                                              being a container containing such a substance.
+1,1,2,2-tetrafluoroethane
+
+1,1,1,2-tetrafluoroethane
+
+1,1,2-Trifluoroethane
+
+1,1,1,3,3-Pentafluoropropane
+
+1,1,1,3,3-Pentafluorobutane
+ 1,1,1,2,3,3,3-Heptafluoropropane
+
+ 1,1,1,2,2,3-Hexafluoropropane
+
+ 1,1,1,2,3,3-Hexafluoropropane
+
+ 1,1,1,3,3,3-Hexafluoropropane
+
+ 1,1,2,2,3-pentafluoropropane
+
+ 1,1,1,2,2,3,4,5,5,5 decafluoropentane
+
+ Difluoromethane
+
+ Pentafluoroethane
+
+ 1,1,1-Trifluoroethane
+
+ Fluoromethane
+(Methyl Fluoride)
+
+ 1,2-Difluoroethane
+
+ 1,1-Difluoroethane
+
+Trifluoromethane
+Hydrogen chloride
+Hydrogen cyanide; Hydrocyanic acid         Preparations of wild cherry;
+
+                                           In reagent kits supplied for medical or veterinary
+                                           purposes, substances containing less than the
+                                           equivalent of 0.1%, weight in weight, of
+                                           hydrocyanic acid.
+Hydrogen fluoride
+Hydrogen selenide
+*Iprodione
+Isocyanates                                Polyisocyanates containing less than 0.7%,
+                                           weight in weight, of free monomeric
+                                           diisocyanates;
+
+                                           Pre-polymerised isocyanates in polyurethane
+                                           paints and lacquers;
+
+                                           Hardeners and bonding agents for immediate
+                                           use in adhesives.
+Lead and its compounds in controlled EEE   Controlled EEE containing lead not exceeding
+                                           0.1% maximum concentration value by weight of
+                                           homogeneous material in controlled EEE;
+
+                                           Lead in glass of cathode ray tube;
+Lead, not exceeding 0.2% by weight, in glass of
+fluorescent tube;
+
+Lead, not exceeding 0.35% by weight, as an
+alloying element in steel for machining purposes
+or galvanised steel;
+
+Lead, not exceeding 0.4% by weight, as an
+alloying element in aluminium;
+
+Lead, not exceeding 4% by weight, in copper
+alloy;
+Lead in high melting temperature type solder
+(that
+is, lead-based alloy containing 85% by weight or
+more lead);
+
+Electrical and electronic component containing
+lead in ––
+(a) glass or ceramic (other than dielectric
+ceramic in
+capacitor); or
+(b) glass or ceramic matrix compound;
+
+Lead in dielectric ceramic in capacitor for rated
+voltage of 125 V AC, 250 V DC or higher;
+
+Lead in bearing shell or bush for refrigerant-
+containing compressor for heating, ventilation,
+air conditioning or refrigeration application;
+
+Lead in white glass for optical application;
+
+Lead in filter glass or glass used for reflectance
+standards;
+
+Lead in printing ink for the application of enamel
+on glass;
+
+Lead in solder for ––
+(a) completing viable electrical connection
+between
+semiconductor die and carrier within integrated
+circuit flip chip package;
+
+(b) soldering to machined-through hole discoidal
+or planar array ceramic multilayer capacitor; or
+
+(c) soldering thin copper wire (with diameter not
+exceeding 100 μm) in power transformer;
+                                                    Lead in soldering materials in mercury-free flat
+                                                    fluorescent lamp;
+
+                                                    Lead oxide in surface conduction electron
+                                                    emitter
+                                                    display used in structural element;
+
+                                                    Lead bound in crystal glass;
+
+                                                    Lead in cermet-based trimmer potentiometer
+                                                    element;
+
+                                                    Lead in plating layer of high-voltage diode on
+                                                    base of zinc borate glass body.
+Lead compounds in paint                             Paint in which the total lead does not exceed
+                                                    0.009% by weight of the paint;
+
+                                                    Paint in which the total lead exceeds
+                                                    0.009% by weight of the paint, and
+                                                    which is —
+
+                                                      (a) copper-based anti-fouling paint or zinc-
+                                                          based anti-corrosion paint;
+
+                                                      (b) imported into or manufactured in
+                                                          Singapore, other than solely for export;
+                                                          and
+
+                                                      (c) in a container that is labelled in accordance
+                                                          with Part III of this Schedule.
+**Lewisites:
+       Lewisite 1: 2-Chlorovinyldichloroarsine
+       Lewisite 2: Bis(2-chlorovinyl)chloroarsine
+       Lewisite 3: Tris(2-chlorovinyl)arsine
+
+***Long‑chain perfluorocarboxylic acids
+(LC‑PFCAs) (chain lengths at least C9 but not
+exceeding C21); their salts and related
+compounds
+***Medium‑chain chlorinated paraffins (chain
+lengths at least C14 but not exceeding C17)
+Lead tetra-ethyl and similar lead containing
+compounds in petrol intended for use in
+Singapore as fuel for motor vehicles
+Mercury compounds including inorganic mercury
+compounds, alkyl mercury compounds,
+alkyloxyalkyl and aryl mercury compounds, and
+other organic compounds of mercury
+Mercury
+***Mercury or any mercury compound in               Controlled EEE containing mercury of not more
+controlled EEE                                      than 0.1% maximum concentration value by
+                                                   weight of homogeneous material in controlled
+                                                   EEE.
+Mercury or any mercury compound in batteries       Batteries (including batteries in button form)
+                                                   containing not more than 0.0005% by weight of
+                                                   mercury per cell.
+***Mercury or any mercury compound in cold
+cathode fluorescent lamps, and external
+electrode fluorescent lamps, used for electronic
+displays
+***Mercury or any mercury compound in the          The following electrical and electronic measuring
+following electrical and electronic measuring      devices, if they are installed in large‑scale
+devices:                                           equipment or used for high precision
+       Melt pressure transducers                   measurement, where no suitable mercury free
+       Melt pressure transmitters                  alternative is available:
+       Melt pressure sensors                               Melt pressure transducers
+                                                           Melt pressure transmitters
+                                                           Melt pressure sensors.
+***Mercury or any mercury compound in              Circular fluorescent lamps or other linear
+fluorescent lamps used primarily for general       fluorescent lamps, if each lamp contains not
+lighting purposes                                  more than 10 mg of mercury per lamp;
+
+                                                   Compact fluorescent lamps, if each lamp —
+                                                      (a) has a non‑integrated ballast and
+                                                          contains not more than 5 mg of mercury
+                                                          per lamp burner; or
+                                                      (b) has an integrated ballast, uses more
+                                                          than 30 W, and contains not more than 5
+                                                          mg of mercury per lamp burner;
+
+                                                   Triband phosphor linear fluorescent lamps, if
+                                                   each lamp uses less than 60 W and contains not
+                                                   more than 5 mg of mercury per lamp.
+Mercury or any mercury compound in high
+pressure mercury vapour lamps used primarily
+for general lighting purposes
+***Mercury or any mercury compound in strain
+gauges to be used in plethysmographs
+***Mercury or any mercury compound in        Very high accuracy capacitance and loss
+switches and relays                          measurement bridges and high frequency radio
+                                             frequency switches and relays in monitoring and
+                                             control instruments with a maximum mercury
+                                             content of 20 mg per bridge, switch or relay, if
+                                             they are used for research and development
+                                             purposes.
+Mercury or any mercury compound in the       Non‑electronic measuring devices installed in
+following non‑electronic measuring devices:  large‑scale equipment or those used for high
+       Barometers                            precision measurement, where no suitable
+       Hygrometers                           mercury‑free alternative is available.
+       Manometers
+       Thermometers
+       Sphygmomanometers
+***Mercury or any mercury compound in
+mercury vacuum pumps
+***Mercury or any mercury compound in
+photographic film and paper
+***Mercury or any mercury compound in
+propellant for satellites and spacecraft
+***Mercury or any mercury compound in tyre
+balancers and wheel weights
+Metanil yellow (sodium salt of metanilylazo- Dye-indicators used in laboratories
+diphenylamine)
+**Methyl-
+(bis(diethylamino)methylene)phosphonamidoflu
+oridate
+Methyl chloride
+Methyl mercaptan                               Substances containing less than 1%, weight in
+                                               weight, of methyl mercaptan
+Monomethyl-dibromodiphenyl methane
+Monomethyl-dichloro-diphenyl methane
+Monomethyltetrachloro diphenyl methane
+**N,N-Dialkyl (Me, Et, n-Pr or i-Pr)           Substances containing not more than 30%,
+aminoethane-2-thiols and corresponding         weight in weight, of N,N-Dialkyl (Me, Et, n-Pr or
+protonated salts                               i-Pr) aminoethane-2-thiols and corresponding
+                                               protonated salts.
+**N,N-Dialkyl (Me, Et, n-Pr or i-Pr)           Substances containing not more than 30%,
+aminoethyl-2-chlorides and corresponding       weight in weight, of N,N-Dialkyl (Me, Et, n-Pr or
+protonated salts                               i-Pr) aminoethyl-2-chlorides and corresponding
+                                               protonated salts, excluding 2-(N,N-
+                                               Diisopropylamino)ethylchloride hydrochloride,
+                                               and 2-(N,N-Diethylamino)ethylchloride
+                                               hydrochloride.
+Neonicotinoid compounds used as pesticides,
+the following:
+
+Imidacloprid                                   Formulated products containing Imidacloprid
+                                               approved for household use and belonging to
+                                               Table 5 of the WHO Recommended Classification
+                                               of Pesticides by Hazard.
+Niclofolan
+Nicotine sulphate
+Nitric acid                                    Substances containing not more than 9%, weight
+                                               in weight, of nitric acid.
+Nitric oxide
+Nitrobenzene                                   Substances containing less than 0.1%, weight in
+                                               weight, of nitrobenzene;
+
+                                               Soaps containing less than 1%, weight in weight,
+                                               of nitrobenzene;
+                                                      Polishes and cleansing agents.
+**Nitrogen mustards:
+       HN1: Bis(2-chloroethyl)ethylamine
+       HN2: Bis(2-chloroethyl)methylamine
+       HN3: Tris(2-chloroethyl)amine
+Nitrogen trifluoride
+*Nonylphenol and nonylphenol ethoxylates
+**O-Alkyl (≤C10, incl. cycloalkyl) alkyl (Me, Et,
+n-Pr or i-Pr)-phosphonofluoridates, which
+include but are not limited to —
+        Sarin: O-Isopropyl
+        methylphosphonofluoridate
+        Soman: O-Pinacolyl
+methylphosphonofluoridate
+**O-alkyl (H or ≤C10, incl. cycloalkyl)
+N-(1-(dialkyl(≤C10, incl.
+cycloalkyl)amino))alkylidene(H or ≤C10, incl.
+cycloalkyl) phosphoramidofluoridates and
+corresponding alkylated or protonated salts,
+which include but are not limited to —
+        O-n-Decyl N-(1-(di-n-decylamino)-n-
+        decylidene)phosphoramidofluoridate
+        Methyl (1-(diethylamino)ethylidene)
+        phosphoramidofluoridate
+        Ethyl (1-(diethylamino)ethylidene)
+        phosphoramidofluoridate
+**O-Alkyl (H or ≤C10, incl. cycloalkyl) O-2-dialkyl
+(Me, Et, n-Pr or i-Pr)-aminoethyl alkyl (Me, Et,
+n-Pr or i-Pr) phosphonites and corresponding
+alkylated or protonated salts, which include but
+are not limited to —
+         QL: O-Ethyl O-2-diisopropylaminoethyl
+         methylphosphonite
+**O-Alkyl (H or ≤C10, incl. cycloalkyl) S-2-dialkyl
+(Me, Et, n-Pr or i-Pr)-aminoethyl alkyl (Me, Et,
+n-Pr or i-Pr) phosphonothiolates and
+corresponding alkylated or protonated salts,
+which include but are not limited to —
+         VX: O-Ethyl S-2-diisopropylaminoethyl
+         methyl phosphonothiolate
+Oleum
+Orange II [sodium salt of p-(2-hydroxy-1-             Dye-indicators used in laboratories
+naphthylazo) benzenesulphonic acid]
+Organic peroxides                                     Car puttys;
+
+                                                      Substances and preparations containing not
+                                                      more than 3%, weight in weight, of organic
+                                                      peroxides;
+                                          Solutions of not more than 60%, weight in
+                                          weight, of methyl ethyl ketone peroxides and
+                                          total aggregate weight of less than 50 kilograms
+                                          of such solutions.
+Organo-tin compounds, the following:
+
+Compounds of fentin
+
+Cyhexatin
+
+Tributyl tin compounds
+Ozone depleting substances, namely:       Products containing any ozone depleting
+                                          substance other than the following products:
+(a) Chlorofluorocarbons, the following:
+                                          (a) in the case of chlorofluorocarbons -
+Chloroheptafluoropropane
+                                          (i) air-conditioners in vehicles registered on or
+Chloropentafluoroethane                   after 1st January 1995 or intended for such
+                                          vehicles;
+Chlorotrifluoromethane
+                                          (ii) equipment for domestic or commercial
+Dichlorodifluoromethane                   refrigeration or air-conditioning installed on or
+                                          after 1st January 1993, or heat pump equipment,
+Dichlorohexafluoropropane                 which contains any chlorofluorocarbon
+                                          substance as a refrigerant or in any insulating
+Dichlorotetrafluoroethane                 material of such equipment;
+
+Heptachlorofluoropropane                  (iii) refrigerators that have a compressor rating
+                                          which exceeds one horsepower;
+Hexachlorodifluoropropane
+                                          (iv) non-pharmaceutical aerosol products;
+Pentachlorofluoroethane
+                                          (v) insulation boards, panels or pipe covers;
+Pentachlorotrifluoropropane
+                                          (vi) polystyrene sheets or finished products;
+Tetrachlorodifluoroethane
+                                          (b) in the case of Halons, portable fire
+Tetrachlorotetrafluoropropane             extinguishers; and
+
+Trichlorofluoromethane                    (c) in the case of bromotrifluoromethane, fire
+                                          protection systems with building plans approved
+Trichloropentafluoropropane               after 17th June 1991 and installed after 31st
+                                          December 1991.
+Trichlorotrifluoroethane
+
+(b) Halons, the following:
+
+Bromochlorodifluoromethane
+
+Bromochloromethane
+
+Bromotrifluoromethane
+Dibromotetrafluoroethane
+
+(c) Hydrochlorofluorocarbons, the following:
+
+1,1-dichloro-1-fluoro-ethane
+
+1,1-dichloro-2,2,3,3,3-pentafluoropropane
+
+1,3-dichloro-1,2,2,3,3-pentafluoropropane
+
+1-chloro-1,1-difluoro-ethane
+
+Chlorodifluoroethane
+
+Chlorodifluoromethane
+
+Chlorodifluoropropane
+
+Chlorofluoroethane
+
+Chlorofluoromethane
+
+Chlorofluoropropane
+
+Chlorohexafluoropropane
+
+Chloropentafluoropropane
+
+Chlorotetrafluoroethane
+
+Chlorotetrafluoropropane
+
+Chlorotrifluoroethane
+
+Chlorotrifluoropropane
+
+Dichlorodifluoroethane
+
+Dichlorodifluoropropane
+
+Dichlorofluoroethane
+
+Dichlorofluoromethane
+
+Dichlorofluoropropane
+
+Dichloropentafluoropropane
+
+Dichlorotetrafluoropropane
+
+Dichlorotrifluoroethane
+Dichlorotrifluoropropane
+
+Hexachlorofluoropropane
+
+Pentachlorodifluoropropane
+
+Pentachlorofluoropropane
+
+Tetrachlorodifluoropropane
+
+Tetrachlorofluoroethane
+
+Tetrachlorofluoropropane
+
+Tetrachlorotrifluoropropane
+
+Trichlorodifluoroethane
+
+Trichlorodifluoropropane
+
+Trichlorofluoroethane
+
+Trichlorofluoropropane
+
+Trichlorotetrafluoropropane
+
+Trichlorotrifluoropropane
+
+(d) Hydrobromofluorocarbons, the following:
+
+Bromodifluoroethane
+
+Bromodifluoromethane
+
+Bromodifluoropropane
+
+Bromofluoroethane
+
+Bromofluoromethane
+
+Bromofluoropropane
+
+Bromohexafluoropropane
+
+Bromopentafluoropropane
+
+Bromotetrafluoroethane
+
+Bromotetrafluoropropane
+
+Bromotrifluoroethane
+
+Bromotrifluoropropane
+Dibromodifluoroethane
+
+Dibromodifluoropropane
+
+Dibromofluoroethane
+
+Dibromofluoromethane
+
+Dibromofluoropropane
+
+Dibromopentafluoropropane
+
+Dibromotetrafluoropropane
+
+Dibromotrifluoroethane
+
+Dibromotrifluoropropane
+
+Hexabromofluoropropane
+
+Pentabromodifluoropropane
+
+Pentabromofluoropropane
+
+Tetrabromodifluoropropane
+
+Tetrabromofluoroethane
+
+Tetrabromofluoropropane
+
+Tetrabromotrifluoropropane
+
+Tribromodifluoroethane
+
+Tribromodifluoropropane
+
+Tribromofluoroethane
+
+Tribromofluoropropane
+
+Tribromotetrafluoropropane
+
+Tribromotrifluoropropane
+
+(e) Carbon tetrachloride
+
+(f) 1,1,1-trichloroethane (methyl chloroform)
+
+(g) Methyl bromide Y
+**Р-alkyl (H or ≤C10, incl. cycloalkyl)
+N-(1-(dialkyl(≤C10, incl.
+cycloalkyl)amino))alkylidene(H or ≤C10, incl.
+cycloalkyl) phosphonamidic fluorides and
+corresponding alkylated or protonated salts,
+which include but are not limited to —
+       N-(1-(di-n-decylamino)-n-decylidene)-P-
+       decylphosphonamidic fluoride
+       Methyl-(1-(diethylamino)ethylidene)
+       phosphonamidofluoridate
+****Paraquat; its salts
+Pentadecafluorooctanoic acid (PFOA), its salts
+and related compounds
+Perchloromethyl mercaptan                          Substances containing less than 1%, weight in
+                                                   weight, of perchloromethyl mercaptan
+Perfluorohexane sulfonic acid (PFHxS); its salts
+and related compounds
+Perfluorooctane sulfonic acid (PFOS)
+**PFIB: 1,1,3,3,3-Pentafluoro-2-
+(trifluoromethyl)-1-propene
+Phenols, the following:                            Preparations containing less than 1%, weight in
+                                                   weight, of phenols;
+Catechol
+                                                   Phenols which are intended for the treatment of
+Cresol                                             human ailments and other medical purposes;
+
+Hydroquinone                                       Soaps for washing;
+
+Octyl phenol                                       Tar (coal or wood), crude or refined;
+
+Phenol                                             Photographic solutions containing hydroquinone
+                                                   in individual containers containing not more
+Resorcinol                                         than 15 kilograms each of such solutions and of
+                                                   aggregate weight of not more than 500
+                                                   kilograms of such solutions.
+Phosgene
+Phosphides
+Phosphine
+Phosphoric acid                                    Substances containing not more than 50%,
+                                                   weight in weight, of phosphoric acid.
+Phosphorus compounds used as pesticides            Acephate;
+(insecticides, acaricides, etc.), which includes but
+is not limited to:                                   Bromophos;
+
+****Chlorpyrifos                                   Iodofenphos;
+
+Methamidophos                                      Malathion;
+
+Methyl-parathion                                   Pirimiphos-methyl;
+
+Monocrotophos                                      Temephos;
+Parathion                                      Tetrachlorvinphos;
+
+Phosphamidon                                   Preparations containing not more than 0.5%,
+                                               weight in weight, of dichlorvos and not
+Trichlorfon                                    containing any other phosphorus compound;
+
+                                               Materials impregnated with dichlorvos and not
+                                               containing any other phosphorus compound for
+                                               slow release;
+
+                                               Preparations containing not more than 1%,
+                                               weight in weight, of azamethiphos and not
+                                               containing any other phosphorus compound.
+Phosphorus oxybromide
+Phosphorus oxychloride
+Phosphorus pentabromide
+Phosphorus pentachloride
+Phosphorus pentafluoride
+Phosphorus trichloride
+Polybrominated biphenyls
+Polybrominated biphenyls in controlled EEE     Controlled EEE containing polybrominated
+                                               biphenyls not exceeding 0.1% maximum
+                                               concentration value by weight of homogeneous
+                                               material in controlled EEE.
+Polybrominated diphenyl ethers (PBDEs)
+Polybrominated diphenyl ethers in controlled   Controlled EEE containing polybrominated
+EEE                                            diphenyl ethers not exceeding 0.1% maximum
+                                               concentration value by weight of homogeneous
+                                               material in controlled EEE.
+Polychlorinated biphenyls
+Polychlorinated terphenyls
+Polychlorinated naphthalenes
+Potassium hydroxide                            Substances containing not more than 17%,
+                                               weight in weight, of potassium hydroxide;
+
+                                               Accumulators;
+
+                                               Batteries.
+Prochloraz
+Pyrethroid compounds used as pesticides, the
+following:
+                                               Formulated products containing Fenvalerate
+Fenvalerate                                    approved for household use and belonging to
+                                               Table 5 of the WHO Recommended Classification
+Lambda-cyhalothrin                             of Pesticides by Hazard.
+ **Quinuclidin-3-ol                                 Substances containing not more than 30%,
+                                                    weight in weight, of quinuclidin-3-ol.
+ **Ricin
+ **Saxitoxin
+ Short-chain chlorinated paraffins
+ Sodium azide                                       Air bag devices in motor vehicles
+ Sodium hydroxide                                   Substances containing not more than 17%,
+                                                    weight in weight, of sodium hydroxide;
+
+                                                    Made-up formulated preparations either liquid
+                                                    or solid for biochemical tests.
+ Sulphur in diesel intended for use in Singapore as Sulphur in diesel in which the sulphur content is
+ fuel for motor vehicles or industrial plants       0.001% or less by weight.
+ Sulphur in petrol intended for use in Singapore Sulphur in petrol in which the sulphur content is
+ as fuel for motor vehicles or industrial plants    0.005% or less by weight.
+ Sulphur tetrafluoride
+ Sulphur trioxide
+ Sulphuric acid                                     Substances containing not more than 9%, weight
+                                                    in weight, of sulphuric acid;
+
+                                                    Accumulators;
+
+                                                    Batteries;
+
+                                                    Fire extinguishers;
+
+                                                    Photographic developers containing not more
+                                                    than 20%, weight in weight, of sulphuric acid.
+ Sulphuryl chloride
+ Sulphuryl fluoride
+ Tetraethyl lead, tetramethyl lead and similar
+ lead containing compounds
+ Thallium; its salts
+ **Thiodiglycol: Bis(2-hydroxyethyl)sulfide         Substances containing not more than 30%,
+                                                    weight in weight, of thiodiglycol:
+                                                    Bis(2-hydroxyethyl)sulfide.
+ **Thionyl chloride                                 Substances containing not more than 30%,
+                                                    weight in weight, of thionyl chloride.
+ Titanium tetrachloride
+ **Triethanolamine                                  Substances containing not more than 30%,
+                                                    weight in weight, of triethanolamine.
+ Tris(2,3-dibromo-1-propyl)phosphate
+ Tungsten hexafluoride
+ *UV-328
+(List is updated as of 31 Dec 2025)
+*Take effect from 1 Mar 2023
+**Take effect from 21 Aug 2023
+***Take effect from 1 Aug 2025
+****Take effect from 27 Feb 2026
+
+
+----- https://assets.app.optical.gov.sg/nea/production/published/collections/pages/192c1aad-4240-4382-af1a-715642f44dd2/f089798c-a0bd-4630-98b7-d2e0583d18d9.pdf -----
+                                                                                                  1
+
+                                                  ANNEX I
+
+
+                   List of Hazardous Substances                               CAS Number
+ *   2,2-Diphenyl-2-hydroxyacetic acid                           76-93-7
+     Acetic anhydride                                            108-24-7
+ *   Alkyl (Me, Et, n-Pr or i-Pr) phosphonyldifluorides, which
+     include but are not limited to —                            676-99-3
+             DF: Methylphosphonyldifluoride
+     All PIC (Prior Informed Consent) chemicals controlled
+     under the Rotterdam Convention and subject to PIC           -
+     procedure
+ *   Amiton: O,O-Diethyl S-[2-(diethylamino)ethyl]
+     phosphorothiolate and corresponding alkylated or            78-53-5
+     protonated salts
+     Ammonia                                                     7664-41-7
+ *   Arsenic trichloride                                         7784-34-1
+     Arsine                                                      7784-42-1
+     Boron tribromide                                            10294-33-4
+     Boron trichloride                                           10294-34-5
+     Boron trifluoride                                           7637-07-2; 13319-75-0
+ *   BZ: 3-Quinuclidinyl benzilate                               6581-06-2
+ *   Carbamates (quaternaries and bisquaternaries of
+     dimethylcarbamoyloxypyridines) as defined in the
+                                                                 77104-62-2; 77104-00-8
+     Second Schedule of the Environmental Protection And
+     Management Act
+     Carbon monoxide                                             630-08-0
+ *   Chemicals, except for those listed in Schedule 1 of the
+     Annex on Chemicals of the Chemical Weapons
+     Convention, containing a phosphorus atom to which is
+     bonded one methyl, ethyl or propyl (normal or iso) group
+                                                              676-97-1; 756-79-6; 78-38-6; 84962-98-1;
+     but not further carbon atoms, which include but are not
+                                                              68957-94-8; 41203-81-0; 3001-98-7; 993-
+     limited to —
+                                                              13-5; 84402-58-4; 4708-04-7; 849-29-6;
+            Methylphosphonyl dichloride
+                                                              676-83-5; 683-08-9; 18755-43-6; 1832-53-
+            Dimethyl methylphosphonate
+                                                              7; 1066-50-8; 4672-38-2; 616-52-4; 15715-
+                                                              41-0
+     Exemption:
+            Fonofos: O-Ethyl S-phenyl
+            ethylphosphonothiolothionate (CAS No.: 944-22-
+            9)
+*** Chlorpyrifos                                                 2921-88-2
+     Chlorinated hydrocarbons used as pesticides                 -
+     Chlorine                                                    7782-50-5
+     Chlorine trifluoride                                        7790-91-2
+                                                                                                             2
+
+        Chlorobenzenes as defined in the Second Schedule of the
+                                                                -
+        Environmental Protection And Management Act
+        Chlorophenols as defined in the Second Schedule of the
+                                                                -
+        Environmental Protection And Management Act
+        Chloropicrin                                                   76-06-2
+    *   Chlorosarin: O-Isopropyl methylphosphonochloridate             1445-76-7
+    *   Chlorosoman: O-Pinacolyl methylphosphonochloridate             7040-57-5
+    *   Cyanogen chloride                                              506-77-4
+** Dechlorane Plus                                                     13560-89-9
+    *   Dialkyl (Me, Et, n-Pr or i-Pr) N,N-dialkyl (Me, Et, n-Pr or i-
+                                                                       -
+        Pr)-phosphoramidates
+        Diborane                                                       19287-45-7
+        Dibromochloropropane                                           96-12-8
+        Dicofol                                                        115-32-2
+    *   Diethyl phosphite                                              762-04-9
+        Dinosam; its compounds with a metal or a base                  4097-36-3
+        Drazoxolon                                                     5707-69-7
+        Endothal; its salts                                            145-73-3; 28874-46-6; 129-67-9
+        Ethylene imine                                                 151-56-4
+        Fluorine                                                       7782-41-4
+        Formetanate                                                    22259-30-9
+        Germane                                                        7782-65-2
+                                                                       3194-55-6; 25637-99-4; 134237-50-6;
+        Hexabromocyclododecane
+                                                                       134237-51-7; 134237-52-8
+    *   HN1: Bis(2-chloroethyl)ethylamine                              538-07-8
+    *   HN2: Bis(2-chloroethyl)methylamine                             51-75-2
+    *   HN3: Tris(2-chloroethyl)amine                                  555-77-1
+        Hydrochloric acid and Hydrogen chloride (Gas)                  7647-01-0
+        Hydrogen cyanide; Hydrocyanic acid                             74-90-8
+        Hydrogen fluoride (Gas)                                        7664-39-3
+        Hydrogen selenide                                              7783-07-5
+*       Lewisite 1: 2-Chlorovinyldichloroarsine                        541-25-3
+*       Lewisite 2: Bis(2-chlorovinyl)chloroarsine                     40334-69-8
+*       Lewisite 3: Tris(2-chlorovinyl)arsine                          40334-70-1
+***                                                                    915-934-2, 61788-76-9, 68920-70-7,
+                                                                       84082-38-2, 84776-06-7, 84776-07-8,
+        Medium‑chain chlorinated paraffins (chain lengths at
+                                                                       85049-26-9, 85422-92-0, 85535-85-9,
+        least C14 but not exceeding C17) (MCCPs)
+                                                                       85536-22-7, 85681-73-8, 97553-43-0,
+                                                                       97659-46-6, 198840-65-2, 1372804-76-6
+                                                                       7439-97-6; 592-04-1; 7487-94-7; 115-09-3;
+        Mercury and its compounds
+                                                                       10124-48-8; 7774-29-0; 1335-31-5; 3076-
+                                                                                                      3
+
+                                                                91-3; 7783-35-9; 21908-53-2; 10045-94-0;
+                                                                7783-34-8; 7789-47-1; 129-16-8; 7783-33-
+                                                                7; 304656-34-6; 73491-34-6; 10112-91-1;
+                                                                7782-86-7; 1344-48-5; 592-85-8; 13257-
+                                                                51-7; 14836-60-3; 10415-75-5
+*   Methyl-
+                                                                2387496-14-0
+    (bis(diethylamino)methylene)phosphonamidofluoridate
+    Methyl bromide                                              74-83-9
+    Methyl chloride                                             74-87-3
+*   N,N-Dialkyl (Me, Et, n-Pr or i-Pr) aminoethane-2-thiols     100-38-9; 108-02-1; 13242-44-9; 1942-52-
+    and corresponding protonated salts                          5
+*   N,N-Dialkyl (Me, Et, n-Pr or i-Pr) aminoethyl-2-chlorides
+                                                                4584-46-7; 869-24-9; 4261-68-1
+    and corresponding protonated salts
+    Niclofolan                                                  10331-57-4
+    Nicotine sulphate                                           65-30-5
+    Nitric oxide                                                10102-43-9
+    Nitrogen trifluoride                                        7783-54-2
+*   O-Alkyl (≤C10, incl. cycloalkyl) alkyl (Me, Et, n-Pr or
+    i-Pr)-phosphonofluoridates, which include but are not           107-44-8; 96-64-0; 673-97-2; 329-99-7;
+    limited to —                                                    352-63-6; 7284-84-6; 1401191-54-5;
+            Sarin: O-Isopropyl methylphosphonofluoridate            108202-65-9; 1189-87-3; 2053-81-8
+            Soman: O-Pinacolyl methylphosphonofluoridate
+*   O-alkyl (H or ≤C10, incl. cycloalkyl) N-(1-(dialkyl(≤C10, incl.
+    cycloalkyl)amino))alkylidene(H or ≤C10, incl. cycloalkyl)
+    phosphoramidofluoridates and corresponding alkylated
+    or protonated salts, which include but are not limited
+    to —
+                                                                    2387496-00-4; 2387496-04-8; 2387496-
+            O-n-Decyl N-(1-(di-n-decylamino)-n-
+                                                                    06-0; 2723465-87-8
+            decylidene)phosphoramidofluoridate
+            Methyl (1-(diethylamino)ethylidene)
+            phosphoramidofluoridate
+            Ethyl (1-(diethylamino)ethylidene)
+            phosphoramidofluoridate
+*   O-Alkyl (H or ≤C10, incl. cycloalkyl) O-2-dialkyl (Me, Et,
+    n-Pr or i-Pr)-aminoethyl alkyl (Me, Et, n-Pr or i-Pr)
+    phosphonites and corresponding alkylated or protonated
+                                                                    57856-11-8
+    salts, which include but are not limited to —
+            QL: O-Ethyl O-2-diisopropylaminoethyl
+            methylphosphonite
+*   O-Alkyl (H or ≤C10, incl. cycloalkyl) S-2-dialkyl (Me, Et,
+    n-Pr or i-Pr)-aminoethyl alkyl (Me, Et, n-Pr or i-Pr)
+                                                                    50782-69-9; 468712-10-9; 21738-25-0;
+    phosphonothiolates and corresponding alkylated or
+                                                                    21770-86-5; 159939-87-4; 1276665-26-9;
+    protonated salts, which include but are not limited to —
+                                                                    52364-45-1; 73207-98-4
+            VX: O-Ethyl S-2-diisopropylaminoethyl methyl
+    phosphonothiolate
+    Oleum and Sulphuric acid                                    8014-95-7; 7664-93-9
+*   Р-alkyl (H or ≤C10, incl. cycloalkyl) N-(1-(dialkyl(≤C10,
+                                                                2387495-99-8; 2387496-12-8
+    incl. cycloalkyl)amino))alkylidene(H or ≤C10, incl.
+                                                                                                    4
+
+    cycloalkyl) phosphonamidic fluorides and corresponding
+    alkylated or protonated salts, which include but are not
+    limited to —
+            N-(1-(di-n-decylamino)-n-decylidene)-P-
+            decylphosphonamidic fluoride
+            Methyl-(1-(diethylamino)ethylidene)
+            phosphonamidofluoridate
+*** Perfluorononanoic acid (PFNA) and its salts                 375-95-1, 4149-60-4, 21049-39-8
+*** Perfluorodecanoic acid (PFDA) and its salts                 335-76-2, 3830-45-3, 3108-42-7
+*** Perfluoroundecylic acid (PFUnDA) and its salts              2058-94-8
+*** Perfluorododecanoic acid (PFDoDA) and its salts             307-55-1
+*** Perfluorotridecanoic acid (PFTrDA) and its salts            72629-94-8
+*** Perfluorotetradecanoic acid (PFTDA) and its salts           376-06-7
+*** Perfluoropentadecanoic acid (PFPeDA) and its salts          141074-63-7
+*** Perfluorohexadecanoic acid (PFHxDA) and its salts           67905-19-5
+*** Perfluoroheptadecanoic acid (PFHpDA) and its salts          57475-95-3
+*** Perfluorooctadecanoic acid (PFODA) and its salts            16517-11-6
+*** Perfluorononadecanoic acid (PDNDA) and its salts            133921-38-7
+*** Perfluoroeicosanoic acid and its salts                      68310-12-3
+*** Perfluoroheneicosanoic acid and its salts                   2920913-30-8
+***                                                             65530-63-4, 65530-64-5, 65530-70-3,
+                                                                65530-71-4, 65530-72-5, 65530-74-7,
+                                                                68412-68-0, 68412-69-1, 74499-44-8,
+                                                                1895-26-7, 63295-27-2, 63295-28-3,
+                                                                94158-70-0, 94200-42-7, 94200-43-8,
+                                                                94200-46-1, 94200-47-2, 94200-48-3,
+                                                                94200-50-7, 94200-51-8, 2043-53-0, 2043-
+                                                                54-1, 30046-31-2, 65510-55-6, 65510-56-
+                                                                7, 68188-12-5, 68390-33-0, 307-50-6, 307-
+                                                                60-8, 307-63-1, 335-79-5, 376-04-5, 423-
+                                                                62-1, 558-97-4, 677-93-0, 3248-61-1,
+                                                                3248-63-3, 90622-71-2, 65530-69-0,
+                                                                65530-83-8, 68187-25-7, 68187-47-3, 678-
+      Long-chain perfluorocarboxylic acids (LC-PFCAs) related
+                                                                39-7, 87017-97-8, 865-86-1, 1545-59-1,
+      compounds
+                                                                39239-77-5, 176676-70-3, 60699-51-6,
+                                                                65104-67-8, 65104-65-6, 68391-08-2,
+                                                                65545-80-4, 71002-41-0, 123171-68-6,
+                                                                16083-87-7, 52956-82-8, 65104-45-2,
+                                                                74256-14-7, 74256-15-8, 1996-88-9, 2144-
+                                                                54-9, 6014-75-1, 4980-53-4, 59778-97-1,
+                                                                65104-66-7, 17741-60-5, 85631-54-5,
+                                                                65530-66-7, 65605-70-1, 65530-59-8,
+                                                                65605-56-3, 65605-57-4, 110053-43-5,
+                                                                148878-17-5, 65530-65-6, 125768-41-4,
+                                                                220237-52-5, 94095-37-1, 71608-61-2,
+                                                                253682-98-3, 253682-97-2, 70983-60-7,
+                                                                98219-29-5, 115340-82-4, 92129-34-5,
+                                                                                                    5
+
+                                                                115535-36-9, 127133-57-7, 145477-02-7,
+                                                                153325-45-2, 65530-57-6, 71356-38-2,
+                                                                68140-21-6, 68516-17-6, 59493-72-0,
+                                                                84238-62-0, 68891-05-4, 86508-42-1,
+                                                                148240-84-0, 277752-44-0, 333784-46-6,
+                                                                333784-44-4, 174125-96-3, 70983-59-4,
+                                                                182700-77-2, 65530-61-2, 70969-47-0,
+                                                                68333-92-6, 91032-01-8, 15811-52-6,
+                                                                16486-96-7,18024-09-4, 68015-87-2,
+                                                                68025-62-7, 3658-63-7, 3793-74-6, 72968-
+                                                                38-8, 93062-53-4, 93776-16-0, 93776-17-
+                                                                1, 94159-76-9, 94159-79-2, 94159-80-5,
+                                                                94159-82-7, 94159-83-8, 93776-12-6,
+                                                                93776-13-7, 93776-15-9, 90622-99-4,
+                                                                71356-38-2, 85681-64-7, 68155-54-4,
+                                                                459415-06-6, 464178-90-3, 1246542-93-7,
+                                                                93776-00-2, 70887-84-2, 191852-87-6,
+                                                                70887-94-4, 115592-83-1, 144031-01-6,
+                                                                65605-58-5, 65636-35-3, 125328-29-2,
+                                                                129783-45-5, 34395-24-9, 119973-85-2,
+                                                                178233-67-5, 65605-59-6, 65605-60-9,
+                                                                68239-43-0, 150135-57-2, 203743-03-7,
+                                                                196316-34-4, 1094598-90-9, 325966-78-7,
+                                                                119973-84-1, 220713-37-1, 374928-93-5,
+                                                                97136-02-2, 101896-32-6, 220713-74-6,
+                                                                220713-85-9, 374928-92-4, 459415-06-6,
+                                                                524729-93-9, 500701-62-2, 68891-05-4,
+                                                                376364-33-9, 135228-60-3, 144468-32-6,
+                                                                118102-37-7, 332076-28-5, 332076-33-2,
+                                                                332076-34-3, 68990-40-9, 118102-38-8,
+                                                                253873-70-0, 329201-80-1, 428842-38-0,
+                                                                178535-23-4, 126927-97-7, 70969-47-0,
+                                                                113089-67-1, 185630-70-0, 65530-58-7
+                                                                355-46-4, 93572-72-6, 160305-97-5,
+                                                                254889-10-6, 3871-99-6, 38850-52-1,
+                                                                38850-58-7, 52166-82-2, 55120-77-9,
+                                                                67584-53-6, 68259-08-5, 68299-21-8,
+                                                                68391-09-3, 68555-70-4, 68815-72-5,
+                                                                70248-52-1, 73772-32-4, 76848-68-5,
+                                                                80621-17-6, 81190-38-7, 82382-12-5,
+                                                                85665-66-3, 68957-58-4, 70225-16-0,
+                                                                1000597-52-3, 108427-54-9, 108427-55-0,
+     Perfluorohexane sulfonic acid (PFHxS), salts and related
+**                                                              1187817-57-7, 1310480-24-0, 1310480-
+     compounds
+                                                                27-3, 1310480-28-4, 144116-10-9,
+                                                                1462414-59-0, 153443-35-7, 189274-31-
+                                                                5, 202189-84-2, 213740-81-9, 2267980-
+                                                                92-5, 341035-71-0, 341548-85-4, 350836-
+                                                                93-0, 38850-51-0, 41184-65-0, 41242-12-
+                                                                0, 421555-73-9, 421555-74-0, 425670-70-
+                                                                8, 70136-72-0, 72033-41-1, 910606-39-2,
+                                                                92011-17-1, 911027-68-4, 866621-50-3,
+                                                                928049-42-7, 148240-80-6, 161074-58-4,
+                                                                                            6
+
+                                                         306974-63-0, 68081-83-4, 68957-53-9,
+                                                         86525-30-6, 115416-67-6, 147029-28-5,
+                                                         149652-30-2, 76848-59-4, 171561-95-8,
+                                                         86525-43-1, 86525-48-6, 86525-51-1,
+                                                         86525-52-2, 89863-48-9, 89863-49-0,
+                                                         89863-50-3, 89863-55-8, 89863-56-9,
+                                                         89863-63-8, 89863-64-9, 93416-31-0,
+                                                         680187-86-4, 56372-23-7, 68259-38-1,
+                                                         1648539-69-8, 306974-45-8, 306979-40-8,
+                                                         111393-39-6, 55591-23-6, 423-50-7,
+                                                         1270179-82-2, 1270179-93-5, 129813-71-
+                                                         4, 1427176-17-7, 1427176-20-2, 148684-
+                                                         79-1, 160901-25-7, 160901-26-8,
+                                                         1645842-67-6, 178094-71-8, 178535-22-3,
+                                                         179005-06-2, 179005-07-3, 192662-29-6,
+                                                         222716-67-8, 30295-56-8, 306973-47-7,
+                                                         306974-19-6, 306980-27-8, 34455-03-3,
+                                                         41997-13-1, 67584-48-9, 67939-92-8,
+                                                         67969-65-7, 68239-74-7, 68259-15-4,
+                                                         68298-09-9, 68555-75-9, 68608-13-9,
+                                                         68608-14-0, 68957-61-9, 73772-33-5,
+                                                         73772-34-6, 85665-64-1, 91081-99-1,
+                                                         306975-84-8, 306978-65-4, 50598-28-2,
+                                                         944578-05-6, 68957-32-4, 141607-32-1,
+                                                         68891-98-5, 38850-60-1, 85520-91-8,
+                                                         87988-56-5, 1893-52-3, 127133-66-8,
+                                                         160336-17-4, 1645852-10-3, 67584-57-0,
+                                                         67584-61-6, 67906-70-1, 67906-71-2,
+                                                         67939-61-1, 68227-98-5, 68298-74-8,
+                                                         70900-36-6, 1648534-82-0, 1648540-20-8,
+                                                         306974-28-7, 306975-62-2, 306975-85-9,
+                                                         306976-25-0, 306976-55-6, 306977-10-6,
+                                                         306977-58-2, 306978-04-1, 504396-13-8,
+                                                         507225-08-3, 70776-36-2, 70900-40-2,
+                                                         71487-20-2, 68867-60-7, 68867-62-9,
+                                                         68877-32-7, 68227-87-2, 68227-94-1,
+                                                         68227-96-3, 68228-00-2, 68298-78-2,
+                                                         68299-39-8, 68329-56-6, 68555-91-9,
+                                                         68555-92-0, 68568-77-4, 68586-13-0,
+                                                         68586-14-1, 68797-76-2, 68909-15-9,
+                                                         68649-26-3
+    PFIB: 1,1,3,3,3-Pentafluoro-2-(trifluoromethyl)-1-
+*                                                        382-21-8
+    propene
+    Phosgene                                             75-44-5
+    Phosphine                                            7803-51-2
+    Phosphorus oxybromide                                7789-59-5
+    Phosphorus oxychloride                               10025-87-3
+    Phosphorus pentabromide                              7789-69-7
+    Phosphorus pentachloride                             10026-13-8
+                                                                                                     7
+
+      Phosphorus pentafluoride                                7647-19-0
+      Phosphorus trichloride                                  7719-12-2
+*     Quinuclidin-3-ol                                        1619-34-7
+*     Ricin                                                   9009-86-3
+*     Saxitoxin                                               35523-89-8
+      Sulphur tetrafluoride                                   7783-60-0
+      Tetraethyl lead, tetramethyl lead and similar lead
+                                                              78-00-2; 75-74-1; 1920-90-7
+      containing compounds
+*     Thiodiglycol: Bis(2-hydroxyethyl)sulfide                111-48-8
+*     Thionyl chloride                                        7719-09-7
+*     Triethanolamine                                         102-71-6
+      Tungsten hexafluoride                                   7783-82-6
+** UV-328                                                     25973-55-1
+
+    *Added as of 28 Feb 2023
+    **Added as of 12 Sep 2024
+    **Added as of 01 Jul 2025
+
+    Note :
+       • For the above listed hazardous substances in Annex I, companies shall apply to include
+           these hazardous substances individually into the HS Licence/Permit even though they are
+           used as laboratory reagents.
+       • For the above items referring to chemical groups, the CAS Numbers listed are not
+           exhaustive. If in doubt, you may wish to send your enquiry to NEA_PCD_HS@nea.gov.sg.
+
