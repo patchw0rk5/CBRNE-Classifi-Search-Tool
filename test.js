@@ -27,6 +27,8 @@ hit('botulinum', 'bata');
 hit('TATP', 'atf');
 hit('nitroglycerin', 'atf');
 hit('heroin', 'mda', 'Class A');
+hit('isotonitazepyne', 'mda', 'Class A');
+hit('N-desethyl etonitazene', 'mda', 'Class A');
 hit('codeine', 'mda', 'Class B');
 hit('acetone', 'mda', 'Part 2');
 hit('sulphuric acid', 'mda');            // sulph/sulf normalised

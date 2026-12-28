@@ -3,7 +3,7 @@
 // "## Heading" sets the classification for the lines below it.
 // To update a list: edit its lines, then update `checked` and `source`.
 // Date the library data was last changed. Update it whenever any list in this file is edited.
-window.LIBRARY_UPDATED = "2026-12-14";
+window.LIBRARY_UPDATED = "2026-12-28";
 
 window.LISTS = [
 {
@@ -1221,7 +1221,7 @@ UV-328 {25973-55-1} // controlled from 1 Mar 2023
   law: "Misuse of Drugs Act 1973: First Schedule (controlled drugs), Third Schedule (controlled substances/precursors), Fourth Schedule (specified drugs)",
   authority: "Central Narcotics Bureau",
   source: "https://sso.agc.gov.sg/Act/MDA1973",
-  checked: "2026-12-14 (First Schedule from 2020 Rev. Ed. with later amendments; Third Schedule from CNB Circular 9, 29 Nov 2024)",
+  checked: "2026-12-28 (First Schedule from 2020 Rev. Ed. with later amendments to 1 Jun 2026; Third Schedule from CNB Circular 9, 29 Nov 2024)",
   coverage: "Partial: some Class A entries named only by chemical description are missing. Class A also covers listed drugs' salts, esters, isomers and many structural families. Check SSO for anything not found.",
   data: `
 ## Class A controlled drug (First Schedule Part 1) | A
@@ -1562,6 +1562,8 @@ alpha-D2PV
 Cumyl-PEGACLONE
 SGT-151
 Protonitazepyne
+N-desethyl etonitazene [2-(4-Ethoxybenzyl)-N-ethyl-5-nitro-1H-benzimidazole-1-ethanamine] // includes its ethylamino structural isomer and their ethoxy and nitro positional isomers; listed 1 Jun 2026
+N-pyrrolidino isotonitazene [isotonitazepyne] // includes its isopropoxy structural isomers and their positional isomers; listed 1 Jun 2026
 Salvinorin A [Salvia divinorum]
 TMA-2
 4-AcO-DiPT
